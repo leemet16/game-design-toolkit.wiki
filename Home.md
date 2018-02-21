@@ -1,6 +1,6 @@
 Welcome to the game-design-toolkit wiki!
 
-Game Developers
+### Game Developers
 * The purpose and aim of the toolkit
 * How to focus the purpose of your game (learning outcomes)
 * How to design a game for your audience
