@@ -1,8 +1,8 @@
 Welcome to the game-design-toolkit wiki!
 
 ### Game Developers
-* The purpose and aim of the toolkit
-* How to focus the purpose of your game (learning outcomes)
+* The purpose and aim of the toolkit < Harmeet
+* How to focus the purpose of your game (learning outcomes) < Derek 
 * How to design a game for your audience < Harmeet
 * Characteristics of fun and engaging games < Tracey
 * Good storytelling principles < Harmeet
