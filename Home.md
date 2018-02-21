@@ -11,7 +11,7 @@ Welcome to the game-design-toolkit wiki!
 * Storyboarding, prototyping, mockups < Tracey
 * List of development tools and free resources < Lee
 * Ethical considerations such as copyright issues < Derek
-* Gathering feedback from players to evaluate the effectiveness of your game
+* Gathering feedback from players to evaluate the effectiveness of your game < Tracey 
 
 ### Educators
 * Theories of constructivism and constructivism
