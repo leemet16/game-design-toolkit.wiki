@@ -21,3 +21,9 @@ Welcome to the game-design-toolkit wiki!
 * Agile software development
 * MDA (mechanics, dynamics, aesthetics) framework
 * Community of practice/social learning
+
+
+I was reviewing some TED Talks today and found these to be interesting:
+* https://www.ted.com/talks/john_hunter_on_the_world_peace_game
+* https://www.ted.com/talks/seth_priebatsch_the_game_layer_on_top_of_the_world
+* https://www.ted.com/talks/karoliina_korppoo_how_a_video_game_might_help_us_build_better_cities
