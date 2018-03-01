@@ -4,4 +4,4 @@ Visual Considerations
 
 **Audio Considerations**
 
-![](https://www.youtube.com/results?search_query=importance+of+good+audio)
+[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/watch?v=-PLMiA18tBc/0.jpg)](http://www.youtube.com/watch?v=-PLMiA18tBc)
