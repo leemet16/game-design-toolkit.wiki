@@ -21,6 +21,14 @@ Game Development Studio (yoyo)
 * YouTube Channel: https://www.youtube.com/channel/UCOvndqCF3iN2SksQDwR95wg
 * Community: Social Media, Knowledge Base, Forums: https://www.yoyogames.com/community
 
+ARIS (free!)
+* https://fielddaylab.org/make/aris/
+* Forums: https://fielddaylab.wisc.edu/forums/viewforum.php?f=1
+* Online Courses: 
+* ARIS Basics https://fielddaylab.wisc.edu/courses/aris
+* Augmented Reality https://fielddaylab.wisc.edu/courses/aris-ar
+* Neighborhood Tour https://fielddaylab.wisc.edu/courses/aris-neighborhood-tour
+
 ZAPWORKS
 * https://zap.works
 *Create Augmented Reality Games
@@ -28,13 +36,6 @@ Highlight that the games developed could be for computers, tables, mobile device
 *Sample Game: Jack's Hide 'N' Seek: https://www.youtube.com/watch?v=VG1xmRCfSXI
 * Sample Game: Football Mini Game: https://www.youtube.com/watch?v=q_GhVVWBB5Y
 
-ARIS
-* https://fielddaylab.org/make/aris/
-* Forums: https://fielddaylab.wisc.edu/forums/viewforum.php?f=1
-* Online Courses: 
-** ARIS Basics https://fielddaylab.wisc.edu/courses/aris
-** Augmented Reality https://fielddaylab.wisc.edu/courses/aris-ar
-** Neighborhood Tour https://fielddaylab.wisc.edu/courses/aris-neighborhood-tour
 
 Vuforia (Unity?)
 * https://www.vuforia.com
