@@ -15,4 +15,29 @@ Watch the below video.
 " target="_blank"><img src="http://img.youtube.com/vi/-PLMiA18tBc/0.jpg" 
 alt="Video Image" width="340" height="280" border="10" /></a>
 
-Audio is important. As is discussed in the video, if you need to choose between quality video and quality audio, go with the audio. Audio takes the visual environment and makes it real and immersive. Next time you play a video game or watch a movie, turn the audio off. Think about your level of immersion while watching, can you actually tell what is going on?
+Audio is important. As is discussed in the video, if you need to choose between quality video and quality audio, go with the audio. Audio takes the visual environment and makes it real and immersive. The art of creating the audio environment is called sound design Next time you play a video game or watch a movie, turn the audio off. Think about your level of immersion while watching. Can you actually tell what is going on?
+
+We cause use audio in a number of ways to help immerse the player. This can include:
+* background music;
+* background environment sound (ambient sound);
+* sound effects; and,
+* dialogue (voice over).
+
+Horror games and movies are great examples of how background music, ambient sound and sound effects can be used to influence the emotions of the player/viewer.
+
+Sound can also be used to provide "feedback" to the player. This can include sound for:
+* when an object has been interacted with;
+* for gaining or losing points;
+* for successful or unsuccessful actions; and,
+* to indicate that the player is not able to perform a specific action.
+
+How do you get started with sound? You have two main options, purchase sound or download free sound, and record sound yourself. There are a number of websites where you can purchase sound or download free sound. You can find that in the resources section on this wiki site. 
+
+Watch the video below to learn how to get started in recording your own sounds.
+
+**Video Game Sound Design Tutorial - How to Get Started in Sound Design**
+
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=atw5HhcPc20
+" target="_blank"><img src="http://img.youtube.com/vi/atw5HhcPc20/0.jpg" 
+alt="Video Image" width="340" height="280" border="10" /></a>
+
