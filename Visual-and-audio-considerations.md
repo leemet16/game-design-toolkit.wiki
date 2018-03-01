@@ -1,8 +1,6 @@
 # Visual Considerations
 
-
-
-
+=lorem()
 
 # **Audio Considerations**
 
