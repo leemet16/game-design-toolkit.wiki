@@ -1,4 +1,4 @@
-# Visual Considerations
+# **Visual Considerations**
 You're likely not going to achieve the visual quality of major AAA games. These games have budgets in the millions of dollars, have years of development, and have professionals who have been honing their craft for years. But that isn't to say you can't create something that looks good. Whether you are creating a 2D or 3D environment there are are a number of things you should consider:
 
 **Keep the user clean and interface simple**
@@ -14,9 +14,55 @@ There's a lot to consider when it comes to creating a good user interface (UI). 
 " target="_blank"><img src="http://img.youtube.com/vi/mPD5dUBFsps/0.jpg" 
 alt="Video Image" width="340" height="280" border="10" /></a>
 
-Great, so we know that UX and UI are important, but how do we do this? Watch the videos in the series linked below to learn more.
+Great, so we know that UX and UI are important, but how do we do this? Watch the videos in the series below to learn more.
 
-https://www.youtube.com/watch?v=exIw7o2JK2s&list=PLzOZD569v5GvOJV4TM_5tNwejljkBACaS
+**1. UI/UX Best Practices for Game Developers - Introduction**
+
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=exIw7o2JK2s
+" target="_blank"><img src="http://img.youtube.com/vi/exIw7o2JK2s/0.jpg" 
+alt="Video Image" width="340" height="280" border="10" /></a>
+
+
+**2. Calls to Action, Visual/Audio Cues, and Immersion**
+
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=FsWGgFWCXbs
+" target="_blank"><img src="http://img.youtube.com/vi/FsWGgFWCXbs/0.jpg" 
+alt="Video Image" width="340" height="280" border="10" /></a>
+
+
+**3. Simplify UIs, Give UI Space, Pump Up The Bass**
+
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=reVyjMlrICk
+" target="_blank"><img src="http://img.youtube.com/vi/reVyjMlrICk/0.jpg" 
+alt="Video Image" width="340" height="280" border="10" /></a>
+
+
+**4. Clear UI, Simple UI, Waves of weak enemies/faster guns**
+
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=kLIT51jhWg0
+" target="_blank"><img src="http://img.youtube.com/vi/kLIT51jhWg0/0.jpg" 
+alt="Video Image" width="340" height="280" border="10" /></a>
+
+
+**5. Perfect Animations, Satisfying Combat, Squash and Stretch**
+
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=Zyo8_ympqac
+" target="_blank"><img src="http://img.youtube.com/vi/Zyo8_ympqac/0.jpg" 
+alt="Video Image" width="340" height="280" border="10" /></a>
+
+
+**6. Reward the player, Satisfying Aftermath**
+
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=xYq79aBXjkY
+" target="_blank"><img src="http://img.youtube.com/vi/xYq79aBXjkY/0.jpg" 
+alt="Video Image" width="340" height="280" border="10" /></a>
+
+**7. Permanance, Interpolation, Slow-Mo/Freezeframe, OP-ness**
+
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=XsJHUdvLDzA
+" target="_blank"><img src="http://img.youtube.com/vi/XsJHUdvLDzA/0.jpg" 
+alt="Video Image" width="340" height="280" border="10" /></a>
+
 
 # **Audio Considerations**
 
@@ -54,3 +100,5 @@ Watch the video below to learn how to get started in recording your own sounds.
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=atw5HhcPc20
 " target="_blank"><img src="http://img.youtube.com/vi/atw5HhcPc20/0.jpg" 
 alt="Video Image" width="340" height="280" border="10" /></a>
+
+***
