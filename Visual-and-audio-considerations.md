@@ -13,15 +13,15 @@ Watch the below video.
 " target="_blank"><img src="http://img.youtube.com/vi/-PLMiA18tBc/0.jpg" 
 alt="Video Image" width="340" height="280" border="10" /></a>
 
-Audio is important. As is discussed in the video, if you need to choose between quality video and quality audio, go with the audio. Audio takes the visual environment and makes it real and immersive. The art of creating the audio environment is called sound design Next time you play a video game or watch a movie, turn the audio off. Think about your level of immersion while watching. Can you actually tell what is going on?
+Audio is important. As is discussed in the above video, if you need to choose between quality video and quality audio, go with the quality audio. Audio takes the visual environment and makes it real and immersive for the player. The art of creating the audio environment is called sound design Next time you play a video game or watch a movie, turn the audio off. Think about your level of immersion while watching. Can you actually tell what is going on?
 
 We cause use audio in a number of ways to help immerse the player. This can include:
 * background music;
-* background environment sound (ambient sound);
+* ambient sound (background environment sound);
 * sound effects; and,
 * dialogue (voice over).
 
-Horror games and movies are great examples of how background music, ambient sound and sound effects can be used to influence the emotions of the player/viewer.
+Horror games and movies are great examples of how background music, ambient sound and sound effects can be used to influence the emotions of the player/viewer. It can be said that excellent sound design is achieved when the player/viewer can close their eyes and be able to easily follow the story with just the audio.
 
 Sound can also be used to provide "feedback" to the player. This can include sound for:
 * when an object has been interacted with;
@@ -38,4 +38,3 @@ Watch the video below to learn how to get started in recording your own sounds.
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=atw5HhcPc20
 " target="_blank"><img src="http://img.youtube.com/vi/atw5HhcPc20/0.jpg" 
 alt="Video Image" width="340" height="280" border="10" /></a>
-
