@@ -6,7 +6,7 @@ You're likely not going to achieve the visual quality of major AAA games. These 
 
 The interface in the above picture is a little difficult to follow isn't it? What's wrong with this interface? What can you learn from it?
 
-There's a lot to consider when it comes to creating a good user interface (UI). Creating this starts with considering the user experience (UX), or in other words, how the player should and would want to interact with your game. Watch the video below for an introduction into UX.
+There's a lot to consider when it comes to creating a good user interface (UI). Creating this starts with considering the user experience (UX), or in other words, how the player should and would want to interact with your game. Watch the video below for an introduction into UX design and how that can inform your UI and other aspects of your game..
 
 **Intro to UX Design - User Experience and You - Extra Credits**
 
