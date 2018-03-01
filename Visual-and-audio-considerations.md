@@ -1,6 +1,12 @@
 # Visual Considerations
+You're likely not going to achieve the visual quality of major AAA games. These games have budgets in the millions of dollars, have years of development, and have professionals who have been honing their craft for years. But that isn't to say you can't create something that looks good. Whether you are creating a 2D or 3D environment there are are a number of things you should consider:
 
-=lorem()
+**Keep the user clean and interface simple**
+![Picture of a busy user interface](https://static.giantbomb.com/uploads/original/13/135838/2788019-healerui+40+man.jpg)
+
+The interface in the above picture is a little difficult to follow isn't it? What's wrong with this interface? What can you learn from it?
+
+* keep your visuals consistent (art style, colours, buttons, effects)
 
 # **Audio Considerations**
 
