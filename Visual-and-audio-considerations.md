@@ -14,7 +14,9 @@ There's a lot to consider when it comes to creating a good user interface (UI). 
 " target="_blank"><img src="http://img.youtube.com/vi/mPD5dUBFsps/0.jpg" 
 alt="Video Image" width="340" height="280" border="10" /></a>
 
-* keep your visuals consistent (art style, colours, buttons, effects)
+Great, so we know that UX and UI are important, but how do we do this? Watch the videos in the series linked below to learn more.
+
+https://www.youtube.com/watch?v=exIw7o2JK2s&list=PLzOZD569v5GvOJV4TM_5tNwejljkBACaS
 
 # **Audio Considerations**
 
