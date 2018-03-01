@@ -1,10 +1,10 @@
-Visual Considerations
+# Visual Considerations
 
 
 
 
 
-**Audio Considerations**
+# **Audio Considerations**
 
 
 Watch the below video.
