@@ -5,11 +5,11 @@ When we create a video game, we also have a choice of tools. The selection of th
 The following sections introduce some of the tools you can use to build your game. Pick the tool that best fits the requirements you have and will help you to build the game you're imagining.  
   
 
-* Scratch (Free!)
-* Kodu  (Free!)
-* ARIS (Free!)
-* GameMaker Studio 2(Education Licenses | Free to Try)
-* ZAPWORKS (Education Licenses | Free to Try)
+* [Scratch](https://github.com/leemet16/game-design-toolkit/wiki/Scratch) (Free!)
+* [Kodu](https://github.com/leemet16/game-design-toolkit/wiki/Kodu)  (Free!)
+* [ARIS](https://github.com/leemet16/game-design-toolkit/wiki/ARIS)  (Free!)
+* [GameMaker Studio 2] (https://github.com/leemet16/game-design-toolkit/wiki/https://github.com/leemet16/game-design-toolkit/wiki/GameMaker-Studio) (Education Licenses | Free to Try)
+* [ZAPWORKS]https://github.com/leemet16/game-design-toolkit/wiki/ZAPWORKS (Education Licenses | Free to Try)
 
 
 Resources:
