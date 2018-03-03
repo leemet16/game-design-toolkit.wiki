@@ -12,6 +12,9 @@ A first step in creating a game is coming up with an idea for the game. Brainsto
 * What is the underlying story?
 * And so on.  
 
+Check out some of these videos for inspiration:
+[G4 Icons: Yuji Naka - Creator of Sonic the Hedgehog (and many other games)](https://youtu.be/2SQJ8XeArso)
+
 ## Plan & Prototype
 
 ## Playtest
