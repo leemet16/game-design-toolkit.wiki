@@ -14,7 +14,7 @@ Like other team sports there are shared skills as well as areas of specialized s
 
 # Game Building Activities
 A first step in creating a game is coming up with an idea for the game. Brainstorming, imagining and sharing ideas is a great way to start. Along with thinking about the topic or story, we also need to think about the rules and mechanics of the game. For instance:
-* Is the game about collaboration? Competition? 
+* Is the game collaborative? Competitive? Both?
 * How will the game player score points? 
 * [What are the goals](https://github.com/leemet16/game-design-toolkit/wiki/How-to-focus-the-purpose-of-your-game)? 
 * What is the underlying story?
