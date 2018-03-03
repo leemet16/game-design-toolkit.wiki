@@ -6,3 +6,5 @@
 
 
 https://www.youtube.com/watch?v=EEmNRRRqgNc
+
+For examples and tips about good game design, check out the [Good Game Design playlist](https://www.youtube.com/playlist?list=PLrSZDOvRCmRBLuY5_DPZ0xqdMonjbNjZ_)
