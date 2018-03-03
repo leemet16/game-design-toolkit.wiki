@@ -5,7 +5,7 @@ Have **fun** while creating a new, [successful video game](https://github.com/le
 ![Playcentric Design Process](https://github.com/leemet16/game-design-toolkit/blob/master/images/Playcentric.png)
 
 ## Ideas
-A first step in creating a game is coming up with an idea for the game. Brainstorming, imagining and sharing ideas is a great way to start. Along with thinking about the topic or story, we also need to think about the rules and mechanics of the game. For instance:
+A first step in creating a game is coming up with an idea for the game. Brainstorming, imagining and sharing ideas is a great way to start. We need to think of the topic or story as well as the rules and mechanics of the game. For instance:
 * Is the game collaborative? Competitive? Both?
 * How will the game player score points? 
 * [What are the goals](https://github.com/leemet16/game-design-toolkit/wiki/How-to-focus-the-purpose-of-your-game)? 
