@@ -17,4 +17,4 @@ The following sections introduce some of the tools you can use to build your gam
 In addition to tools, we also need resources. You can't build a house without lumber - and you can't build a game without sounds and images!
 
 Images: You can find many free and reusable images at [OpenGameArt.org](https://opengameart.org/)
-Sounds: You can access free and reusable sounds at [freesound](https://freesound.org/)
+Sounds: You can access free and reusable sounds at [freesound](https://freesound.org/). Of course, you could also just go to Google and search for images and sounds. But if you do, you need to be especially aware of whether you can legally reuse the content - remember to [respect the rights of others](https://github.com/leemet16/game-design-toolkit/wiki/Copyright-Issues).
