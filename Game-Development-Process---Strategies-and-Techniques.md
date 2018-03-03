@@ -13,7 +13,7 @@ A first step in creating a game is coming up with an idea for the game. Brainsto
 * And so on.  
 
 Check out some of these videos for inspiration:
-* [Shigeru Miyamoto - Creator of Donkey Kong, Mario (and many other games)](https://youtu.be/6voK6C10RRU)
+* [Shigeru Miyamoto - Creator of Donkey Kong, Mario, Zelda (and many other games)](https://youtu.be/6voK6C10RRU). This video highlights creativity, the many influences that shape game design and the importance of teamwork.
 * [Yuji Naka - Creator of Sonic the Hedgehog, ChuChu Rocket, Samba de Amigo (and many other games)](https://youtu.be/2SQJ8XeArso)
 
 ## Plan & Prototype
