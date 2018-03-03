@@ -7,4 +7,5 @@ Creative Commons means that you can use the asset in any way you would like with
 Click the links below to learn more about licenses.
 
 [https://creativecommons.org/publicdomain/](https://creativecommons.org/publicdomain/)
+
 [https://creativecommons.org/licenses/](https://creativecommons.org/licenses/)
