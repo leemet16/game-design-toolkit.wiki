@@ -1,0 +1,10 @@
+You found the perfect asset (image, sounds, etc.) to use for your game, can you use it? Not necessarily. Copyright law protects original creative expressions that are written, drawn, or recorded in someway. We need to give credit to those who create that asset in the first place or else we are technically stealing their work. You cannot reproduce, translate, perform, adapt, or transform copyright protected materials without permission from their creator.
+
+How to we navigate these issues? Good news is that when you go to a website to download assets, such as www.freesound.org, there are licenses applied to each download. Make sure you check the license of any materials you are downloading and understand what the license means. On this site in particular, if you don't want to purchase assets, you want to look for assets licensed as "Creative Commons" or "Attribution-NonCommercial". 
+
+Creative Commons means that you can use the asset in any way you would like without asking permission, the creator has waved their copyright to the asset. Attribution-NonCommercial means that you can use the asses for noncommercials reasons (i.e. not making any money off it) but you must credit the creator as the maker of the asset. It is important to read and understand the license of the asset you are downloading as they may be different by website. 
+
+Click the links below to learn more about licenses.
+
+[https://creativecommons.org/publicdomain/](https://creativecommons.org/publicdomain/)
+[https://creativecommons.org/licenses/](https://creativecommons.org/licenses/)
