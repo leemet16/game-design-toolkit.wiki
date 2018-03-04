@@ -19,10 +19,13 @@ Check out some of these videos for inspiration:
 * [How the inventor of Mario designs a game](https://youtu.be/K-NBcP0YUQI)
 * [Yuji Naka - Creator of Sonic the Hedgehog, ChuChu Rocket, Samba de Amigo (and many other games)](https://youtu.be/2SQJ8XeArso)
 
-### InterActivity
+### Interactivity
 Work as a team and come up with ideas for your game. Use the [Game Design Canvas](https://github.com/leemet16/game-design-toolkit/blob/master/templates/Game%20Design%20Canvas.pdf) to help generate and document your ideas. 
  
 ## Plan & Prototype
+
+### Interactivity
+Create a prototype. Use the Game Design Canvas from earlier to guide the creation of your prototype.
 
 ## Playtest
 No one wants to build a game that people don't like. Working on a game project is hard work and to find that it misses the mark is deflating and disappointing. Remember - our goal is to have fun and enjoy the project!
@@ -30,6 +33,7 @@ No one wants to build a game that people don't like. Working on a game project i
 One possible approach is to work through all the tasks, build the game and share it with your target audience. However, this is the path to frustration and disappointment. Whether you are creating a new video game, a new TV show, movie or a car, it is impossible to have a perfect idea, build it perfectly and then have everyone love it.
 
 A better approach is to take small steps, make some progress and then get feedback. Validate that the progress you made has you going in the right direction. When you come up with an idea for the underlying story for your game - talk to your target game players about the story. Do they understand the concept? Do they find it appealing? Let them ask questions. When you start to figure out the goals and mechanics of your game, practice playing the game...and keep your play testing as simple as possible. There's no need to program the game. Use [storyboarding, prototyping and mockups](https://github.com/leemet16/game-design-toolkit/wiki/Storyboarding,-prototyping,-mockups) making use of paper, your imagination, toy soldiers, dice, etc. The goal is to be as realistic as possible, without over investing time.  
+
 
 ## Evaluate?
 
