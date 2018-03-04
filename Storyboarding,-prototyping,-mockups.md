@@ -17,3 +17,9 @@ https://mayraitup.com/2012/11/05/10-great-tools-for-storyboarding/
 https://www.gamasutra.com/blogs/MarcoMignano/20160725/277766/Use_Paper_Prototyping_to_design_your_games.php
 
 https://www.nyfa.edu/student-resources/getting-the-most-out-of-your-prototype-game/
+
+Examples of Some iPad focused paper prototypes:
+[Game Design Fundamentals - Game Paper Prototyping](https://www.youtube.com/watch?v=k-nfWQLmlMk)
+[Runsii - Games Paper Prototype](https://www.youtube.com/watch?v=x48qOA2Z_xQ)
+
+
