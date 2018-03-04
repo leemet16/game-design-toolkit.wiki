@@ -19,6 +19,9 @@ Check out some of these videos for inspiration:
 * [How the inventor of Mario designs a game](https://youtu.be/K-NBcP0YUQI)
 * [Yuji Naka - Creator of Sonic the Hedgehog, ChuChu Rocket, Samba de Amigo (and many other games)](https://youtu.be/2SQJ8XeArso)
 
+### InterActivity
+Work as a team and come up with ideas for your game. Use the [Game Design Canvas](https://github.com/leemet16/game-design-toolkit/blob/master/templates/Game%20Design%20Canvas.pdf) to help generate and document your ideas. 
+ 
 ## Plan & Prototype
 
 ## Playtest
