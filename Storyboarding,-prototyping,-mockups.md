@@ -18,8 +18,14 @@ https://www.gamasutra.com/blogs/MarcoMignano/20160725/277766/Use_Paper_Prototypi
 
 https://www.nyfa.edu/student-resources/getting-the-most-out-of-your-prototype-game/
 
+https://www.gamecareerguide.com/features/622/paper_prototyping_5_facts_for_.php?print=1
+
+## Examples
+* [Paper Prototype Game Design](https://www.youtube.com/watch?v=y5U645KA5NM)
+
 Examples of Some iPad focused paper prototypes:
 * [Game Design Fundamentals - Game Paper Prototyping](https://www.youtube.com/watch?v=k-nfWQLmlMk)
 * [Runsii - Games Paper Prototype](https://www.youtube.com/watch?v=x48qOA2Z_xQ)
+* [Virtual Surgery Game](https://www.youtube.com/watch?v=PNcPQDCEjtA)
 
 
