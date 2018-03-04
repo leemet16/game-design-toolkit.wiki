@@ -4,7 +4,7 @@ Have **fun** while creating a new, [successful video game](https://github.com/le
 # Playcentric Design
 ![Playcentric Design Process](https://github.com/leemet16/game-design-toolkit/blob/master/images/Playcentric.png)
 
-The **user**, your **game player**, is the key to all of these efforts. You are building a game for them and you'll want to focus on them and involve them throughout the game creation effort. To succeed, your efforts should proceed in an iterative effort - take small steps, validate and as necessary adjust. Along the way, you can adjust your goals for player experience, create and use prototypes, and conduct play testing sessions. 
+The **user**, your **game player**, is the key to all of these efforts. You are building a game for them and you'll want to focus on them and involve them throughout the game creation effort. To succeed, your efforts should proceed in an iterative effort - take small steps, validate and as necessary adjust. Along the way, you can adjust your goals for player experience, create and use [prototypes](https://github.com/leemet16/game-design-toolkit/wiki/Storyboarding,-prototyping,-mockups), and conduct play testing sessions. 
  
 ## Ideas
 A first step in creating a game is coming up with an idea for the game. Brainstorming, imagining and sharing ideas is a great way to start. We need to think of the topic or story as well as the rules and mechanics of the game. For instance:
