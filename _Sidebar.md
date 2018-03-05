@@ -1,3 +1,3 @@
 Intro<br>
-Start Here
-Facilitator Guide.
+Start Here<br>
+Facilitator Guide<br>
