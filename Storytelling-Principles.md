@@ -1,1 +1,1 @@
-At the heart of every good game is a good story.
+.
