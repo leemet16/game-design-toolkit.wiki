@@ -5,7 +5,7 @@ One of the most important things to keep in mind during the game development pro
 ### Motivators
 First, consider what will motivate people to play your game. People are typically motivated to play games for social, emotional, and intellectual reasons. 
 
-Social motivations include the desire to interact with and make friends as well as teach/lead others. Emotional motivations include the desire to achieve a reward (eg. a high score) or experience a boost in mood. Intellectual motivations include the desire to be challenged, be creative, discover, and experience different identities. Designing a game that gets players motivated in these different ways will lead to them being more engaged with your game. They will feel excited, challenged, and will have more fun overall (Sherry).
+**Social motivations** include the desire to interact with and make friends as well as teach/lead others. **Emotional motivations** include the desire to achieve a reward (eg. a high score) or experience a boost in mood. **Intellectual motivations** include the desire to be challenged, be creative, discover, and experience different identities. Designing a game that gets players motivated in these different ways will lead to them being more engaged with your game. They will feel excited, challenged, and will have more fun overall (Sherry).
 
 ### Age
 You must also consider the age of your audience. Your game should neither be too difficult nor too easy for players of this age. A complicated role playing game, for example, would probably be too difficult for first graders. A basic colour matching game would also probably be too easy (and boring) for 12th graders. The goal is to design a game that is challenging but not so challenging that players feel it is impossible. 
