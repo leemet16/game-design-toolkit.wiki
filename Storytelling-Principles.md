@@ -9,5 +9,5 @@ Consider the following:
   *  What choices players should be given 
   *  How these choices affect the overall story
 
-### Interactive/Emergent Storytelling
+# Interactive/Emergent Storytelling
 
