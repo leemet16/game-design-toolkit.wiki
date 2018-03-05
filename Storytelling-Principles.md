@@ -1,4 +1,4 @@
 
 
-### Interactive Storytelling
+### Interactive/Emergent Storytelling
 
