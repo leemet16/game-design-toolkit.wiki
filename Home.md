@@ -32,3 +32,5 @@ I was reviewing some TED Talks today and found these to be interesting:
 
 Here's a good resource
 https://en.wikibooks.org/wiki/Video_Game_Design/Design
+
+Any way to organize the pages on the right under different headers (e.g. students and teachers)?
