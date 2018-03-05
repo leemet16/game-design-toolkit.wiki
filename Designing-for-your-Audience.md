@@ -1,3 +1,5 @@
+(First draft of ideas-- need to add additional thoughts, edit, and revise to be consistent with tone and format of other pages. I typically only write for adult audiences so may need to simplify wording.  Also need to consider linking to external resources.)
+
 One of the most important things to keep in mind during the game development process is your audience. Before you even begin creating your game, spend some time understanding who your audience is and what motivates them. After all, these are the people who will be playing your game and will determine whether or not it is successful.
 
 ### Motivators
