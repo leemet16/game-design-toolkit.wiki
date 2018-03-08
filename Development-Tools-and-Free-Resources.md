@@ -12,6 +12,8 @@ The following sections introduce some of the tools you can use to build your gam
 * [GameMaker Studio 2](https://github.com/leemet16/game-design-toolkit/wiki/https://github.com/leemet16/game-design-toolkit/wiki/GameMaker-Studio) (Education Licenses | Free to Try)
 * [ZAPWORKS](https://github.com/leemet16/game-design-toolkit/wiki/ZAPWORKS) (Education Licenses | Free to Try)
 
+# Interactivity
+Review the tools listed above and decide on a tool to use for developing your game. Consider the type of game you are creating, the resources available, and the skills of your team.
 
 # Free Resources
 In addition to tools, we also need resources. You can't build a house without lumber - and you can't build a game without sounds and images!
