@@ -1,5 +1,5 @@
 # The Goal
-Have **fun** while creating a new, [successful video game](https://github.com/leemet16/game-design-toolkit/wiki/Characteristics-of-fun-and-engaging-games). 
+Have **fun** while creating a new, [successful video game](https://github.com/leemet16/game-design-toolkit/wiki/Characteristics-of-successful-games). 
 
 # Playcentric Design
 ![Playcentric Design Process](https://github.com/leemet16/game-design-toolkit/blob/master/images/Playcentric.png)
