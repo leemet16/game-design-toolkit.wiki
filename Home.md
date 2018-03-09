@@ -1,28 +1,6 @@
 Welcome to the game-design-toolkit wiki!
 
-### Game Developers
-* The purpose and aim of the toolkit < Harmeet
-* How to focus the purpose of your game (learning outcomes) < Derek 
-* How to design a game for your audience < Harmeet
-* Characteristics of fun and engaging games < Tracey
-* Good storytelling principles < Harmeet
-* Visual and audio considerations < Derek
-* The game development process < Lee
-* Storyboarding, prototyping, mockups < Tracey
-* List of development tools and free resources < Lee
-* Ethical considerations such as copyright issues < Derek
-* Gathering feedback from players to evaluate the effectiveness of your game < Tracey 
-
-### Educators
-* Theories of constructivism and constructivism
-* Design thinking
-* Play-Centric Design
-* Scalable Game Design
-* Agile software development
-* MDA (mechanics, dynamics, aesthetics) framework
-* Community of practice/social learning
-* Assessment
-
+Moved all of the topics and tasks to the project area.
 
 I was reviewing some TED Talks today and found these to be interesting:
 * https://www.ted.com/talks/john_hunter_on_the_world_peace_game
