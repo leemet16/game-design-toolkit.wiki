@@ -21,6 +21,7 @@ Welcome to the game-design-toolkit wiki!
 * Agile software development
 * MDA (mechanics, dynamics, aesthetics) framework
 * Community of practice/social learning
+* Assessment
 
 
 I was reviewing some TED Talks today and found these to be interesting:
