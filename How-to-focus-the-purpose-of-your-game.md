@@ -7,3 +7,5 @@ To help us do this, read the blog at the link below to learn about a process cal
 Once you know the overall goal of your game and what you want to have your learners do (actions they need to take in order to achieve that goal), think about what type of game make them perform those actions.
 
 For example, perhaps the goal of your game is to increase the players knowledge of country names. In order to achieve this goal your players need to be able to recall country names when looking at a map. Your game could simply be having the players identify countries on a world map, adding some game mechanics around that to make it fun and interesting (e.g. how many countries can you identify in 1 minute, compare your score with your friends).
+
+-tie in MDA
