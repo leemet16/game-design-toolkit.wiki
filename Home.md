@@ -1,7 +1,13 @@
 Welcome to the game-design-toolkit wiki!
 
-Moved all of the topics and tasks to the project area.
+Your challenge is to use this Game Design Toolkit to create an educational Video Game for elementary school kids. Those kids and their teacher will be your target audience. You will need to get to know the teacher, the students and a portion of their curriculum. 
 
+The Game Design Toolkit has links to many resources, guidance, and interactivities all entered around helping you and your team to build a great game.
+
+If you are a teacher, we encourage you to visit the associated educator focused pages and to learn about facilitating the use of this guide with your high-school level class. 
+  
+
+---------
 I was reviewing some TED Talks today and found these to be interesting:
 * https://www.ted.com/talks/john_hunter_on_the_world_peace_game
 * https://www.ted.com/talks/seth_priebatsch_the_game_layer_on_top_of_the_world
