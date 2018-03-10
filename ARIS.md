@@ -15,14 +15,14 @@ A great place to get started is the [ARIS Basics online course](https://fieldday
 There are some additional Game Recipes and Tutorials to help you learn to work with ARIS:
 * [Game Recipe: Job at the Hill House](http://manual.arisgames.org/tutorials/my-first-game---job-at-the-hill-house)
 * [ARIS 101 Workbook](https://docs.google.com/document/d/134DPVmFSEA7cCIKjTMDasDzdsdluctyvl7Gl1hda96A/edit)
+* [Game Stories: How to ARIS #1](https://www.youtube.com/watch?v=AUyQhQpyfbY)
+* [Making geology games with ARIS](https://www.youtube.com/watch?v=huKc2xS0UBI)
 
 
 There's also an [active online community](https://fielddaylab.wisc.edu/forums/viewforum.php?f=1) where you can connect with other ARIS enthusiasts and share, learn and debug.
 
 # Sample Games
-
-* Forums: https://fielddaylab.wisc.edu/forums/viewforum.php?f=1
-* Online Courses: 
-* ARIS Basics https://fielddaylab.wisc.edu/courses/aris
-* Augmented Reality https://fielddaylab.wisc.edu/courses/aris-ar
-* Neighborhood Tour https://fielddaylab.wisc.edu/courses/aris-neighborhood-tour
+* [ARIS Games in PE](https://youtu.be/9SIkamwfjYk)
+* [Global Game Jam Awards](https://www.slideshare.net/djgagnon/aris-global-game-jam-awards)
+* [ARIS Augmented Reality Instructions and Solutions](https://www.youtube.com/watch?v=4GLoQvVp79c)
+* [Educational Augmented Reality for Kids!](https://www.youtube.com/watch?v=YeZZFoZYXLw)
