@@ -10,7 +10,7 @@ To help you get started and learn how to create games with Scratch, visit their 
 
 They even have a set of [starter projects](https://scratch.mit.edu/starter_projects/) to help you as your start working with Scratch.
 
-#Sample Games
+# Sample Games
 * [Memor-Key](https://scratch.mit.edu/projects/155962250/#player)
 * [Spacing Out](https://scratch.mit.edu/projects/204165608/)
 * [Melting Interactive Story](https://scratch.mit.edu/projects/205988543/)
