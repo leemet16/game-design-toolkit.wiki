@@ -8,7 +8,7 @@ The Scratch community focuses on sharing - sharing demos, code, ideas and helpin
 
 To help you get started and learn how to create games with Scratch, visit their [Discussion Forums](https://scratch.mit.edu/discuss/), [Wiki](https://en.scratch-wiki.info/wiki/Scratch_Wiki_Home), [Tutorials](https://en.scratch-wiki.info/wiki/Scratch_Wiki:Table_of_Contents/Tutorials), and [Getting Started with Scratch](https://en.scratch-wiki.info/wiki/Getting_Started_with_Scratch).
 
-They even have a set of [starter projects](https://scratch.mit.edu/starter_projects/) to help you as your start working with Scratch.
+They even have a set of [starter projects](https://scratch.mit.edu/starter_projects/) to help you as your start working with Scratch. And, of course, they also have a [Scratch youTube channel](https://www.youtube.com/channel/UCjcQmKeifVUUH5s4E4OrMhg)
 
 # Sample Games
 * [Memor-Key](https://scratch.mit.edu/projects/155962250/#player)
