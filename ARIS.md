@@ -26,3 +26,6 @@ There's also an [active online community](https://fielddaylab.wisc.edu/forums/vi
 * [Global Game Jam Awards](https://www.slideshare.net/djgagnon/aris-global-game-jam-awards)
 * [ARIS Augmented Reality Instructions and Solutions](https://www.youtube.com/watch?v=4GLoQvVp79c)
 * [Educational Augmented Reality for Kids!](https://www.youtube.com/watch?v=YeZZFoZYXLw)
+
+# Beyond ARIS
+If you're excited by AR and want to dig deeper, check out other toolkits such as [Vuforia](https://www.vuforia.com).
