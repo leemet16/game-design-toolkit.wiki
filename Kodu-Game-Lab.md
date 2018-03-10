@@ -1,5 +1,5 @@
 # Overview
-[Kodu Game Lab](https://www.kodugamelab.com) is built and supported by Microsoft. Kodu is free!
+[Kodu Game Lab](https://www.kodugamelab.com) is a [development tool](Development-Tools) built and supported by Microsoft. Kodu is free!
 
 Kodu is meant to help anyone create a game. You don't need to know how to code when you begin, but as you gain experience with Kodu it can help you to learn to code. The games you build via Kodu can be played on Windows computers or on Xbox.
 
@@ -22,4 +22,3 @@ There are many games (and demos) available to review to help you see what is pos
 * [Kodu: Mars Edition](https://www.youtube.com/watch?v=uJPLyzobuQQ)
 * [Earth Day](https://www.youtube.com/watch?v=yvRNP39ONbo)
 * [Popcorn Popper](https://www.youtube.com/watch?v=qoopmKREcUc)
-
