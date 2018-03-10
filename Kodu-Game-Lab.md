@@ -18,5 +18,8 @@ You'll also find support in the Kodu Community where you can connect with other 
 # Sample Games
 There are many games (and demos) available to review to help you see what is possible with Kodu and to provide you with inspiration as you consider your game. Some interesting samples to check out include:
 * [The Wizard Games](https://www.youtube.com/watch?v=Hvf7IMWq23c)
-
+* [Herding Turtles](https://www.youtube.com/watch?v=xQs5fUYMT7U)
+* [Kodu: Mars Edition](https://www.youtube.com/watch?v=uJPLyzobuQQ)
+* [Earth Day](https://www.youtube.com/watch?v=yvRNP39ONbo)
+* [Popcorn Popper](https://www.youtube.com/watch?v=qoopmKREcUc)
 
