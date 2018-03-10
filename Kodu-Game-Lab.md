@@ -6,7 +6,7 @@ Kodu is meant to help anyone create a game. You don't need to know how to code w
 # Getting Started
 Start with the [Kodu youTube channel](https://www.youtube.com/channel/UCttFZsjr70OT4jLU74cyTqQ) where you'll find introductions, tutorials, and short courses on game design. 
 
-You'll also want to visit the [Resources](https://www.kodugamelab.com/resources/)section on the Kodu website. The Resources available include online courses on Kodu and Game Design, Classroom kits, [Tips & Tricks](https://www.kodugamelab.com/resources/tips-and-tricks/), and pointers to [getting started videos](https://www.kodugamelab.com/resources/#videos). Check out the [Game Design Course](https://www.kodugamelab.com/resources/#game) or [Space Science and Mars with Computer Science](https://www.kodugamelab.com/resources/#mars).
+You'll also want to visit the [Resources](https://www.kodugamelab.com/resources/) section on the Kodu website. The Resources available include online courses on Kodu and Game Design, Classroom kits, [Tips & Tricks](https://www.kodugamelab.com/resources/tips-and-tricks/), and pointers to [getting started videos](https://www.kodugamelab.com/resources/#videos). Check out the [Game Design Course](https://www.kodugamelab.com/resources/#game) or [Space Science and Mars with Computer Science](https://www.kodugamelab.com/resources/#mars).
 
 You'll also find support in the Kodu Community where you can connect with other people that use Kodu. This includes [Discussion Forums](https://www.kodugamelab.com/discussion/) and [projects](https://worlds.kodugamelab.com/browse) that others are sharing.
 
@@ -15,7 +15,7 @@ You'll also find support in the Kodu Community where you can connect with other 
 * [Creating a football game](https://www.youtube.com/watch?v=zRZp27K6dUc)
 
 
-Sample Games
+# Sample Games
 There are many games (and demos) available to review to help you see what is possible with Kodu and to provide you with inspiration as you consider your game. Some interesting samples to check out include:
 * [The Wizard Games](https://www.youtube.com/watch?v=Hvf7IMWq23c)
 
