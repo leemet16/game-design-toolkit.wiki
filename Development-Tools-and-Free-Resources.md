@@ -6,11 +6,11 @@ When we create a video game, we also have a choice of tools. The selection of th
 The following sections introduce some of the tools you can use to build your game. Pick the tool that best fits the requirements you have and will help you to build the game you're imagining.  
   
 
-* [Scratch](https://github.com/leemet16/game-design-toolkit/wiki/Scratch) (Free!)
+* [Scratch](Scratch) (Free!)
 * [Kodu](Kodu-Game-Lab)  (Free!)
-* [ARIS](https://github.com/leemet16/game-design-toolkit/wiki/ARIS)  (Free!)
-* [GameMaker Studio 2](https://github.com/leemet16/game-design-toolkit/wiki/https://github.com/leemet16/game-design-toolkit/wiki/GameMaker-Studio) (Education Licenses | Free to Try)
-* [ZAPWORKS](https://github.com/leemet16/game-design-toolkit/wiki/ZAPWORKS) (Education Licenses | Free to Try)
+* [ARIS](ARIS)  (Free!)
+* [GameMaker Studio 2](GameMaker-Studio) (Education Licenses | Free to Try)
+* [ZAPWORKS](ZAPWORKS) (Education Licenses | Free to Try)
 
 # Interactivity
 Review the tools listed above and decide on a tool to use for developing your game. Consider the type of game you are creating, the resources available, and the skills of your team.
@@ -19,4 +19,4 @@ Review the tools listed above and decide on a tool to use for developing your ga
 In addition to tools, we also need resources. You can't build a house without lumber - and you can't build a game without sounds and images!
 
 Images: You can find many free and reusable images at [OpenGameArt.org](https://opengameart.org/)
-Sounds: You can access free and reusable sounds at [freesound](https://freesound.org/). Of course, you could also just go to Google and search for images and sounds. But if you do, you need to be especially aware of whether you can legally reuse the content - remember to [respect the rights of others](https://github.com/leemet16/game-design-toolkit/wiki/Copyright-Issues).
+Sounds: You can access free and reusable sounds at [freesound](https://freesound.org/). Of course, you could also just go to Google and search for images and sounds. But if you do, you need to be especially aware of whether you can legally reuse the content - remember to [respect the rights of others](Copyright-Issues).
