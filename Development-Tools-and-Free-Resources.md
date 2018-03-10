@@ -7,7 +7,7 @@ The following sections introduce some of the tools you can use to build your gam
   
 
 * [Scratch](https://github.com/leemet16/game-design-toolkit/wiki/Scratch) (Free!)
-* [Kodu](https://github.com/leemet16/game-design-toolkit/wiki/Kodu)  (Free!)
+* [Kodu](Kodu-Game-Lab)  (Free!)
 * [ARIS](https://github.com/leemet16/game-design-toolkit/wiki/ARIS)  (Free!)
 * [GameMaker Studio 2](https://github.com/leemet16/game-design-toolkit/wiki/https://github.com/leemet16/game-design-toolkit/wiki/GameMaker-Studio) (Education Licenses | Free to Try)
 * [ZAPWORKS](https://github.com/leemet16/game-design-toolkit/wiki/ZAPWORKS) (Education Licenses | Free to Try)
