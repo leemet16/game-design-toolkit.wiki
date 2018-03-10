@@ -10,7 +10,6 @@ The following sections introduce some of the tools you can use to build your gam
 * [Kodu](Kodu-Game-Lab)  (Free!)
 * [ARIS](ARIS)  (Free!)
 * [GameMaker Studio 2](GameMaker-Studio) (Education Licenses | Free to Try)
-* [ZAPWORKS](ZAPWORKS) (Education Licenses | Free to Try)
 
 # Interactivity
 Review the tools listed above and decide on a tool to use for developing your game. Consider the type of game you are creating, the resources available, and the skills of your team.
