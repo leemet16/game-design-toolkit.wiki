@@ -1,6 +1,7 @@
 # Overview
-ARIS (free!)
-* https://fielddaylab.org/make/aris/
+[ARIS](https://fielddaylab.org/make/aris/) is free! And - it is a tool to that you can use to make [Augmented Reality](https://www.edsurge.com/news/2015-11-02-how-to-transform-your-classroom-with-augmented-reality) games for iOS (iPhones and iPads).  
+ 
+
 
 
 # Getting Started
