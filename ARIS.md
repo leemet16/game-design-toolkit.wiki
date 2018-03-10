@@ -10,7 +10,7 @@ Going down this path for creating a game is pretty exciting. The world is still 
 Along with the excitement and potential of such approaches, also keep in mind that the games created are **only** playable on Apple mobile devices.  
 
 # Getting Started
-
+A great place to get started is the [ARIS Basics online course](https://fielddaylab.wisc.edu/courses/aris). This course is a series of short videos that provide an excellent walk-through of working with ARIS and creating a first game. There are additional courses available including [Augmented Reality](https://fielddaylab.wisc.edu/courses/aris-ar) and [Neighbourhood Tour](https://fielddaylab.wisc.edu/courses/aris-neighborhood-tour).
 
 # Sample Games
 
