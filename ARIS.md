@@ -12,6 +12,13 @@ Along with the excitement and potential of such approaches, also keep in mind th
 # Getting Started
 A great place to get started is the [ARIS Basics online course](https://fielddaylab.wisc.edu/courses/aris). This course is a series of short videos that provide an excellent walk-through of working with ARIS and creating a first game. There are additional courses available including [Augmented Reality](https://fielddaylab.wisc.edu/courses/aris-ar) and [Neighbourhood Tour](https://fielddaylab.wisc.edu/courses/aris-neighborhood-tour).
 
+There are some additional Game Recipes and Tutorials to help you learn to work with ARIS:
+* [Game Recipe: Job at the Hill House](http://manual.arisgames.org/tutorials/my-first-game---job-at-the-hill-house)
+* [ARIS 101 Workbook](https://docs.google.com/document/d/134DPVmFSEA7cCIKjTMDasDzdsdluctyvl7Gl1hda96A/edit)
+
+
+There's also an [active online community](https://fielddaylab.wisc.edu/forums/viewforum.php?f=1) where you can connect with other ARIS enthusiasts and share, learn and debug.
+
 # Sample Games
 
 * Forums: https://fielddaylab.wisc.edu/forums/viewforum.php?f=1
