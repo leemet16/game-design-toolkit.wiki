@@ -1,5 +1,12 @@
+# Overview
 ARIS (free!)
 * https://fielddaylab.org/make/aris/
+
+
+# Getting Started
+
+# Sample Games
+
 * Forums: https://fielddaylab.wisc.edu/forums/viewforum.php?f=1
 * Online Courses: 
 * ARIS Basics https://fielddaylab.wisc.edu/courses/aris
