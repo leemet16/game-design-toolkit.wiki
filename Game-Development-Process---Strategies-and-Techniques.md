@@ -21,6 +21,10 @@ Check out some of these videos for inspiration:
 
 ![Activity!!](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity.png)<br>
 Work as a team and come up with ideas for your game. Use the [Game Design Canvas](https://github.com/leemet16/game-design-toolkit/blob/master/templates/Game%20Design%20Canvas.pdf) to help generate and document your ideas. 
+
+As you get started with the template, use a set of stickies to capture ideas. Place the stickies on the relevant section of the canvas. A stickie note is easy to move, rearrange or remove.
+
+The canvas introduces the [MDA Framework](The-MDA-Framework) - helpful for thinking about perspectives and what is needed in a game.
  
 ## Plan & Prototype
 
