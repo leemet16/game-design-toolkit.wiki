@@ -1,0 +1,17 @@
+We've already mentioned that building a video game is a [team sport](Game-Development-is-a-Team-Sport). And you may have noticed that as we introduced different development tools ([Scratch](Scratch), [Kodu](Kodu-Game-Lab), [ARIS](ARIS), and [GameMaker Studio](GameMaker-Studio)) we made a point of calling out communities.
+
+Creating a video game requires creativity, problem solving, patience, technical skills, artist skills, and collaboration. There are many tools, techniques and efforts to pull together. To increase the odds of success we engage with the video game development communities. Some communities:
+* The other teams in your class that are also participating in this challenge
+* People that you connect with in the discussion forms connected to the tools and approaches you're using for your project
+* Game Players
+* Other Game Developers
+
+Game development (and software development in general), becomes more enjoyable as you connect and collaborate with more people. Take time to share ideas, to bring forward problems and challenges, and to help others solve their issues. A community becomes valuable as you both ask for help and as you provide help to others.
+
+![Activity!!](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity.png)<br>
+In your Game Development Journal, record examples of:
+1. How you used a community to solve a problem.
+2. How you helped someone else from the community solve a problem.
+
+Reference
+A decade of programming games for learning: From tools to communities, Kafai and Burke 
