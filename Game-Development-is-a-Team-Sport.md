@@ -14,3 +14,4 @@ Ever wonder about people that develop software? Check out these videos:
 * [Mario Ponce - programmer](https://youtu.be/2Hjodq3JdoI)
 * [Lisa Lang - fashion designer](https://youtu.be/WVQe1ZE7FtU)
 * [Katrina Owen - managing projects](https://youtu.be/MjKwvdF7SrA)
+* [Alicia Carr - programmer and activist](https://youtu.be/u4tq9Ef5czw)
