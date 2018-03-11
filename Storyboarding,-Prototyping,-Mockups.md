@@ -8,6 +8,8 @@ List the details of your game and take into consideration everything about the g
 
 Finally, put these concepts all together into a design document, something like a movie script that contains everything about your game.
 
+Lessons in prototyping
+
 ## Hints/Tips:
 * Prototypes should never take too much time
 * Digital prototypes aren’t supposed to look pretty
