@@ -1,15 +1,20 @@
-
+How to bring your design to life!
 
 Come up with an idea for a game.
+
 Create storyboards and rough sketches of your game world, the main characters, and the action.
-List the details of your game and take into consideration everything about the game “universe.”
+
+List the details of your game and take into consideration everything about the game's “universe.”
+
 Finally, put these concepts all together into a design document, something like a movie script that contains everything about your game.
 
-Prototypes Should Never Take Too Much Time
-Digital Prototypes Aren’t Supposed To Look Pretty
-Prototypes Should Solve Problems And Answer Questions
-Some Ideas Only Work Well In Your Head
+## Hints/Tips:
+* Prototypes should never take too much time
+* Digital prototypes aren’t supposed to look pretty
+* Prototypes should solve problems and answer questions
+* Some ideas only work well in your head
 
+## Resources:
 http://finegamedesign.com/script/
 
 https://mayraitup.com/2012/11/05/10-great-tools-for-storyboarding/
@@ -22,6 +27,7 @@ https://www.gamecareerguide.com/features/622/paper_prototyping_5_facts_for_.php?
 
 ## Examples
 * [Paper Prototype Game Design](https://www.youtube.com/watch?v=y5U645KA5NM)
+* [Storyboard for game](https://www.youtube.com/watch?v=cHWcp1EQkmQ)
 
 Examples of Some iPad focused paper prototypes:
 * [Game Design Fundamentals - Game Paper Prototyping](https://www.youtube.com/watch?v=k-nfWQLmlMk)
