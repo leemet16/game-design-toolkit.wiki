@@ -3,6 +3,7 @@ To ensure that your game reaches it's goal it will be necessary to obtain feedba
 Here's some background on the value and process of playtesting: Watch this video
 [Playtesting](https://www.youtube.com/watch?v=on7endO4lPY)
 
+![Feedback](https://github.com/leemet16/game-design-toolkit/blob/master/images//game-survey.jpeg.jpg)
 
 GET FEEDBACK EARLY AND OFTEN
 
