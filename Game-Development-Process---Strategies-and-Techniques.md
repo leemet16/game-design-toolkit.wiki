@@ -24,7 +24,7 @@ Work as a team and come up with ideas for your game. Use the [Game Design Canvas
  
 ## Plan & Prototype
 
-### Interactivity
+![Activity!!](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity.png)<br>
 Create a prototype. Use the Game Design Canvas from earlier to guide the creation of your prototype.
 
 ## Playtest
