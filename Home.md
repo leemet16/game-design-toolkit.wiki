@@ -1,10 +1,9 @@
+![Challenge!!](https://github.com/leemet16/game-design-toolkit/blob/master/images/challenge.png)<br>
 Welcome to the game-design-toolkit wiki!
 
 The Game Design Toolkit has links to many resources, guidance, and interactivities all entered around helping you and your team to build a great game.
 
-![Challenges!!](https://github.com/leemet16/game-design-toolkit/blob/master/images/challenge.png)<br>
 Your challenge is to use this Game Design Toolkit to create an educational Video Game for elementary school kids. Those kids and their teacher will be your target audience. You will need to get to know the teacher, the students and a portion of their curriculum. 
-
 
 If you are a teacher, we encourage you to visit the associated educator focused pages and to learn about facilitating the use of this guide with your high-school level class. 
   
