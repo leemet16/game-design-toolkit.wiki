@@ -18,3 +18,5 @@ https://www.helpshift.com/blog/in-game-feedback/
 Unsure of how to formulate the questions for the users, read this:
 
 https://blog.instabug.com/2017/05/what-to-ask-mobile-app-beta-testers/
+
+![Activity!!](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity.png)<br>
