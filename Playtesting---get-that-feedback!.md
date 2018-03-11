@@ -1,0 +1,20 @@
+To ensure that your game reaches it's goal it will be necessary to obtain feedback from other students (classmates) and intended users at various stages in the development process. The student feedback can help you modify your game at various stages to ensure that the game remains effective.
+
+Here's some background on the value and process of playtesting: Watch this video
+[Playtesting](https://www.youtube.com/watch?v=on7endO4lPY)
+
+
+GET FEEDBACK EARLY AND OFTEN
+
+Explore multiple ways to obtain that feedback from playtesting:
+* Questionnaire
+* Survey
+* Rating System
+* Direct Feedback
+
+Make it as easy as possible for the player to provide feedback to you - even consider developing a channel within the game to provide feedback.
+https://www.helpshift.com/blog/in-game-feedback/
+
+Unsure of how to formulate the questions for the users, read this:
+
+https://blog.instabug.com/2017/05/what-to-ask-mobile-app-beta-testers/
