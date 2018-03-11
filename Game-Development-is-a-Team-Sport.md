@@ -18,3 +18,10 @@ The video game development team has many roles, such as:
 * Audio Specialist
 * Project Manager
 * and each person on the team can help the effort by taking on one or more roles.
+
+Ever wonder about people that develop software? Check out this series of videos "I am a Developer":
+* [Amy Dickens - sound and music](https://youtu.be/EkWzOTsKvz8)
+* [Mario Ponce - programmer](https://youtu.be/2Hjodq3JdoI)
+* [Lisa Lang - fashion designer](https://youtu.be/WVQe1ZE7FtU)
+* [Katrina Owen - managing projects](https://youtu.be/MjKwvdF7SrA)
+* 
