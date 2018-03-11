@@ -1,4 +1,6 @@
-Like other teams, to succeed we need many skills, many perspectives, flexibility and a willingness to work together. Think about playing basketball - there are five players on the team. Each player understands the rules of the game, can run, dribble and shoot. But - some players are more focused on defence or passing, while other players are focused on blocking or scoring. Everyone on a game development team is focused on producing [a good game](Characteristics-of-successful-games) - a game that appeals to many game players and provides a positive experience. The video game development team has many roles, such as:
+Like other teams, to succeed we need many skills, many perspectives, flexibility and a willingness to work together. Think about playing basketball - there are five players on the team. Each player understands the rules of the game, can run, dribble and shoot. But - some players are more focused on defence or passing, while other players are focused on blocking or scoring. Similar scenarios play out in theatre, movies, music (bands or orchestras), and most creative endeavours.   
+
+Everyone on a game development team is focused on producing [a good game](Characteristics-of-successful-games) - a game that appeals to many game players and provides a positive experience. The video game development team has many roles, such as:
 * Programmer: Coding the game
 * Artist: [Graphics and art](Visual-and-audio-considerations)
 * Designer: Story, documentation and game mechanics. Meeting and working with game players.
