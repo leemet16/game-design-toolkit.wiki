@@ -10,7 +10,7 @@ The following sections introduce some of the tools you can use to build your gam
 * [ARIS](ARIS)  (Free!)
 * [GameMaker Studio 2](GameMaker-Studio) (Education Licenses | Free to Try)
 
-# Interactivity
+![Activity!!](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity.png)<br>
 Review the tools listed above and decide on a tool to use for developing your game. Consider the type of game you are creating, the resources available, and the skills of your team.
 * Why did you pick the tool that you did?
 * How does the tool support the type of game that you want to create?
