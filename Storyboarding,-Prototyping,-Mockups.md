@@ -8,7 +8,8 @@ List the details of your game and take into consideration everything about the g
 
 Finally, put these concepts all together into a design document, something like a movie script that contains everything about your game.
 
-![Lessons](https://github.com/leemet16/game-design-toolkit/blob/master///game-survey.jpeg.jpg)
+![Lessons](https://github.com/leemet16/game-design-toolkit/lessonsinprototyping.png)
+
 
 Lessons in prototyping
 
