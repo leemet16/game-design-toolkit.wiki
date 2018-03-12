@@ -23,5 +23,3 @@ Consider the following:
 * Whether interactive storytelling elements will be used (depends on capabilities of platform)
   *  What choices players should be given 
   *  How these choices affect the overall story
-
-# Interactive/Emergent Storytelling
