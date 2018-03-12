@@ -16,7 +16,7 @@ Explore multiple ways to obtain that feedback from playtesting:
 Make it as easy as possible for the player to provide feedback to you - even consider developing a channel within the game to provide feedback.
 https://www.helpshift.com/blog/in-game-feedback/
 
-Unsure of how to formulate the questions for the users, read this:
+Unsure of how to formulate the questions for the users?? read this:
 
 https://blog.instabug.com/2017/05/what-to-ask-mobile-app-beta-testers/
 
