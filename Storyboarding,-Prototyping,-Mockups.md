@@ -8,7 +8,7 @@ How to bring your game design to life:
 
 1. Finally, put these concepts all together into a design document, something like a movie script that contains everything about your game.
 
-![Lessons](https://github.com/leemet16/game-design-toolkit/blob/master/images//lessons in prototyping.png)
+![Lessons](https://github.com/leemet16/game-design-toolkit/blob/master/lessons%20in%20prototyping.png)
 
 
 
@@ -38,5 +38,4 @@ Examples of Some iPad focused paper prototypes:
 * [Game Design Fundamentals - Game Paper Prototyping](https://www.youtube.com/watch?v=k-nfWQLmlMk)
 * [Runsii - Games Paper Prototype](https://www.youtube.com/watch?v=x48qOA2Z_xQ)
 * [Virtual Surgery Game](https://www.youtube.com/watch?v=PNcPQDCEjtA)
-
 
