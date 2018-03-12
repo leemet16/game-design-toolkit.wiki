@@ -62,8 +62,10 @@ Ask yourself the following questions when trying to determine whether or not you
 * Will narration be used to tell the story?
 * Will dialogue be used?
 
-Example of action based game that does not use narration or dialogue to tell its story:<br/>
-**LIMBO - Trailer** ~1:00<br/>
+Example of action based game that does not use narration or dialogue to tell its story:
+
+**LIMBO - Trailer** ~1:00
+
 <a href="https://www.youtube.com/embed/Y4HSyVXKYz8
 " target="_blank"><img src="http://img.youtube.com/vi/Y4HSyVXKYz8/0.jpg" 
 alt="Video Image" width="340" height="280" border="10" /></a>
