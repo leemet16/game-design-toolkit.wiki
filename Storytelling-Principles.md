@@ -1,5 +1,3 @@
-(incomplete)
-
 Should your game have a story? Does it need a story? 
 
 Unlike movies, TV shows, and novels, games do not require a story in order to appeal to audiences and be successful (Tetris is a good example of that). Ultimately, the most crucial aspect of a game is its gameplay and the level of interactivity players experience (Lee).
@@ -17,13 +15,21 @@ This is a key aspect that differentiates games from mediums like television and 
 Storylines that change and adapt based on the decisions players make are referred to as “emergent storylines”. In order to better understand this, consider the following two games. One allows players to make decisions that affect their path in the game and how the story unfolds. The other game has a set path and story.
 * (insert examples--maybe two videos showing two different types of game play)
 
+Ask yourself the following questions when trying to determine whether or not your storyline should be static or emergent:
+* Does the game creation tool you're using allow you to create an emergent storyline?
+* (insert additional questions)
+
 ## Player Choices
-(requires further research)
+(incomplete)
 *  What choices should players be given? 
 *  How do these choices affect the overall story?
 
+# Story
+(incomplete)
+(First need to confirm best way of developing story--before game is designed or as game is designed. One article states that it is better to define the story as the game is being developed in order to work within the limitations of the game creation tool being used.)
+
 # Characters
-(requires further research)
+(incomplete)
 
 (explain why character design is important to narrative process with reference)
 
@@ -33,9 +39,10 @@ Storylines that change and adapt based on the decisions players make are referre
 * What are the main character’s long and short term goals?
 * Do the characters have background stories? Is it important that players know these stories?
 * Is the story being told from the point of view of a specific character(s)?
+* Are these characters compelling? Will players care about them?
 
 # Setting
-(requires further research)
+(incomplete)
 
 * Where does this game take place?
 * Does this game take place in a fictional universe or the real world?
@@ -43,13 +50,18 @@ Storylines that change and adapt based on the decisions players make are referre
 * How will you design the game to convey this setting?
 
 # Background Story
-(requires further research)
+(incomplete)
 
 * Is there a background story?
 * Do players need to know this story in order to understand the game?
 * How will you design the game to convey this story?
 
 # Narration and Dialogue
+(incomplete)
 
+* Will narration be used to tell the story?
+* Will dialogue be used?
 
-
+Example of action based game that does not use narration or dialogue to tell its story:
+**LIMBO - Trailer** ~1:00
+<iframe width="560" height="315" src="https://www.youtube.com/embed/Y4HSyVXKYz8" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
