@@ -13,7 +13,7 @@ Also, understand that creating a story for a game is much different from creatin
 The key aspect that differentiates games from mediums like television and novels is that they’re interactive. Audiences watching a movie are passive viewers. No action of their own will impact how the story is told. Games, on the other hand, require players to be active viewers who step into the experience and make decisions. Depending on the capabilities of the game creation tool you use and how you choose to design your game, these decisions can have an impact on the story being told. 
 
 Storylines that change and adapt based on the decisions players make are referred to as “emergent storylines” (reference). In order to better understand this, consider the following two games. One allows players to make decisions that affect their path in the game and how the story unfolds. The other game has a set path and story.
-* (insert examples)
+* (insert examples--maybe two videos showing two different types of game play)
 
 Story vs. plot?
 
