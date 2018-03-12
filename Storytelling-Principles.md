@@ -17,6 +17,9 @@ This is a key aspect that differentiates games from mediums like television and 
 Storylines that change and adapt based on the decisions players make are referred to as “emergent storylines”. In order to better understand this, consider the following two games. One allows players to make decisions that affect their path in the game and how the story unfolds. The other game has a set path and story.
 * (insert examples--maybe two videos showing two different types of game play)
 
+## Player Choices
+(requires further research)
+
 # Characters
 (requires further research)
 
