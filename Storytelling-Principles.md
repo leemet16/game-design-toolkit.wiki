@@ -32,6 +32,7 @@ Storylines that change and adapt based on the decisions players make are referre
 * Do the characters have specific personalities and/or moods that you want to convey?
 * What is the main character’s long and short term goals?
 * What are the characters’ background stories? Is it important that players know their stories?
+* Is the story being told from the point of view of a specific character/characters?
 
 # Setting
 (requires further research)
