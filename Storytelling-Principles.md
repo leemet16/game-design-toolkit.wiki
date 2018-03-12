@@ -72,14 +72,20 @@ alt="Video Image" width="340" height="280" border="10" /></a>
 
 (consider adding the following videos from Extra Credits:
 
+**Bad Writing - Why Most Games Tell Bad Stories - Extra Credits** ~6:36
+
 <a href="https://www.youtube.com/watch?v=KG1ziCvLkJ0
 " target="_blank"><img src="http://img.youtube.com/vi/KG1ziCvLkJ0/0.jpg" 
 alt="Video Image" width="340" height="280" border="10" /></a>
 
+**Word Choice - How to Handle Exposition in Games - Extra Credits** ~7:02
+
 <a href="https://www.youtube.com/watch?v=5j1PXhkXJ2A&index=130&list=PLB9B0CA00461BB187&t=0s
-" target="_blank"><img src="http://img.youtube.com/vi/5j1PXhkXJ2A&index=130&list=PLB9B0CA00461BB187&t=0s/0.jpg" 
+" target="_blank"><img src="http://img.youtube.com/vi/5j1PXhkXJ2A&index=130&list=PLB9B0CA00461BB187/0.jpg" 
 alt="Video Image" width="340" height="280" border="10" /></a>
 
+**How To Start Your Game Narrative - Design Mechanics First - Extra Credits** ~4:59
+
 <a href="https://www.youtube.com/watch?v=22HoViH4vOU&t=2s
-" target="_blank"><img src="http://img.youtube.com/vi/22HoViH4vOU&t=2s/0.jpg" 
+" target="_blank"><img src="http://img.youtube.com/vi/22HoViH4vOU/0.jpg" 
 alt="Video Image" width="340" height="280" border="10" /></a>
