@@ -83,3 +83,5 @@ alt="Video Image" width="340" height="280" border="10" /></a>
 <a href="https://www.youtube.com/watch?v=22HoViH4vOU&t=2s
 " target="_blank"><img src="http://img.youtube.com/vi/22HoViH4vOU/0.jpg" 
 alt="Video Image" width="340" height="280" border="10" /></a>
+
+(include activities where students develop some of these elements (background story, characters, etc.) for their game)
