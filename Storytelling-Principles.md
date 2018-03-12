@@ -19,6 +19,8 @@ Storylines that change and adapt based on the decisions players make are referre
 
 ## Player Choices
 (requires further research)
+*  What choices players should be given 
+*  How these choices affect the overall story
 
 # Characters
 (requires further research)
@@ -50,7 +52,3 @@ Storylines that change and adapt based on the decisions players make are referre
 
 
 
-
-* Whether interactive storytelling elements will be used (depends on capabilities of platform)
-  *  What choices players should be given 
-  *  How these choices affect the overall story
