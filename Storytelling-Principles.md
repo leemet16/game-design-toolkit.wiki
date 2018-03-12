@@ -17,6 +17,18 @@ This is a key aspect that differentiates games from mediums like television and 
 Storylines that change and adapt based on the decisions players make are referred to as “emergent storylines”. In order to better understand this, consider the following two games. One allows players to make decisions that affect their path in the game and how the story unfolds. The other game has a set path and story.
 * (insert examples--maybe two videos showing two different types of game play)
 
+# Characters
+(requires further research)
+
+(explain why character design is important to narrative process with reference)
+
+Who is the main character?
+Are there secondary characters? Who are they?
+Do the characters have specific personalities and/or moods that you want to convey?
+What is the main character’s long and short term goals?
+What are the characters’ background stories? Is it important that audiences know their stories?
+
+
 Story vs. plot?
 
 Consider the following:
