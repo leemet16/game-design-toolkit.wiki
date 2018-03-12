@@ -1,14 +1,14 @@
 How to bring your design to life!
 
-Come up with an idea for a game.
+1. * Come up with an idea for a game.
 
-Create storyboards and rough sketches of your game world, the main characters, and the action.
+1. * Create storyboards and rough sketches of your game world, the main characters, and the action.
 
-List the details of your game and take into consideration everything about the game's “universe.”
+1. * List the details of your game and take into consideration everything about the game's “universe.”
 
-Finally, put these concepts all together into a design document, something like a movie script that contains everything about your game.
+1. * Finally, put these concepts all together into a design document, something like a movie script that contains everything about your game.
 
-![Lessons](https://github.com/leemet16/game-design-toolkit/blob/master/images//lessonsinprototyping.png)
+![Lessons] (https://github.com/leemet16/game-design-toolkit/blob/master/images/lessons in prototyping.png)
 
 
 Lessons in prototyping
