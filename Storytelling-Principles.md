@@ -22,18 +22,32 @@ Storylines that change and adapt based on the decisions players make are referre
 
 (explain why character design is important to narrative process with reference)
 
-Who is the main character?
-Are there secondary characters? Who are they?
-Do the characters have specific personalities and/or moods that you want to convey?
-What is the main character’s long and short term goals?
-What are the characters’ background stories? Is it important that audiences know their stories?
+* Who is the main character?
+* Are there secondary characters? Who are they?
+* Do the characters have specific personalities and/or moods that you want to convey?
+* What is the main character’s long and short term goals?
+* What are the characters’ background stories? Is it important that players know their stories?
+
+# Setting
+(requires further research)
+
+* Where does this game take place?
+* Does this game take place in a fictional universe or the real world?
+* Does this game take place in the past, present, or future?
+* How will you design the game to convey the setting?
+
+# Background Story
+(requires further research)
+
+* Is there a background story?
+* Do payers need to know this story in order to understand the game?
+* How will you design the game to convey this story?
+
+# Narration and Dialogue
 
 
-Story vs. plot?
 
-Consider the following:
-* Background story
-* Characters, setting
+
 * Whether interactive storytelling elements will be used (depends on capabilities of platform)
   *  What choices players should be given 
   *  How these choices affect the overall story
