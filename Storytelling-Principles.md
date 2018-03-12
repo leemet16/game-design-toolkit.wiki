@@ -70,7 +70,7 @@ Example of action based game that does not use narration or dialogue to tell its
 " target="_blank"><img src="http://img.youtube.com/vi/Y4HSyVXKYz8/0.jpg" 
 alt="Video Image" width="340" height="280" border="10" /></a>
 
-(consider adding the following videos from Extra Credits:
+(consider adding videos from Extra Credits such as...:)
 
 **Bad Writing - Why Most Games Tell Bad Stories - Extra Credits** ~6:36
 
@@ -81,7 +81,7 @@ alt="Video Image" width="340" height="280" border="10" /></a>
 **Word Choice - How to Handle Exposition in Games - Extra Credits** ~7:02
 
 <a href="https://www.youtube.com/watch?v=5j1PXhkXJ2A&index=130&list=PLB9B0CA00461BB187&t=0s
-" target="_blank"><img src="http://img.youtube.com/vi/5j1PXhkXJ2A&index=130&list=PLB9B0CA00461BB187/0.jpg" 
+" target="_blank"><img src="http://img.youtube.com/vi/PLB9B0CA00461BB187/0.jpg" 
 alt="Video Image" width="340" height="280" border="10" /></a>
 
 **How To Start Your Game Narrative - Design Mechanics First - Extra Credits** ~4:59
