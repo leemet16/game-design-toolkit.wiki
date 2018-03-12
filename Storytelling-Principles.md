@@ -4,7 +4,7 @@ Should your game have a story? Does it need a story?
 
 Unlike movies, TV shows, and novels, games do not require a story in order to appeal to audiences and be successful (Tetris is a good example of that). Ultimately, the most crucial aspect of a game is its gameplay and the level of interactivity players experience (Lee).
 
-If you are, however, considering incorporating storytelling elements into your game, ask yourself the following questions:
+If you are, however, considering incorporating storytelling elements into your game, ask yourself the following questions:<br>
 (insert questions)
 
 Also, understand that creating a story for a game is much different from creating a story for a book, movie, TV show, etc. You may have a great idea for a story but whether or not it translates to a great story in your game will depend on how well you integrate it into this medium. The following paragraphs will help you understand what considerations you must make in order to be successful.
@@ -12,7 +12,8 @@ Also, understand that creating a story for a game is much different from creatin
 # Emergent Storyline
 The key aspect that differentiates games from mediums like television and novels is that they’re interactive. Audiences watching a movie are passive viewers. No action of their own will impact how the story is told. Games, on the other hand, require players to be active viewers who step into the experience and make decisions. Depending on the capabilities of the game creation tool you use and how you choose to design your game, these decisions can have an impact on the story being told. 
 
-Storylines that change and adapt based on the decisions players make are referred to as “emergent storylines”. In order to better understand this, consider the following two games. One allows players to make decisions that affect their path in the game and how the story unfolds. The other game has a set path and story.
+Storylines that change and adapt based on the decisions players make are referred to as “emergent storylines” (reference). In order to better understand this, consider the following two games. One allows players to make decisions that affect their path in the game and how the story unfolds. The other game has a set path and story.<br>
+(insert examples)
 
 Story vs. plot?
 
