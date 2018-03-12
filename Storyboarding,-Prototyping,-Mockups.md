@@ -10,6 +10,7 @@ How to bring your game design to life:
 
 ![Lessons](https://github.com/leemet16/game-design-toolkit/blob/master/images//lessons in prototyping.png)
 
+![](https://github.com/leemet16/game-design-toolkit/blob/master/images//lessons in prototyping.png)
 
 
 
