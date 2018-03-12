@@ -85,3 +85,5 @@ alt="Video Image" width="340" height="280" border="10" /></a>
 alt="Video Image" width="340" height="280" border="10" /></a>
 
 (include activities where students develop some of these elements (background story, characters, etc.) for their game)
+
+(link to gameplay design canvas to reduce redundancy)
