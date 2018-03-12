@@ -19,6 +19,4 @@ I was reviewing some TED Talks today and found these to be interesting:
 Here's a good resource
 https://en.wikibooks.org/wiki/Video_Game_Design/Design
 
-Any way to organize the pages on the right under different headers (e.g. students and educators)? We'll have a ton of pages listed once we get all the educator pages written as well.
-
 For interactivities/teaming - do we guide the user to fork the toolkit and use GitHub for their project? 
