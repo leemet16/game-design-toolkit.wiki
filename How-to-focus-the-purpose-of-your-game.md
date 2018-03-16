@@ -3,6 +3,7 @@ Why are you creating this game? It's not just so your player can have fun, altho
 
 ## Action Mapping
 ![Action Mapping](http://blog.cathy-moore.com/wp-content/432x352xeverything-supports-goal.png.pagespeed.ic.cjiR-6Tasl.png)
+
 To help us do this, read the blog [linked here](http://blog.cathy-moore.com/online-learning-conference-anti-handout) to learn about a process called Action Mapping.
 
 
