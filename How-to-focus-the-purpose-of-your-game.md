@@ -9,9 +9,19 @@ To help us do this, read the blog [linked here](http://blog.cathy-moore.com/onli
 Action mapping helps us to do a number of things. It helps us to:
 1. identify what the goal of our training is;
 2. identify what the player needs to "do" in order to achieve that goal;
-4. design our game's activities around these actions; and,
+4. design our [game's activities](https://github.com/leemet16/game-design-toolkit/wiki/Game-Development-Process---Strategies-and-Techniques) around these actions; and,
 3. determine what content the player needs to know in order to successfully complete the game's activities.
 
-For example, perhaps the goal of your game is to increase the players knowledge of country names. In order to achieve this goal your players need to be able to recall country names when looking at a world map. Your game could simply be having the players identify countries on a world map, adding some game mechanics around that to make it fun and interesting (e.g. how many countries can you identify in 1 minute, compare your score with your friends). With the game in this example, you may not need to teach any content as the repetitive nature of the game will be the mechanism that allows learning to occur.
+When identifying the actions the player needs to "do", use verbs to describe those actions. [Here](https://github.com/leemet16/game-design-toolkit/blob/master/templates/BloomsTaxonomyTableActionWords.pdf) is a list of common verbs that are used. An example of an action could be "sort the letters correctly into the vowel and consonant buckets", "sort" being the word. Already just from the verb "sort", you can already think of a game activity that will allow them to do this.
 
--tie in MDA
+Another example, perhaps the goal of your game is to increase the players knowledge of country names. In order to achieve this goal your players need to be able to recall country names when looking at a world map. Your game could simply be having the players identify countries on a world map, adding some game mechanics around that to make it fun and interesting (e.g. how many countries can you identify in 1 minute, compare your score with your friends). With the game in this example, you may not need to teach any content as the repetitive nature of the game will be the mechanism that allows learning to occur.
+
+![Activity!!](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity.png)<br>
+
+In your teams use [this worksheet](https://github.com/leemet16/game-design-toolkit/blob/master/templates/Action%20Mapping%20Worksheet.pdf) identify:
+1. the goal of your game;
+2. what actions the player needs to do to meet that goal;
+3. what activities you could do to make the do those actions; and,
+4. what information they need in order to do those activities.
+
+The template has room for four actions, however you could have less or more than this.
