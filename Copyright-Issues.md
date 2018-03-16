@@ -1,3 +1,9 @@
+**YouTube Copyright Basics** ~5:41
+
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=watch?v=Cp1Jn4Q0j6E
+" target="_blank"><img src="http://img.youtube.com/vi/watch?v=Cp1Jn4Q0j6E/0.jpg" 
+alt="Video Image" width="340" height="280" border="10" /></a>
+
 You found the perfect asset (image, sounds, etc.) to use for your game, can you use it? Not necessarily. Copyright law protects original creative expressions that are written, drawn, or recorded in someway. We need to give credit to those who create that asset in the first place or else we are technically stealing their work. You cannot reproduce, translate, perform, adapt, or transform copyright protected materials without permission from their creator.
 
 How to we navigate these issues? Good news is that when you go to a website to download assets, such as www.freesound.org, there are licenses applied to each download. Make sure you check the license of any materials you are downloading and understand what the license means. On this site in particular, if you don't want to purchase assets, you want to look for assets licensed as "Creative Commons" or "Attribution-NonCommercial". 
