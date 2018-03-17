@@ -9,6 +9,7 @@ Here are the activities that you've been asked to complete in building your game
 * Be a Member of the Community
 * Fork this Game Design Toolkit
 * Create a Kanban board
+* Game Development Journal
 
 
 
