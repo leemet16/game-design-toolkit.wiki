@@ -8,8 +8,19 @@ The Mechanics, Dynamics and Aesthetics (**MDA**) framework suggests that there a
 
 When we create a game we keep both perspectives in mind and, most importantly, recognize that a change driven from one perspective will impact and drive change for the other perspective. So if we make a change to an algorithm it is likely to change how we are able to generate an emotional response from the game player. Conversely, if we strive to generate a new or different emotional response from the game player, then we impact the mechanics.
 
-# Emotional Responses  
+![Activity!!](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity.png)<br>
+Take a moment as a team and talk about the games each of you enjoys playing. What makes the game enjoyable? 
 
+# Emotional Responses  
+You should have noticed that your team likes a variety of games - for a variety of reasons. In general, games will generate one or more emotional responses. Some of the emotional response could be (but not limited to):
+* Fantasy
+* Challenge
+* Fellowship
+* Discovery
+* Expression 
+
+# Summary
+As you design your game, consider the game-player perspective and the emotional responses you are trying to create.
 
 # References
 
