@@ -1,10 +1,24 @@
-Make this an activity
-keep a journal of your game development efforts!
+Reflection is an important learning technique. Reflecting on our efforts, progress, collaborations, successes and challenges helps us to grow, understand and improve.
 
-And have it feed into the assessment?
+A Game Development Journal contains your reflections on your journey in building a video game. A Game Development Journal could be a series of [Tweets](https://twitter.com), [Instagrams](https://www.instagram.com), [Gists](https://gist.github.com/), or entries in a [paper journal](https://www.fastcompany.com/3059321/how-to-buy-a-paper-notebook-that-brings-you-joy). 
+
+![Activity!!](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity.png)<br>
+keep a journal of your game development efforts! Every day that you work on the project, create a short, reflective entry in your Game Development Journal.
 
 
-References
+
+
+# References
+
+Dunlap, J. C. (2005). Changes in Students' Use of Lifelong Learning Skills During a Problem‐based Learning Project. Performance Improvement Quarterly, 18(1), 5-33.
+
+Hopkins, G. (2010). Journal Writing Every Day: Teachers Say It Really Works! Retrieved March 17, 2018, from http://www.educationworld.com/a_curr/curr144.shtml
+
+Johnson, P. (2012, September 05). Should programmers keep a handwritten journal? Retrieved March 17, 2018, from https://www.itworld.com/article/2720861/unified-communications/should-programmers-keep-a-handwritten-journal-.html
+
+https://gist.github.com/sent-hil/3444793
+https://gist.github.com/
+https://www.itworld.com/article/2720861/unified-communications/should-programmers-keep-a-handwritten-journal-.html
 
 https://spin.atomicobject.com/2014/10/13/keeping-development-journal/
 http://scratched.gse.harvard.edu/resources/creative-computing-design-journal-examples
