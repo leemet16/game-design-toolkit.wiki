@@ -2,6 +2,9 @@ Reflection is an important learning technique. Reflecting on our efforts, progre
 
 A Game Development Journal contains your reflections on your journey in building a video game. A Game Development Journal could be a series of [Tweets](https://twitter.com), [Instagrams](https://www.instagram.com), [Gists](https://gist.github.com/), or entries in a [paper journal](https://www.fastcompany.com/3059321/how-to-buy-a-paper-notebook-that-brings-you-joy). 
 
+![Journal options](https://github.com/leemet16/game-design-toolkit/blob/master/images/ian-schneider-59335-unsplash.jpg)
+Photo by Ian Schneider on Unsplash
+
 ![Activity!!](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity.png)<br>
 Keep a journal of your game development efforts! Every day that you work on the project, create a short, reflective entry in your Game Development Journal.
 
