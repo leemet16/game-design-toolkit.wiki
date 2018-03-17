@@ -1,5 +1,7 @@
 Cagiltay, N. E. (2007). Teaching software engineering by means of computer‐game development: Challenges and opportunities. British Journal of Educational Technology, 38(3), 405-415.
 
+Leutenegger, S., & Edgington, J. (2007, March). A games first approach to teaching introductory programming. In ACM SIGCSE Bulletin (Vol. 39, No. 1, pp. 115-118). ACM.
+
 Thomas, M. K., Ge, X., & Greene, B. A. (2011). Fostering 21st century skill development by engaging students in authentic game design projects in a high school computer programming class. Journal of Educational Computing Research, 44(4), 391-408.
 
 
