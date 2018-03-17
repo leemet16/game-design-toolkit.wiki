@@ -18,4 +18,8 @@ Check out the [GitHub youTube channel](https://www.youtube.com/channel/UC7c3Kb6j
 * [How we build software](https://youtu.be/afvT1c1ii0c)
 
 ![Activity!!](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity.png)<br>
-Fork this Game Design Toolkit and make it your own! 
+[Fork this Game Design Toolkit](https://help.github.com/articles/fork-a-repo/) and make it your own! Once forked you will be able to easily:
+* Create a [Kanban board](Managing-your-project) to manage the team's work
+* Keep track of requests and issues
+* Add, Drop, or Edit pages in this wiki
+* Store code, images, sounds, etc. 
