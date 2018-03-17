@@ -7,3 +7,6 @@ Creating a game is fun - but there are many challenges. Team collaboration is a 
 One tool that you can use is a Kanban board. A Kanban board, at its simplest, is a board with cards. The cards represent the work to be completed. You move cards from left to right on the board - moving from **To Do**, **Doing** and then to **Done**. You can use a software tools like [Trello](https://trello.com) or [Github](https://github.com) to create and manage your Kanban board. Or, you can use some painters tape and sticky notes to make a board on a wall.
 
 ![Simple Kanban board](https://github.com/leemet16/game-design-toolkit/blob/master/images/kanban-sample.png)
+
+![Activity!!](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity.png)<br>
+Create and use a Kanban board to manage your project. Best to start by [forking](Fork-This!) this project.
