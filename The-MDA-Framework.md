@@ -2,7 +2,9 @@ There's the old adage stating "...walk a mile in someone else's shoes..." that r
 
 The Mechanics, Dynamics and Aesthetics (MDA) framework guides us to keep in mind two keep perspectives: the game-player and the game-designer. 
 
-http://gamedevelopertips.com/mechanics-dynamics-aesthetics-game-design-theory-behind-games/
+![MDA Overview](https://github.com/leemet16/game-design-toolkit/blob/master/images/MDAOverview.png)
+
+
 
 # References
 
