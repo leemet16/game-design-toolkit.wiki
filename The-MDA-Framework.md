@@ -12,7 +12,7 @@ When we create a game we keep both perspectives in mind and, most importantly, r
 Take a moment as a team and talk about the games each of you enjoys playing. What makes the game enjoyable? 
 
 # Emotional Responses  
-You should have noticed that your team likes a variety of games - for a variety of reasons. In general, games will generate one or more emotional responses. Some of the emotional response could be (but not limited to):
+You should have noticed that your team likes a variety of games - for a variety of reasons. In general, games will generate one or more emotional responses. Emotional responses for a game could be (but not limited to):
 * Fantasy
 * Challenge
 * Fellowship
