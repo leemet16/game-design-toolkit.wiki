@@ -7,6 +7,8 @@ https://www.tandfonline.com/doi/abs/10.1080/08993408.2016.1210854?src=recsys&jou
 Best practices for designing group projects?
 https://www.cmu.edu/teaching/designteach/teach/instructionalstrategies/groupprojects/design.html
 
+Thomas, M. K., Ge, X., & Greene, B. A. (2011). Fostering 21st century skill development by engaging students in authentic game design projects in a high school computer programming class. Journal of Educational Computing Research, 44(4), 391-408.
+
 I was reviewing some TED Talks today and found these to be interesting:
 
 https://www.ted.com/talks/john_hunter_on_the_world_peace_game
