@@ -1,5 +1,5 @@
 
-Creating a game is fun - but there are many challenges. Team collaboration is The biggest challenges. For instance, does everyone know what: 
+Creating a game is fun - but there are many challenges. Team collaboration is a big challenge! For instance, does everyone know what: 
 * Work needs to be done? 
 * Is being worked on? 
 * What's finished?
