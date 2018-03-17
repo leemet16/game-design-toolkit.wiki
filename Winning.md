@@ -1,8 +1,8 @@
 How do you know if you've successfully created your game?
 
-Have you completed all of the toolkit's interactivities? Each of the interactivities is graded as follows:
+Have you completed all of the toolkit's activities? Each of the activities is graded as follows:
 
-Beyond the interactivities, the goal was to create a video game. The game is also graded according to the following criteria:
+Beyond the activities, the goal was to create a video game. The game is also graded according to the following criteria:
 * Receive positive feedback from your game players
 * Receive positive feedback from the teacher for your game players' class
 * Compile and run bug free
