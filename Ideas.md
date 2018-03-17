@@ -13,7 +13,7 @@ Check out some of these videos for inspiration:
 * [Yuji Naka - Creator of Sonic the Hedgehog, ChuChu Rocket, Samba de Amigo (and many other games)](https://youtu.be/2SQJ8XeArso)
 
 ![Activity!!](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity.png)<br>
-Work as a team and come up with ideas for your game. Use the [Game Design Canvas](https://github.com/leemet16/game-design-toolkit/blob/master/templates/Game%20Design%20Canvas.pdf) to help generate and document your ideas. 
+Work as a team and come up with ideas for your game. Use the [Game Design Canvas](Game-Design-Canvas) to help generate and document your ideas. 
 
 As you get started with the template, use a set of stickies to capture ideas. Place the stickies on the relevant section of the canvas. A stickie note is easy to move, rearrange or remove.
 
