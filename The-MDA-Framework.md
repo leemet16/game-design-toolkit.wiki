@@ -1,5 +1,6 @@
+There's the old adage stating "...walk a mile in someone else's shoes..." that reminds us to consider situations from someone else's viewpoint. In Play-Centric design, we've highlighted the importance of the game player in our design efforts - our efforts revolve around the game-player. What other viewpoints do you think are important when creating a game?
 
-MDA -- Mechanics, Dynamics and Aesthetics
+The Mechanics, Dynamics and Aesthetics (MDA) framework guides us to keep in mind two keep perspectives: the game-player and the game-designer. 
 
 http://gamedevelopertips.com/mechanics-dynamics-aesthetics-game-design-theory-behind-games/
 
