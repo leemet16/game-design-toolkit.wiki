@@ -44,14 +44,3 @@ Being [diverse](https://youtu.be/UXyr-9dstPo), inclusive and bringing together m
 
 ![Activity!!](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity.png)<br>
 Have each member of your team fill out a row in the [Team Roles worksheet](https://github.com/leemet16/game-design-toolkit/blob/master/templates/Team%20Roles.pdf). During the project, roles may change, but it is a good idea to start out thinking about how each person is going to contribute. Revisit the worksheet periodically to make sure that everyone has a clear role and a chance to contribute.  
-
----------
-I was reviewing some TED Talks today and found these to be interesting:
-* https://www.ted.com/talks/john_hunter_on_the_world_peace_game
-* https://www.ted.com/talks/seth_priebatsch_the_game_layer_on_top_of_the_world
-* https://www.ted.com/talks/karoliina_korppoo_how_a_video_game_might_help_us_build_better_cities
-* https://www.ted.com/talks/jane_mcgonigal_gaming_can_make_a_better_world
-* https://www.ted.com/talks/stuart_brown_says_play_is_more_than_fun_it_s_vital
-
-Here's a good resource
-https://en.wikibooks.org/wiki/Video_Game_Design/Design
