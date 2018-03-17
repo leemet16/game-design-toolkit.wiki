@@ -4,6 +4,8 @@ http://gamedevelopertips.com/design-games-around-your-audience/
 Autonomy and motivation in a student-led game development project:
 https://www.tandfonline.com/doi/abs/10.1080/08993408.2016.1210854?src=recsys&journalCode=ncse20
 
+Best practices for designing group projects?
+https://www.cmu.edu/teaching/designteach/teach/instructionalstrategies/groupprojects/design.html
 
 I was reviewing some TED Talks today and found these to be interesting:
 
@@ -14,4 +16,3 @@ https://www.ted.com/talks/jane_mcgonigal_gaming_can_make_a_better_world
 https://www.ted.com/talks/stuart_brown_says_play_is_more_than_fun_it_s_vital
 
 Here's a good resource https://en.wikibooks.org/wiki/Video_Game_Design/Design
-
