@@ -23,15 +23,8 @@ As you get started with the template, use a set of stickies to capture ideas. Pl
 
 The canvas introduces the [MDA Framework](The-MDA-Framework) - helpful for thinking about perspectives and what is needed in a game.
 
-
-
-
-
-
-
-
-
 -----
+///Previous text///
 A first step in creating a game is coming up with an idea for the game. Brainstorming, imagining and sharing ideas is a great way to start. We need to think of the topic or story as well as the rules and mechanics of the game. For instance:
 * Is the game collaborative? Competitive? Both?
 * How will the game player score points? 
