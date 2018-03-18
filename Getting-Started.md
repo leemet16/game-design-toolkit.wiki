@@ -16,6 +16,7 @@ Like other teams, to succeed we need many skills, many perspectives, flexibility
 Everyone on a game development team is focused on producing [a good game](Characteristics-of-successful-games) - a game that appeals to many game players and provides a positive experience. The video game development team has many roles, and as needed anyone and everyone can play one or more roles. As shown in the following image, roles support the [coding](Development-Tools), [creating art](Visual-and-audio-considerations), focusing on [music and sounds]((Visual-and-audio-considerations)), game design, testing, writing documentation, story telling and even helping to keep the team [coordinated and collaborating](https://github.com/leemet16/game-design-toolkit/wiki/Managing-your-project).
 
 ![Team Roles](https://github.com/leemet16/game-design-toolkit/blob/master/images/roles-shadow.png)
+Image Source: [Andrew Mckay](https://dribbble.com/shots/4271077-Team-brainstorm-Illustration)<br>
 
 Ever wonder about people that develop software? Check out these videos:
 * [Amy Dickens - sound and music](https://youtu.be/EkWzOTsKvz8)
