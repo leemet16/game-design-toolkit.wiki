@@ -1,4 +1,5 @@
 ![Playcentric Design Process](https://github.com/leemet16/game-design-toolkit/blob/master/images/Playtest.png)
+----
 No one wants to build a game that people don't like. Working on a game project is hard work and to find that it misses the mark is deflating and disappointing. Remember - our goal is to have fun and enjoy the project!
 
 One possible approach is to work through all the tasks, build the game and share it with your target audience. However, this is the path to frustration and disappointment. Whether you are creating a new video game, a new TV show, movie or a car, it is impossible to have a perfect idea, build it perfectly and then have everyone love it.
