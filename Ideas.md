@@ -14,6 +14,7 @@ Visit the pages below and complete their associated activities. Then, come back 
 2. [Focus the purpose of you game](https://github.com/leemet16/game-design-toolkit/wiki/Focus-the-purpose-of-your-game)
 3. [Design for you audience](https://github.com/leemet16/game-design-toolkit/wiki/Designing-for-your-Audience) --> I think we should add an activity to this page...essentially "Who is your audience"?
 4. [Storytelling Principles](https://github.com/leemet16/game-design-toolkit/wiki/Storytelling-Principles) --> Needs and activity?
+5. [What makes a game successful](https://github.com/leemet16/game-design-toolkit/wiki/Characteristics-of-successful-games)
 
 ![Activity!!](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity.png)<br>
 Work as a team and come up with ideas for your game. Use the [Game Design Canvas](Game-Design-Canvas) to help generate and document your ideas. 
