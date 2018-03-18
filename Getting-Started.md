@@ -24,6 +24,7 @@ Everyone on a game development team is focused on producing [a good game](Charac
 * Project Manager: Managing and facilitating team activities.   
 * and each person on the team can help the effort by taking on one or more roles.
 
+![Team Roles](https://github.com/leemet16/game-design-toolkit/blob/master/images/roles-shadow.png)
 Ever wonder about people that develop software? Check out these videos:
 * [Amy Dickens - sound and music](https://youtu.be/EkWzOTsKvz8)
 * [Mario Ponce - programmer](https://youtu.be/2Hjodq3JdoI)
