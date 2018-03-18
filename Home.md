@@ -7,4 +7,4 @@ The Game Design Toolkit has guidance and links to many resources to help [you an
 
 If you are a teacher, we encourage you to visit the associated educator focused pages and to learn about facilitating the use of this guide with your high-school level class. 
 
-To get started, click on the...you guessed it!..."Getting Started" link on the sidebar to the right of your screen.
+To get started, click on the...you guessed it!..."Getting Started" link on the sidebar to the right of your screen. You can always come back to this page by clicking the "Home" link.
