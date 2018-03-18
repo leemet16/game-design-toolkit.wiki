@@ -1,7 +1,7 @@
 ![Challenge!!](https://github.com/leemet16/game-design-toolkit/blob/master/images/instructions.png)<br>
 ![Playcentric Design Process](https://github.com/leemet16/game-design-toolkit/blob/master/images/Playcentric.png)
 
-In building your game, we encourage you to follow the Play-centric process - which focuses on the game player, is iterative, incremental and, [agile](https://youtu.be/rf8Gi2RLKWQ). 
+In building your game, we encourage you to follow the Play-centric process - which focuses on the game player, is iterative, incremental and, [agile](https://youtu.be/rf8Gi2RLKWQ). We also encourage you to keep a [Game Development Journal](https://github.com/leemet16/game-design-toolkit/wiki/Game-Development-Journal) as you go through this process.
 
 The **user** (aka your **game player**), is the key to all of these efforts. You are building a game for them and you'll want to focus on them and involve them throughout the game creation effort. To succeed, your efforts should proceed in an iterative effort - take small steps, validate and as necessary adjust. Along the way, you can adjust your goals for player experience, create and use [prototypes](Storyboarding,-prototyping,-mockups), and conduct play testing sessions. 
 
@@ -32,6 +32,7 @@ Ever wonder about people that develop software? Check out these videos:
 * [Alicia Carr - programmer and activist](https://youtu.be/u4tq9Ef5czw)
 
 Being [diverse](https://youtu.be/UXyr-9dstPo), inclusive and bringing together many skills is the path to success.
+
 
 ![Activity!!](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity.png)<br>
 Have each member of your team fill out a row in the [Team Roles worksheet](https://github.com/leemet16/game-design-toolkit/blob/master/templates/Team%20Roles.pdf). During the project, roles may change, but it is a good idea to start out thinking about how each person is going to contribute. Revisit the worksheet periodically to make sure that everyone has a clear role and a chance to contribute.  
