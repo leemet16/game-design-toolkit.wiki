@@ -4,6 +4,17 @@
 This guide encourages you to follow the Play-centric process - which focuses on the game player, is iterative, incremental and [agile](https://youtu.be/rf8Gi2RLKWQ). 
 
 The **user**, your **game player**, is the key to all of these efforts. You are building a game for them and you'll want to focus on them and involve them throughout the game creation effort. To succeed, your efforts should proceed in an iterative effort - take small steps, validate and as necessary adjust. Along the way, you can adjust your goals for player experience, create and use [prototypes](Storyboarding,-prototyping,-mockups), and conduct play testing sessions. 
+
+# Digging Deeper
+David Mullich from the Los Angeles Film School, has posted a great series of presentations that cover the game design process, all centered around the Play-centric approach. The series covers the following topics:
+* 
+* Level 2: Progression Mechanics
+* Level 3: Game Design and Analysis
+* Level 4: Resource Management Mechanics
+* 
+
+Game Mechanics
+* 
  
 # Reference
 Fullerton, T. (2006). Play-centric games education. Computer, 39(6), 36-42.
