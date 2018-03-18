@@ -1,7 +1,7 @@
 How to bring your game design to life after you have settled on an idea for the game:
 
 
-1. Create storyboards (see below) and mockups (see below) of your game world, the main characters, and the action.
+1. Create storyboards (see below) of your game world, the main characters, and the action.
 
 1. List the details of your game and take into consideration everything about the game's “universe.”
 
@@ -11,7 +11,7 @@ How to bring your game design to life after you have settled on an idea for the 
 
 ## Storyboarding
 
-## Mockups
+
 
 ## Prototyping
 ![Lessons](https://github.com/leemet16/game-design-toolkit/blob/master/lessons%20in%20prototyping.png)
