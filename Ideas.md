@@ -16,8 +16,12 @@ Visit the pages below and complete their associated activities. Then come back t
 3. [Design for you audience](https://github.com/leemet16/game-design-toolkit/wiki/Designing-for-your-Audience)
 4. [Storytelling Principles](https://github.com/leemet16/game-design-toolkit/wiki/Storytelling-Principles)
 
+![Activity!!](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity.png)<br>
+Work as a team and come up with ideas for your game. Use the [Game Design Canvas](Game-Design-Canvas) to help generate and document your ideas. 
 
+As you get started with the template, use a set of stickies to capture ideas. Place the stickies on the relevant section of the canvas. A stickie note is easy to move, rearrange or remove.
 
+The canvas introduces the [MDA Framework](The-MDA-Framework) - helpful for thinking about perspectives and what is needed in a game.
 
 
 
