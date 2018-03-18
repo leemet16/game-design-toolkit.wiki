@@ -1,19 +1,27 @@
-How to bring your game design to life:
+How to bring your game design to life after you have settled on an idea for the game:
 
-1. Come up with an idea for a game.
 
-1. Create storyboards and rough sketches of your game world, the main characters, and the action.
+1. Create storyboards (see below) and mockups (see below) of your game world, the main characters, and the action.
 
 1. List the details of your game and take into consideration everything about the game's “universe.”
 
-1. Finally, put these concepts all together into a design document, something like a movie script that contains everything about your game.
+1. Put these concepts all together into a design document, something like a movie script that contains everything about your game.
 
+1. Create your prototype
+
+## Storyboarding
+
+## Mockups
+
+## Prototyping
 ![Lessons](https://github.com/leemet16/game-design-toolkit/blob/master/lessons%20in%20prototyping.png)
 
 
 
 
-## Hints/Tips:
+
+
+## Hints/Tips about prototypes:
 * Prototypes should never take too much time
 * Digital prototypes aren’t supposed to look pretty
 * Prototypes should solve problems and answer questions
@@ -39,3 +47,5 @@ Examples of Some iPad focused paper prototypes:
 * [Runsii - Games Paper Prototype](https://www.youtube.com/watch?v=x48qOA2Z_xQ)
 * [Virtual Surgery Game](https://www.youtube.com/watch?v=PNcPQDCEjtA)
 
+![Activity!!](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity.png)<br>
+ Create your design document.
