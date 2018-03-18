@@ -8,7 +8,7 @@ Check out some of these videos for inspiration:
 * [How the inventor of Mario designs a game](https://youtu.be/K-NBcP0YUQI)
 * [Yuji Naka - Creator of Sonic the Hedgehog, ChuChu Rocket, Samba de Amigo (and many other games)](https://youtu.be/2SQJ8XeArso)
 
-Visit the pages below and complete their associated activities. Then, come back to this page and complete the activity below to complete the Ideas section of this guide.
+Visit the pages below and complete their associated activities. Then, come back to this page and complete the activity below to complete the "Ideas" section of this guide.
 
 1. [Managing your project](https://github.com/leemet16/game-design-toolkit/wiki/Managing-your-project) 
 2. [Focus the purpose of you game](https://github.com/leemet16/game-design-toolkit/wiki/Focus-the-purpose-of-your-game)
