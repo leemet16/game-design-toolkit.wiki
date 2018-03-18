@@ -1,7 +1,7 @@
 ![Playcentric Design Process](https://github.com/leemet16/game-design-toolkit/blob/master/images/Ideas.png)
 
 -----
-///Suggested text/////
+///Suggested text/////<br>
 The first step in creating your game is coming up with the idea for your game. Brainstorming, imagining, and sharing ideas is a great way to start. You need to think of the topic or story as well as the rules and mechanics of the game. 
 
 Check out some of these videos for inspiration:
@@ -15,6 +15,18 @@ Visit the pages below and complete their associated activities. Then come back t
 2. [Focus the purpose of you game](https://github.com/leemet16/game-design-toolkit/wiki/Focus-the-purpose-of-your-game)
 3. [Design for you audience](https://github.com/leemet16/game-design-toolkit/wiki/Designing-for-your-Audience)
 4. [Storytelling Principles](https://github.com/leemet16/game-design-toolkit/wiki/Storytelling-Principles)
+
+
+
+
+
+
+
+
+
+
+
+
 -----
 A first step in creating a game is coming up with an idea for the game. Brainstorming, imagining and sharing ideas is a great way to start. We need to think of the topic or story as well as the rules and mechanics of the game. For instance:
 * Is the game collaborative? Competitive? Both?
