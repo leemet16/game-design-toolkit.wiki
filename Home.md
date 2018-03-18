@@ -7,7 +7,7 @@ The Game Design Toolkit has guidance and links to many resources to help [you an
 
 If you are a teacher, we encourage you to visit the associated educator focused pages and to learn about facilitating the use of this guide with your high-school level class. 
 
-## Instructions
+![Challenge!!](https://github.com/leemet16/game-design-toolkit/blob/master/images/instructions.png)<br>
 ![Playcentric Design Process](https://github.com/leemet16/game-design-toolkit/blob/master/images/Playcentric.png)
 
 In building your game, we encourage you to follow the Playcentric process - which focuses on the game player, is iterative, incremental and, [agile](https://youtu.be/rf8Gi2RLKWQ). 
