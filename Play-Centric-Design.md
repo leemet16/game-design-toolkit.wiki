@@ -6,12 +6,16 @@ This guide encourages you to follow the Play-centric process - which focuses on 
 The **user**, your **game player**, is the key to all of these efforts. You are building a game for them and you'll want to focus on them and involve them throughout the game creation effort. To succeed, your efforts should proceed in an iterative effort - take small steps, validate and as necessary adjust. Along the way, you can adjust your goals for player experience, create and use [prototypes](Storyboarding,-prototyping,-mockups), and conduct play testing sessions. 
 
 # Digging Deeper
-David Mullich from the Los Angeles Film School, has posted a great series of presentations that cover the game design process, all centered around the Play-centric approach. The series covers the following topics:
+David Mullich from the Los Angeles Film School, has posted a great series of presentations that cover the [game design process](https://www.slideshare.net/dmullich/sgi-3-design). Additional presentations cover: 
 * 
-* Level 2: Progression Mechanics
-* Level 3: Game Design and Analysis
-* Level 4: Resource Management Mechanics
-* 
+* [Game Mechanics](https://www.slideshare.net/dmullich/lafs-game-mechanics-the-core-mechanic-82787167)
+* [Narrative Elements](https://www.slideshare.net/dmullich/lafs-game-mechanics-narrative-elements-84405950)
+* [Social Mechanics](https://www.slideshare.net/dmullich/lafs-game-mechanics-social-mechanics-83619203)
+* [Psychology of Play](https://www.slideshare.net/dmullich/session-2-what-is-a-game)
+* [Game-Based Learning](https://www.slideshare.net/dmullich/game-based-learning-26636013)
+* [Dramatic Elements](https://www.slideshare.net/dmullich/gd1-session-4)
+* [Playtesting](https://www.slideshare.net/dmullich/lafs-game-design-8-playtesting)
+* [Brainstorming and Game Pitches](https://www.slideshare.net/dmullich/pre-pro-1-assignments)
 
 Game Mechanics
 * 
