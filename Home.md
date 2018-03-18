@@ -1,5 +1,5 @@
 ![Challenge!!](https://github.com/leemet16/game-design-toolkit/blob/master/images/challenge.png)<br>
-Welcome to the game-design-toolkit wiki!
+Welcome to the Game Design Toolkit Wiki!
 
 The Game Design Toolkit has guidance and links to many resources to help [you and your team](https://github.com/leemet16/game-design-toolkit/wiki#form-your-team) to build a [great educational video game](Characteristics-of-successful-games).
 
