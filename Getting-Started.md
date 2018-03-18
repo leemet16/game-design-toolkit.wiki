@@ -13,18 +13,10 @@ Speaking of activities, let's begin our first one!
 ## Form Your Team!
 Like other teams, to succeed we need many skills, many perspectives, flexibility and a willingness to work together. Think about playing basketball - there are five players on the team. Each player understands the rules of the game, can run, dribble and shoot. But - some players are more focused on defence or passing, while other players are focused on blocking or scoring. Similar scenarios play out in theatre, movies, music (bands or orchestras), and most creative endeavors.   
 
-Everyone on a game development team is focused on producing [a good game](Characteristics-of-successful-games) - a game that appeals to many game players and provides a positive experience. The video game development team has many roles, such as:
-* Programmer: Coding the game
-* Artist: [Graphics and art](Visual-and-audio-considerations)
-* Designer: Story, documentation and game mechanics. Meeting and working with game players.
-* Tester: Testing the game
-* Storyteller: Story and game mechanics
-* Documentation: Helping game players understand how to play the game (videos? guidebooks?)
-* Audio Specialist: [Sounds and music](Visual-and-audio-considerations)
-* Project Manager: Managing and facilitating team activities.   
-* and each person on the team can help the effort by taking on one or more roles.
+Everyone on a game development team is focused on producing [a good game](Characteristics-of-successful-games) - a game that appeals to many game players and provides a positive experience. The video game development team has many roles, and as needed anyone and everyone can play one or more roles. As shown in the following image, roles support the [coding](Development-Tools), [creating art](Visual-and-audio-considerations), focusing on [music and sounds]((Visual-and-audio-considerations)), game design, testing, writing documentation, story telling and even helping to keep the team [coordinated and collaborating](https://github.com/leemet16/game-design-toolkit/wiki/Managing-your-project).
 
 ![Team Roles](https://github.com/leemet16/game-design-toolkit/blob/master/images/roles-shadow.png)
+
 Ever wonder about people that develop software? Check out these videos:
 * [Amy Dickens - sound and music](https://youtu.be/EkWzOTsKvz8)
 * [Mario Ponce - programmer](https://youtu.be/2Hjodq3JdoI)
