@@ -8,7 +8,7 @@ A better approach is to take small steps, make some progress and then get feedba
 
 Visit the pages below and complete their associated activities. Then, come back to this page and complete the activity below to complete the "Playtest" section of this guide.
 
-1. [Playtesting get that feedback!](https://github.com/leemet16/game-design-toolkit/wiki/Playtesting---get-that-feedback!)
+1. [Playtesting get that feedback!](https://github.com/leemet16/game-design-toolkit/wiki/Playtesting---get-that-feedback!) --> how do we differentiate between this and the "Evaluate" section?
 2. Other Pages fit here?
 
 ![Activity!!](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity.png)<br>
