@@ -5,3 +5,8 @@ No one wants to build a game that people don't like. Working on a game project i
 One possible approach is to work through all the tasks, build the game and share it with your target audience. However, this is the path to frustration and disappointment. Whether you are creating a new video game, a new TV show, movie or a car, it is impossible to have a perfect idea, build it perfectly and then have everyone love it.
 
 A better approach is to take small steps, make some progress and then get feedback. Validate that the progress you made has you going in the right direction. When you come up with an idea for the underlying story for your game - talk to your target game players about the story. Do they understand the concept? Do they find it appealing? Let them ask questions. When you start to figure out the goals and mechanics of your game, practice playing the game...and keep your play testing as simple as possible. There's no need to program the game. Use [storyboarding, prototyping and mockups](Storyboarding,-prototyping,-mockups) making use of paper, your imagination, toy soldiers, dice, etc. The goal is to be as realistic as possible, without over investing time.  
+
+Visit the pages below and complete their associated activities. Then, come back to this page and complete the activity below to complete the "Playtest" section of this guide.
+
+1. [Playtesting get that feedback!](https://github.com/leemet16/game-design-toolkit/wiki/Playtesting---get-that-feedback!)
+2. Other Pages fit here?
