@@ -4,7 +4,7 @@
 
 Visit the pages below and complete their associated activities. Then, come back to this page and complete the activity below to complete the "Plan & Prototype" section of this guide.
 
-1. [Storyboarding, Prototyping, Mockups](https://github.com/leemet16/game-design-toolkit/wiki/Storyboarding,-Prototyping,-Mockups)-->Should this be here or under "Ideas"? How does this fit in with the "Ideas" activity? Page needs its own acativity.
+1. [Storyboarding and Prototyping](https://github.com/leemet16/game-design-toolkit/wiki/Storyboarding,-Prototyping,-Mockups)-->Should this be here or under "Ideas"? How does this fit in with the "Ideas" activity? Page needs its own acativity.Think it fits well here - the activity will be the Design document and the prototype activity can remain here.
 2. [Development Tools](https://github.com/leemet16/game-design-toolkit/wiki/Development-Tools)
 3. [Visual & Audio Considerations](https://github.com/leemet16/game-design-toolkit/wiki/Visual-and-audio-considerations) --> does this belong here? Or as a link on a subpage? If it belongs here, need to add an activity.
 4. Other Pages fit here?
