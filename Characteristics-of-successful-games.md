@@ -14,7 +14,7 @@ Watch this video to understand how to use emotion to create engaging games:
 
 https://www.youtube.com/watch?v=EEmNRRRqgNc
 
-For examples and tips about good game design, check out the [Good Game Design playlist](https://www.youtube.com/playlist?list=PLrSZDOvRCmRBLuY5_DPZ0xqdMonjbNjZ_)
+For more examples and tips about good game design, check out the [Good Game Design playlist](https://www.youtube.com/playlist?list=PLrSZDOvRCmRBLuY5_DPZ0xqdMonjbNjZ_)
 
 ![Activity!!](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity.png)<br>
 
