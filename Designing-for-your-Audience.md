@@ -4,7 +4,7 @@ The first step to designing for your audience is understanding your audience. An
 Before you even begin creating your game, ask yourself the following questions about your audience:
 * [How old are they?](https://github.com/leemet16/game-design-toolkit/wiki/Age)
 * [Are they experienced or novice gamers?](https://github.com/leemet16/game-design-toolkit/wiki/Skill-Level)
-* [What interests them about games?](https://github.com/leemet16/game-design-toolkit/wiki/Interests)
+* [What motivates them to play games?](https://github.com/leemet16/game-design-toolkit/wiki/Interests)
 
 # Ease of Use
 Another thing you should keep in mind when designing for your audience is ease of use. Make sure that the instructions and goals of your game are clear so that players understand exactly what they need to do in your game. This will ensure audiences understand how to play the game and it will give them a sense of purpose and motivation to complete it (reference). The actual game play should be straightforward and fairly intuitive to prevent any confusion on the part of players. This will be especially helpful for players who are not experienced gamers.
