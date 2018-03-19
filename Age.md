@@ -1,6 +1,6 @@
-Imagine you are developing two games: one for six year olds and another for sixteen year olds. These games would probably look quite different. After all, six year olds have very different interests and skill levels than sixteen year olds. The age of your audience will have a large impact on what style of game appeals to them. Younger players tend to expect very different things from their video game experience than older players. 
+Imagine you are developing two games: one for six year olds and another for sixteen year olds. These games would probably look quite different. After all, six year olds have very different interests and skill levels than sixteen year olds. 
 
-Consider the fact that one of the most popular games for kids in recent years has been the sandbox game Minecraft ([reference](https://www.fractuslearning.com/2015/04/28/most-popular-video-games-for-kids/)):
+The age of your audience will have a large impact on what style of game appeals to them. Younger players tend to expect very different things from their video game experience than older players. Consider the fact that one of the most popular games for kids in recent years has been the sandbox game Minecraft ([reference](https://www.fractuslearning.com/2015/04/28/most-popular-video-games-for-kids/)):
 
 **Official Minecraft Trailer** ~1:00
 
