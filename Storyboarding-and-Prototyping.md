@@ -7,7 +7,7 @@ How to bring your game design to life after you have settled on an idea for the 
 
 1. Put these concepts all together into a design document, something like a movie script that contains everything about your game.
 
-1. Create your prototype
+1. Use your design document (storyboard plus game details) to create your prototype.
 
 ## Storyboarding
 
