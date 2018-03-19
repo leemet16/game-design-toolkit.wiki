@@ -7,7 +7,7 @@ SUCCESSFUL GAMES ARE FUN AND ENGAGING
 5. Feedback: Tell the players what they did wrong or what they could have improved.
 6. Know your target audience - in this case, grade X.
 
-
+Watch this video to understand how to use emotion to create engaging games:
 https://www.youtube.com/watch?v=EEmNRRRqgNc
 
 For examples and tips about good game design, check out the [Good Game Design playlist](https://www.youtube.com/playlist?list=PLrSZDOvRCmRBLuY5_DPZ0xqdMonjbNjZ_)
