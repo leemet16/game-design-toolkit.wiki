@@ -1,4 +1,4 @@
-Understanding your audience’s interests is very important in developing a successful game. People play video games for a host of different reasons but the main motivators are as follows:
+Understanding what motivates your audience to play video games is very important in developing a successful game. People play video games for a host of different reasons but the main motivators are as follows:
 * **Social motivators**: People want to interact with and make friends with other characters or players.
 * **Emotional motivators**: People want to have fun, experience the satisfaction of achieving rewards (eg. a high score), and escape reality.
 * **Intellectual motivators**: People want to feel challenged and have opportunities to be creative, compete, discover, and experience different identities (Sherry).
