@@ -1,7 +1,7 @@
 ![Challenge!!](https://github.com/leemet16/game-design-toolkit/blob/master/images/instructions.png)<br>
 ![Playcentric Design Process](https://github.com/leemet16/game-design-toolkit/blob/master/images/Playcentric.png)
 
-In building your game, we encourage you to follow the Play-centric process - which focuses on the game player, is iterative, incremental and, [agile](https://youtu.be/rf8Gi2RLKWQ). We also encourage you to keep a [Game Development Journal](https://github.com/leemet16/game-design-toolkit/wiki/Game-Development-Journal) as you go through this process.
+In building your game, we encourage you to follow the [Play-centric process](https://github.com/leemet16/game-design-toolkit/wiki/Play-Centric-Design) - which focuses on the game player, is iterative, incremental and, [agile](https://youtu.be/rf8Gi2RLKWQ). We also encourage you to keep a [Game Development Journal](https://github.com/leemet16/game-design-toolkit/wiki/Game-Development-Journal) as you go through this process.
 
 The **user** (aka your **game player**), is the key to all of these efforts. You are building a game for them and you'll want to focus on them and involve them throughout the game creation effort. To succeed, your efforts should proceed in an iterative effort - take small steps, validate and as necessary adjust. Along the way, you can adjust your goals for player experience, create and use [prototypes](Storyboarding,-prototyping,-mockups), and conduct play testing sessions. 
 
