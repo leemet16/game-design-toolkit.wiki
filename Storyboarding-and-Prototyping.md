@@ -1,19 +1,21 @@
 How to bring your game design to life after you have settled on an idea for the game:
 
 
-1. Create storyboards (see below) of your game world, the main characters, and the action.
+1. Create **storyboards** (see below) of your game world, the main characters, and the action.
 
-1. List the details of your game and take into consideration everything about the game's “universe.”
+1. List the details of your game and take into consideration everything about the game's “**universe.**”
 
-1. Put these concepts all together into a design document, something like a movie script that contains everything about your game.
+1. Put these concepts all together into a design document, which should resemble something like a movie script that contains everything about your game.
 
 1. Use your design document (storyboard plus game details) to create your prototype.
 
 ## Storyboarding
 
-Start with character designs. Then sketch some sample frames for all the major plot points. Use the storyboard to detail the story of the game. Make sure the entire plot of the game is depicted on the storyboard. 
+Start with character designs. Then sketch some sample frames for all the major plot points. Use the storyboard to detail the overall story of the game. Make sure the entire plot of the game is depicted on the storyboard. 
 
-![Storyboard](https://github.com/leemet16/game-design-toolkit/images/Storyboard_for_The_Radio_Adventures_of_Dr._Floyd.jpg)
+See below of what a storyboard may look like. 
+
+![Storyboard](https://github.com/leemet16/game-design-toolkit/blob/master/images/Storyboard_for_The_Radio_Adventures_of_Dr._Floyd.jpg)
 
 
 
@@ -21,6 +23,8 @@ http://filmmakeriq.com/2010/10/500-storyboard-tutorials-resources/
 
 
 ## Prototyping
+A prototype is basically just a starting example of your game that serves as the basis for future versions.
+
 ![Lessons](https://github.com/leemet16/game-design-toolkit/blob/master/lessons%20in%20prototyping.png)
 
 
@@ -55,4 +59,4 @@ Examples of Some iPad focused paper prototypes:
 * [Virtual Surgery Game](https://www.youtube.com/watch?v=PNcPQDCEjtA)
 
 ![Activity!!](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity.png)<br>
- Create your design document.
+ Create your design document that includes your storyboards and details. Return to the previous page and work on your prototype.
