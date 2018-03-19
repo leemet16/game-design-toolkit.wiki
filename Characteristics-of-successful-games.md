@@ -5,7 +5,7 @@ Think about what to list as the "fun factors" in your Gameplay Design Canvas bea
 1. Encourage players to keep going by rewarding both small and big accomplishments.
 2. Make it **social**: Give players the opportunity to share their accomplishments, so you add significance to their achievements.
 3. Make it **challenging**, but not _frustrating_: Games that are too easy are boring, but those too difficult are frustrating.
-4. Make the game make sense: Every effect should have a direct cause. Players should understand why they won or why they lost. 
+4. Make the game **make sense**: Every effect should have a direct cause. Players should understand why they won or why they lost. 
 5. Feedback: Tell the players what they did wrong or what they could have improved.
 6. Know your target audience - in this case, elementary students.
 7. Diverse team: games are most engaging when multiple perspectives are used to contribute to the game. Make sure every team member gets involved.
