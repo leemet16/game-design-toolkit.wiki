@@ -6,8 +6,10 @@ SUCCESSFUL GAMES ARE FUN AND ENGAGING
 4. Make the game make sense: Every effect should have a direct cause. Players should understand why they won or why they lost. 
 5. Feedback: Tell the players what they did wrong or what they could have improved.
 6. Know your target audience - in this case, elementary students.
+7. Diverse team: games are most engaging when multiple perspectives are used to contribute to the game. Make sure every team member gets involved.
 
 Watch this video to understand how to use emotion to create engaging games:
+
 https://www.youtube.com/watch?v=EEmNRRRqgNc
 
 For examples and tips about good game design, check out the [Good Game Design playlist](https://www.youtube.com/playlist?list=PLrSZDOvRCmRBLuY5_DPZ0xqdMonjbNjZ_)
