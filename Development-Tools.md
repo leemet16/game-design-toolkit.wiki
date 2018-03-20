@@ -15,4 +15,5 @@ Review the tools listed above and decide on a tool to use for developing your ga
 * Why did you pick the tool that you did?
 * How does the tool support the type of game that you want to create?
 * How will you learn how to use the tool?
+* Remember to always consider [copyright issues](Copyright-Issues) when developing your game.
 
