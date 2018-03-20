@@ -29,3 +29,5 @@ Watch the video below to learn how to get started in recording your own sounds.
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=atw5HhcPc20
 " target="_blank"><img src="http://img.youtube.com/vi/atw5HhcPc20/0.jpg" 
 alt="Video Image" width="340" height="280" border="10" /></a>
+
+![Activity!!](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity.png)<br>
