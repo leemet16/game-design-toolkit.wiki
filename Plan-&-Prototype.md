@@ -4,10 +4,11 @@
 
 Visit the pages below and complete their associated activities. Then, come back to this page and complete the activity below to complete the "Plan & Prototype" section of this guide.
 
-1. [Storyboarding and Prototyping](https://github.com/leemet16/game-design-toolkit/wiki/Storyboarding-and-Prototyping)
-2. [Development Tools](https://github.com/leemet16/game-design-toolkit/wiki/Development-Tools)
-3. [Visual & Audio Considerations](https://github.com/leemet16/game-design-toolkit/wiki/Visual-and-audio-considerations) --> does this belong here? Or as a link on a subpage? If it belongs here, need to add an activity.
-4. Other Pages fit here? 
+1. [Storyboarding and Prototyping](Storyboarding-and-Prototyping)
+2. [Development Tools](Development-Tools)
+3. [Visual Considerations](Visual-Considerations)
+4. [Audio Considerations] (Audio-Considerations)
+
 
 ![Activity!!](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity.png)<br>
 Create a prototype. Use the Game Design Canvas from earlier to guide the creation of your prototype.
