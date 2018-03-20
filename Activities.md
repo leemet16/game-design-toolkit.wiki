@@ -1,6 +1,6 @@
 ![Activities!!](https://github.com/leemet16/game-design-toolkit/blob/master/images/activities.png)<br>
 Here are the activities that you've been asked to complete in building your game:
-* Form a Team
+* [Form a Team](https://github.com/leemet16/game-design-toolkit/wiki/Getting-Started/_edit#)
 * Complete the Team Roles Worksheet
 * Select a Development Tool
 * Complete the Action Mapping Worksheet
