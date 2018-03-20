@@ -7,7 +7,7 @@ Visit the pages below and complete their associated activities. Then, come back 
 1. [Storyboarding and Prototyping](Storyboarding-and-Prototyping)
 2. [Development Tools](Development-Tools)
 3. [Visual Considerations](Visual-Considerations)
-4. [Audio Considerations] (Audio-Considerations)
+4. [Audio Considerations](Audio-Considerations)
 
 
 ![Activity!!](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity.png)<br>
