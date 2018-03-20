@@ -6,7 +6,8 @@ Imagine you are developing two games: one for six year olds and another for twel
 Younger players tend to expect different things from their video game experience than older players. For example, a complicated and action-packed role playing game would probably not appeal to first graders. On the other hand, a basic colour matching game might be too boring for 8th graders. 
 
 # Skill Level
-Age also has an impact on skill level. Determine which of the following categories and accompanying skill levels your audience falls into: 
+Age also has an impact on skill level. Determine which of the following categories your audience falls into so you can design a game that suits their skill level: 
+
 * Hard-core gamers (highly skilled)
 * Average gamers (moderately skilled)
 * Casual gamers (basic skill level)
@@ -17,9 +18,9 @@ Non-gamers tend to possess the least amount of skill and hard-core gamers tend t
 Keep your audience’s skill level in mind as you design your game to ensure it is neither too difficult nor too easy to complete. Your game should be challenging enough to keep players interested but not so challenging that players feel it is impossible. The best way to ensure the difficulty of your game is appropriate is to get feedback from players during the testing and revision stages (link) of the game development process.
 
 # Motivators 
-Understanding what motivates your audience to play video games is very important in developing a successful game. People play video games for a variety of different reasons but the main motivators for younger players are as follows:
-* Social motivators: People want to interact with and make friends with other characters or players.
-* Emotional motivators: People want to have fun, experience the satisfaction of achieving rewards (eg. a high score).
-* Intellectual motivators: People want to feel challenged and have opportunities to be creative, compete, discover, and experience different identities (Sherry).
+Understanding what motivates your audience to play video games can hep you identify and incorporate more appealing elements into your game. People play video games for a variety of different reasons but the main motivators for children are as follows:
+* **Social motivators:** People want to interact with and make friends with other characters or players.
+* **Emotional motivators**: People want to have fun, experience the satisfaction of achieving rewards (eg. a high score).
+* **Intellectual motivators**: People want to feel challenged and have opportunities to be creative, compete, discover, and experience different identities (Sherry).
 
 When you’re developing your game, ask yourself how you can appeal to these interests. Also, keep in mind that not all audiences are motivated by the same things. Older audiences tend to be more interested in role playing, social interaction, and competition than younger audiences (Sherry). 
