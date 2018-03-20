@@ -4,13 +4,15 @@ Unlike movies, TV shows, and novels, games do not require a story in order to ap
 
 If you are, however, considering incorporating storytelling elements into your game, ask yourself the following questions:
 * What is the story?
-* How will I incorporate the story into my game?
 * What is the setting of the story?
 * Who are the characters?
 * Will there be narration/dialogue?
+* How will I incorporate the story into my game?
 
 # Creating Your Story
 Creating a story for a game is much different from creating a story for a book, movie, TV show, etc. You may have a great idea for a story but whether or not it translates to a great story in your game will depend on how well you integrate it into this medium. 
+
+A common mistake that many people make is beginning to create a game with a fully developed story already in mind. This may work for other mediums, but you will quickly find out that it is limiting and almost impossible to follow through on when creating a game. 
 
 Watch the following videos to gain a better understanding of how to approach creating a story for your game:
 
@@ -24,27 +26,32 @@ alt="Video Image" width="340" height="280" border="10" /></a>
 
 <a href="https://www.youtube.com/watch?v=KG1ziCvLkJ0
 " target="_blank"><img src="http://img.youtube.com/vi/KG1ziCvLkJ0/0.jpg" 
+alt="Video Image" width="340" height="280" border="10" /></a> 
+
+# Traditional and Emergent Storylines
+When audiences watch a movie, they are passive viewers. No action of their own will impact how the story unfolds. This is referred to as a static or traditional storyline (reference). Some games, on the other hand, allow players to step into the experience and make decisions that impact how the story unfolds. 
+
+These decision can include actions (e.g. choosing to take one path over another) and/or narrative choices (e.g. choosing to say something nice to a character as opposed to something mean). In emergent storylines, these choices impact how the player progresses through the game and can potentially lead to very different paths and endings. For example, choosing to go east instead of west may lead you to a more difficult level with more reward points.
+
+Ask yourself the following questions when considering using an emergent storyline:
+* Does the game creation tool I’m using allowing me to incorporate player choice in a way that affects the overall story?
+* Is an emergent storyline appropriate for the type of story I’m trying to tell?
+* What choices should players be given and how will these choices affect the story?
+
+Watch the following videos to learn more about this design approach and how player choice can shape a game’s story:
+
+**Games as Lit. 101 - Emergent Narrative** ~8:45
+
+<a href="https://www.youtube.com/watch?v=_tvvgRvxbWI
+" target="_blank"><img src="http://img.youtube.com/vi/_tvvgRvxbWI/0.jpg" 
 alt="Video Image" width="340" height="280" border="10" /></a>
 
-## Background Story
-Another important consideration to make is whether or not your game has a background story and whether or not this is important for players to know. If players must know this story in order to understand your game, consider what the best way is to convey this in your game. 
+**Choices vs Consequences - What Player Decisions Mean in Games - Extra Credits** ~5:36
 
-# Emergent and Static Storylines
-The first consideration you must make is whether or not your story will be static or “emergent”.
+<a href="https://www.youtube.com/watch?v=7iklM_djBeY
+" target="_blank"><img src="http://img.youtube.com/vi/7iklM_djBeY/0.jpg" 
+alt="Video Image" width="340" height="280" border="10" /></a>
 
-This is a key aspect that differentiates games from mediums like television and books. Audiences watching a movie are passive viewers, and no action of their own will impact how the story unfolds. Games, on the other hand, are interactive and require players to step into the experience and make decisions. Depending on the capabilities of the game creation tool used and how the game is designed, these decisions can influence the overall story being told.
-
-Storylines that change and adapt based on the decisions players make are referred to as “emergent storylines”. In order to better understand this, consider the following two games. One allows players to make decisions that affect their path in the game and how the story unfolds. The other game has a set path and story.
-* (insert examples--maybe two videos showing two different types of game play)
-
-Ask yourself the following questions when trying to determine whether or not your storyline should be static or emergent:
-* Does the game creation tool you're using allow you to create an emergent storyline?
-* (insert additional questions)
-
-## Player Choices
-(incomplete)
-*  What choices should players be given? 
-*  How do these choices affect the overall story?
 
 # Characters
 (incomplete)
@@ -75,13 +82,12 @@ Ask yourself the following questions when trying to determine whether or not you
 * Will dialogue be used?
 
 Example of action based game that does not use narration or dialogue to tell its story:
+(include examples with links instead)
+* [Limbo](https://www.youtube.com/embed/Y4HSyVXKYz8)
 
-**LIMBO - Trailer** ~1:00
-
-<a href="https://www.youtube.com/embed/Y4HSyVXKYz8
-" target="_blank"><img src="http://img.youtube.com/vi/Y4HSyVXKYz8/0.jpg" 
-alt="Video Image" width="340" height="280" border="10" /></a>
 
 (include activities where students develop some of these elements (background story, characters, etc.) for their game)
 
 (link to gameplay design canvas to reduce redundancy)
+
+(examples of great stories in games)
