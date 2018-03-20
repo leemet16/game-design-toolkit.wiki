@@ -53,10 +53,13 @@ alt="Video Image" width="340" height="280" border="10" /></a>
 alt="Video Image" width="340" height="280" border="10" /></a>
 
 
-# Characters
-(incomplete)
+# Character Design
+If your game has a story, it must also have characters that help tell that story either through their actions or dialogue.
 
-(explain why character design is important to narrative process with reference)
+Depending on the (game development tool) you choose to use, you may have a great deal of control over how you design your characters or you may have very little control. This is something that will vary from one program to the next. Regardless of how much control you have though, there are some basic things you must keep in mind when developing your characters. 
+
+## Main Characters
+The most important character in the game is the main character
 
 * Who is the main character?
 * Are there secondary characters? Who are they?
@@ -66,28 +69,36 @@ alt="Video Image" width="340" height="280" border="10" /></a>
 * Is the story being told from the point of view of a specific character(s)?
 * Are these characters compelling? Will players care about them?
 
-# Setting
 (incomplete)
+
+# Setting
 
 * Where does this game take place?
 * Does this game take place in a fictional universe or the real world?
 * Does this game take place in the past, present, or future?
 * How will you design the game to convey this setting?
 
-
-# Narration and Dialogue
 (incomplete)
 
-* Will narration be used to tell the story?
-* Will dialogue be used?
+# Narration and Dialogue
+Your game doesn’t necessarily have to have narration and/or dialogue to tell its story. There are plenty of [games](http://www.gameinformer.com/b/features/archive/2016/09/25/five-great-games-that-tell-stories-without-words.aspx) that tell their stories without these elements.
 
-Example of action based game that does not use narration or dialogue to tell its story:
-(include examples with links instead)
-* [Limbo](https://www.youtube.com/embed/Y4HSyVXKYz8)
+However, narration and dialogue can be very useful for providing extra detail and layers of complexity to your story. Both narration and dialogue can be used to help explain background stories, characters, setting, and key plot points. Dialogue can also be useful when implementing an emergent storyline (link) as dialogue choices can be used to determine how players progress through your game. 
 
+Narration and dialogue don’t necessarily have to be used at the same time. You may choose to only use narration or only use dialogue. 
 
-(include activities where students develop some of these elements (background story, characters, etc.) for their game)
+Watch the following videos to learn more about creating dialogue and narration in your games. 
 
-(link to gameplay design canvas to reduce redundancy)
+**More Than Exposition - Building Worlds without Info Dumps - Extra Credits** ~5:44
 
-(examples of great stories in games)
+<a href="https://www.youtube.com/watch?v=TEERJ1a2rsU&t=1s
+" target="_blank"><img src="http://img.youtube.com/vi/TEERJ1a2rsU/0.jpg" 
+alt="Video Image" width="340" height="280" border="10" /></a>
+
+**Word Choice - How to Handle Exposition in Games - Extra Credits** ~7:02
+
+<a href="https://www.youtube.com/watch?v=5j1PXhkXJ2A
+" target="_blank"><img src="http://img.youtube.com/vi/5j1PXhkXJ2A/0.jpg" 
+alt="Video Image" width="340" height="280" border="10" /></a>
+
+(incomplete)
