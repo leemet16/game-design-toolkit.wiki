@@ -1,5 +1,3 @@
-# **Audio Considerations**
-
 **Audio Quality vs. Video Quality** ~1:57
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=-PLMiA18tBc
