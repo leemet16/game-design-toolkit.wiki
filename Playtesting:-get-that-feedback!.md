@@ -1,4 +1,4 @@
-To ensure that your game achieves it's **goal** it will be necessary to obtain _feedback_ from other students (classmates) and intended users at various stages in the game development process. The player feedback can help you modify or tweak your game at various stages to ensure that the game remains effective.
+To ensure that your game achieves it's **goal** it will be necessary to obtain _feedback_ from other students (classmates) and intended players at various stages in the game development process. The feedback can help you modify or tweak your game at various stages to ensure that the game remains effective and engaging.
 
 Here's some background on the value and process of playtesting: Watch this video
 [Playtesting](https://www.youtube.com/watch?v=on7endO4lPY)
