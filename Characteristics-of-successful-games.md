@@ -1,4 +1,4 @@
-SUCCESSFUL GAMES ARE FUN AND ENGAGING
+**SUCCESSFUL GAMES ARE FUN AND ENGAGING**
 
 Think about what to list as the "fun factors" in your Gameplay Design Canvas bearing the following in mind:
 
@@ -15,9 +15,5 @@ Watch this video to understand how to use emotion to create engaging games:
 https://www.youtube.com/watch?v=EEmNRRRqgNc
 
 For more examples and tips about good game design, check out the [Good Game Design playlist](https://www.youtube.com/playlist?list=PLrSZDOvRCmRBLuY5_DPZ0xqdMonjbNjZ_)
-
-![Activity!!](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity.png)<br>
-
-Review your input in your Gameplay Design Canvas to ensure your game will be successful.
-
+****
 References:
