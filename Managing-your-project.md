@@ -1,6 +1,6 @@
 
 Creating a game is fun - but there are many challenges. Team collaboration is a big challenge! For instance, does everyone know what: 
-* Work needs to be done? 
+* Work needs to be done and for when? 
 * Is being worked on? 
 * What's finished?
 
