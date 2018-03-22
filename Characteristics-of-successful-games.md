@@ -19,3 +19,5 @@ For more examples and tips about good game design, check out the [Good Game Desi
 ![Activity!!](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity.png)<br>
 
 Review your input in your Gameplay Design Canvas to ensure your game will be successful.
+
+References:
