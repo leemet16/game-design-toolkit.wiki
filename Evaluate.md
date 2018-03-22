@@ -15,4 +15,4 @@ Visit the pages below and complete their associated activities. Then, come back 
 
 ![Activity!!](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity.png)<br>
 
-Review your "Evaluate" phase and describe the number of times you passed through the "Evalaute" phase and describe 2 or 3 results that provided the most compelling feedback.
+Review your "Evaluate" phase and describe the number of times you passed through the "Evalaute" phase and describe 2 or 3 results that provided the most compelling feedback. Log them in your Game Development Journal.
