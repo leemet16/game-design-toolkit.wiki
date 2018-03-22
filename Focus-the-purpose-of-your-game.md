@@ -1,13 +1,13 @@
 ## The Goal
-Why are you creating this game? It's not just so your player can have fun, although creating a fun experience is a part of it (don't forget to have fun yourself while making it!. What you are doing is levering game mechanics to create an overall better learning experience for your player. There are many different paths you can take when it comes to creating your game; many different styles of games you could create, but how do you focus the purpose of your game in order to create the best learning experience possible? You need identify, "at the end of the day, what should your players know and/or be able to do by the end of the game?".
+Why are you creating this game? It's not just so your player can have fun, although creating a fun experience is a part of it (don't forget to have fun yourself while making it!). What you are doing is levering game mechanics to create an overall better learning experience for your player. There are many different paths you can take when it comes to creating your game; many different styles of games you could create, but how do you focus the purpose of your game in order to create the best learning experience possible? You need identify, "at the end of the day, what should your players know and/or be able to do by the end of the game?".
 
 ## Action Mapping
 To help us do this, read the blog [linked here](http://blog.cathy-moore.com/online-learning-conference-anti-handout) to learn about a process called Action Mapping.
 
-![Action Mapping](http://blog.cathy-moore.com/wp-content/432x352xeverything-supports-goal.png.pagespeed.ic.cjiR-6Tasl.png)
+![Action Mapping](http://blog.cathy-moore.com/wp-content/432x352xeverything-supports-goal.png.pagespeed.ic.cjiR-6Tasl.png)(**TS**: should we edit this to remove "business goals" as it seems out of context?)
 
 Action mapping helps us to do a number of things. It helps us to:
-1. identify what the goal of our training is;
+1. identify what the goal of our training is; (**TS**: is training the appropriate word here?)
 2. identify what the player needs to "do" in order to achieve that goal;
 4. design our [game's activities](https://github.com/leemet16/game-design-toolkit/wiki/Game-Development-Process---Strategies-and-Techniques) around these actions; and,
 3. determine what content the player needs to know in order to successfully complete the game's activities.
@@ -21,7 +21,7 @@ Another example, perhaps the goal of your game is to increase the players knowle
 In your teams use [this worksheet](https://github.com/leemet16/game-design-toolkit/blob/master/templates/Action%20Mapping%20Worksheet.pdf) identify:
 1. the goal of your game;
 2. what actions the player needs to do to meet that goal;
-3. what activities you could do to make the do those actions; and,
+3. what activities you could do to make them do those actions; and,
 4. what information they need in order to do those activities.
 
 The template has room for four actions, however you could have less or more than this.
