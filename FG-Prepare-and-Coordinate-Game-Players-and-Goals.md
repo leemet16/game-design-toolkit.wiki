@@ -1,0 +1,3 @@
+The video games created by following this toolkit should support education of students between grades 1 to 8. As you prepare to introduce this experience to your class, ensure that you have already identified the teacher and class that will serve as your game playing audience. 
+
+In these discussions, identify core areas from their curriculum that would be supported by a game-based learning experience.
