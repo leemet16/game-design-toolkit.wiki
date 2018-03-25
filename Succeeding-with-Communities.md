@@ -13,5 +13,5 @@ In your Game Development Journal, record examples of:
 1. How you used a community to solve a problem.
 2. How you helped someone else from the community solve a problem.
 
-Reference
-A decade of programming games for learning: From tools to communities, Kafai and Burke 
+# Reference
+Burke, Q., & Kafai, Y. B. (2014). Decade of game making for learning: From tools to communities. Handbook of digital games, 689-709.
