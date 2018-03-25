@@ -20,6 +20,7 @@ decide on approach with [Development Journal](Game-Development-Journal)
 
 Additional guidance:
 * As a facilitator it is critical that you learn about [GitHub](FG-GitHub).
+* Dig deeper into Game Design and Programming.
 
 ## Assessment Guidelines
 * Use the [Development Journal](https://github.com/leemet16/game-design-toolkit/wiki/Game-Development-Journal) as ongoing assessment
