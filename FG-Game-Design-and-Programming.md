@@ -32,3 +32,7 @@ Within the program, there are five classes:
 3. [Video Game Design History](https://www.edx.org/course/video-game-design-history-ritx-game101x-0)
 4. [Video Game Design and Balance](https://www.edx.org/course/video-game-design-balance-ritx-game102x-0)
 5. [Video Game Design: Teamwork & Collaboration](https://www.edx.org/course/video-game-design-teamwork-collaboration-ritx-game104x-0)
+
+## Twitter
+[#Kidscancode](https://twitter.com/hashtag/kidscancode)
+[#gamesfored](https://twitter.com/hashtag/gamesfored)
