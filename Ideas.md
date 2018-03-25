@@ -4,6 +4,9 @@
 The first step in creating your game is coming up with the idea for your game. Brainstorming, imagining, and sharing ideas is a great way to start. You need to think of the topic or story as well as the rules and mechanics of the game. Here are some videos that introduce brainstorming for new games:
 * [Brainstorming Game Ideas with Adriel Wallick](https://youtu.be/dFZBAmB51VY)
 * [Game Design Brainstorming Challenge](https://youtu.be/2TmKmPHcxnk)
+* [A Cool Way to Come Up With Unique Game Ideas](https://youtu.be/JNsPHg5ydMQ)
+* [How to brainstorm in groups](https://youtu.be/aPnTPK0c53w)
+* [Brainstorming](https://youtu.be/AxslhhkNj0s)
 
 
 Check out some of these videos for inspiration:
