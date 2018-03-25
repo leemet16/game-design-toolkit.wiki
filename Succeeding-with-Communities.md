@@ -4,7 +4,7 @@ Creating a video game requires creativity, problem solving, patience, technical 
 * The other teams in your class that are also participating in this challenge
 * People that you connect with in the discussion forums connected to the tools and approaches you're using for your project
 * Game Players
-* Other Game Developers
+* Other (Game Developers)[http://www.gamedesignworkshop.com/content/designer-perspectives/]
 
 Game development (and software development in general), becomes more enjoyable as you connect and collaborate with more people. Take time to share ideas, to bring forward problems and challenges, and to help others solve their issues. A community becomes valuable as you both ask for help and as you provide help to others.
 
