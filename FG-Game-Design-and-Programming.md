@@ -9,7 +9,7 @@ The Game Design Toolkit has provide many details and links to further resources.
 The Massachusetts Institute of Technology (MIT) offers a number of excellent resources.
 
 ### Community and Literature
-* [Better Learning in Games: A Balanced Design Lens for a New Generation of Learning Games] (http://education.mit.edu/wp-content/uploads/2015/07/BalancedDesignGuide2015.pdf) 
+* [Better Learning in Games: A Balanced Design Lens for a New Generation of Learning Games](http://education.mit.edu/wp-content/uploads/2015/07/BalancedDesignGuide2015.pdf) 
 * [MIT Education Arcade](https://education.mit.edu)
 * [Game Lab](http://gamelab.mit.edu )
 
