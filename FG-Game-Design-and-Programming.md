@@ -1,7 +1,7 @@
 There are many books, articles and courses available to help you learn more about Game Design and Programming.
 
 # Game Design Toolkit
-The Game Design Toolkit has provide many details and links to further resources. For Game Design we highly recommend Game Design Workshop by Tracey Fullerton as it provides full details on Play-centric Design, including many examples and exercises. To learn more about programming it is best to start by digging into the details of at least one of the game development environments: [ARIS](ARIS), [GameMaker Studio](GameMaker-Studio), [Kodu](Kodu-Game-Lab), or [Scratch](Scratch). 
+The Game Design Toolkit has provide many details and links to further resources. For Game Design we highly recommend Game Design Workshop by Tracey Fullerton as it provides full details on [Play-Centric Design](Play-Centric-Design), including many examples and exercises. To learn more about programming it is best to start by digging into the details of at least one of the game development environments: [ARIS](ARIS), [GameMaker Studio](GameMaker-Studio), [Kodu](Kodu-Game-Lab), or [Scratch](Scratch). 
 
 # Additional External Resources 
 
