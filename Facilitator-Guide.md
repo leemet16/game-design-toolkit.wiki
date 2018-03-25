@@ -17,7 +17,7 @@ The toolkit itself embeds and highlights the many, many resources available to h
 ### Configurations and Tailoring
 * Decide on approach for the [Development Journal](Game-Development-Journal). This should include the tool (or tool used), length of posts, frequency of posts and whether it is written on an individual or a team basis.
 * This toolkit requires significant effort and is best offered over the course of a semester. 
-* Prepare and Coordinate Target Game Players and Topics. 
+* [Prepare and Coordinate Target Game Players and Goals](FG-Prepare-and-Coordinate-Game-Players-and-Goals). 
 
 ### Additional guidance:
 * As a facilitator it is critical that you learn about [GitHub](FG-GitHub).
