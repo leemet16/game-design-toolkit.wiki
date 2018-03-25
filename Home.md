@@ -7,4 +7,4 @@ The Game Design Toolkit has guidance and links to many resources to help [you an
 
 If you are a teacher, we encourage you to visit the [Facilitator Guide](Facilitator-Guide) and to learn about using this guide with your high-school level class. 
 
-To get started, click on the...you guessed it!...[Getting Started](Getting-Started) link on the sidebar to the right of your screen. You can always come back to this page by clicking the [Home](https://github.com/leemet16/game-design-toolkit/wiki) link.
+To get started, click on the...you guessed it!...[Getting Started](Getting-Started) link on the ![Navigation](https://github.com/leemet16/game-design-toolkit/blob/master/images/navigation.png)sidebar to the right of your screen. You can always come back to this page by clicking the [Home](https://github.com/leemet16/game-design-toolkit/wiki) link.
