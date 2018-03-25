@@ -34,5 +34,6 @@ Within the program, there are five classes:
 5. [Video Game Design: Teamwork & Collaboration](https://www.edx.org/course/video-game-design-teamwork-collaboration-ritx-game104x-0)
 
 ## Twitter
-[#Kidscancode](https://twitter.com/hashtag/kidscancode)
-[#gamesfored](https://twitter.com/hashtag/gamesfored)
+Interesting topics:
+* [#Kidscancode](https://twitter.com/hashtag/kidscancode)
+* [#gamesfored](https://twitter.com/hashtag/gamesfored)
