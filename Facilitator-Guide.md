@@ -14,7 +14,7 @@ add content
 ## Preparation
 The toolkit itself embeds and highlights the many, many resources available to help you facilitate the use of the toolkit with your class. In the sections below, we’ll introduce some additional enablement materials. However – **the best way** to prepare to facilitate this experience is to follow and use the toolkit to build a game of your own! Connect with other potential facilitators and Get Started(Getting-Started)!
 
-decide on approach with [Development Journal](https://github.com/leemet16/game-design-toolkit/wiki/Game-Development-Journal)
+decide on approach with [Development Journal](Game-Development-Journal)
 - semester basis
 - grades 1 to 8
 
