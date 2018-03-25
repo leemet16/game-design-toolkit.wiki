@@ -25,7 +25,7 @@ And they've also partnered with the University of Michigan to offer:
 [Leading Change: Go Beyond Gamification with Gameful Learning](https://www.edx.org/course/leading-change-go-beyond-gamification-with-gameful-learning). We need to be thinking about not only game design and implementation, but also how such games can support learning.
 
 ## Rochester Institute of Technology (RIT)
-The Rochester Institute of Technology (RIT) offers the [Video Game Design XSeries Program] (https://www.edx.org/xseries/video-game-design):
+The Rochester Institute of Technology (RIT) offers the [Video Game Design XSeries Program](https://www.edx.org/xseries/video-game-design):
 Within the program, there are five classes:
 1. [Video Game Asset Creation and Process](https://www.edx.org/course/video-game-asset-creation-process-ritx-game103x-0)
 2. [Gameplay Programming for Video Game Designers](https://www.edx.org/course/gameplay-programming-video-game-ritx-game105x-0)
