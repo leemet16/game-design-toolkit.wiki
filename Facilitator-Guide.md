@@ -19,7 +19,7 @@ decide on approach with [Development Journal](Game-Development-Journal)
 - grades 1 to 8
 
 Additional guidance:
-* As a facilitator it is critical that you learn about [GitHub](FG:-GitHub).
+* As a facilitator it is critical that you learn about [GitHub](FG-GitHub).
 
 ## Assessment Guidelines
 * Use the [Development Journal](https://github.com/leemet16/game-design-toolkit/wiki/Game-Development-Journal) as ongoing assessment
