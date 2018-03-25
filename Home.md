@@ -3,7 +3,7 @@ Welcome to the Game Design Toolkit Wiki!
 
 The Game Design Toolkit has guidance and links to many resources to help [you and your team](https://github.com/leemet16/game-design-toolkit/wiki#form-your-team) to build a [great educational video game](Characteristics-of-successful-games).
 
-**Your challenge** is to use this Game Design Toolkit to create an educational Video Game for elementary school kids. Those kids will be your game-players. You will need to get to know the teacher, the students, and a portion of their curriculum. 
+**Your challenge** is to use this Game Design Toolkit to create an educational Video Game for elementary school kids; they'll be your game-players. You will need to get to know the teacher, the students, and a portion of their curriculum. 
 
 If you are a teacher, we encourage you to visit the [Facilitator Guide](Facilitator-Guide) and to learn about using this guide with your high-school level class. 
 
