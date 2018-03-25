@@ -18,8 +18,11 @@ The Massachusetts Institute of Technology (MIT) offers a number of excellent res
 * [Design and Development of Games for Learning](https://www.edx.org/course/design-development-games-learning-mitx-11-127x-0)
 
 ## Microsoft
-[Writing Professional Code](https://www.edx.org/course/writing-professional-code-microsoft-dev275x-1 )
-[Leading Change: Go Beyond Gamification with Gameful Learning](https://www.edx.org/course/leading-change-go-beyond-gamification-with-gameful-learning ) - in partnership with University of Michigan
+We talked about the many roles within the [development team](Getting-Started#form-your-team) - making it clear that there is more to game design and implementation than just coding. Having said that, coding is still important! Microsoft offers a course to help you improve how you develop code: 
+[Writing Professional Code](https://www.edx.org/course/writing-professional-code-microsoft-dev275x-1).
+
+And they've also partnered with the University of Michigan to offer:
+[Leading Change: Go Beyond Gamification with Gameful Learning](https://www.edx.org/course/leading-change-go-beyond-gamification-with-gameful-learning). 
 
 ## Rochester Institute of Technology (RIT)
 The Rochester Institute of Technology (RIT) offers the [Video Game Design XSeries Program] (https://www.edx.org/xseries/video-game-design):
