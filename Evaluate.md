@@ -11,9 +11,10 @@ again.
 
 Visit the pages below and complete their associated activities. Then, come back to this page and complete the activity below to complete the "Evaluate" section of this guide.
 
-1. [Succeeding with Communities](Succeeding-with-Communities)
-
+1. [Playtest](Playtest), Evaluate and Revise work together. Your success in Evaluate is going to depend on how well you set up your [Playtest](Playtest). Not only do we want to get [feedback](Playtesting:-get-that-feedback!), but we need to have Playtest goals. 
+2. Your [Game Design Canvas](Game-Design-Canvas) is important as it can help you to identify the area (or areas) to target or improve. In addition, making a change in one area of the game may require you to make changes elsewhere. The Game Design Canvas can help you to identify the implications of change. 
+2. [Communities](Succeeding-with-Communities) can help you to understand feedback, challenges and alternate approaches to overcoming game issues (story, development, mechanics, and so on.)
 
 ![Activity!!](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity.png)<br>
 
-Review your "Evaluate" phase and describe the number of times you passed through the "Evalaute" phase and describe 2 or 3 results that provided the most compelling feedback. Log them in your Game Development Journal.
+Review your "Evaluate" phase and describe the number of times you passed through the "Evalaute" phase and describe 2 or 3 results that provided the most compelling feedback that will be used to drive updates and revisions to your game. Log them in your Game Development Journal.
