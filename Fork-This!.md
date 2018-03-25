@@ -1,4 +1,4 @@
-[GitHub](https://github.com) and this [Game Design Toolkit Wiki](wiki) are key resources that you and your team can use as you build your video game.
+[GitHub](https://github.com) and this [Game Design Toolkit](/wiki) are key resources that you and your team can use as you build your video game.
 
 To get the most out of this experience, you are encouraged to [Fork this project](https://help.github.com/articles/about-forks/). Don't let the the strange name, *fork*, throw you off. Forking is a powerful way for you to use the toolkit. When you *fork* the project, you create your own copy that you can edit and change as it makes sense for your project. In addition, because the project is hosted via [Github](https://github.com), you can use some of the other GitHub features, including:
 
