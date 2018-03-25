@@ -8,7 +8,7 @@ Here's some background on the value and process of playtesting: Watch this video
 GET FEEDBACK EARLY AND OFTEN
 
 Explore multiple ways to obtain that feedback from playtesting:
-* Questionnaire
+* [Questionnaire](https://www.schellgames.com/blog/insights/the-definitive-guide-to-playtest-questions) 
 * Survey
 * Rating System
 * Direct Feedback (have a conversation with your players)
@@ -29,4 +29,7 @@ Start your playtesting cycle and get feedback (you choose the method by which yo
 # References
 Laurie, L. (2014, October 24). How to Playtest – Part 1 "Set the Stage". Retrieved March 25, 2018, from http://www.leagueofgamemakers.com/how-to-playtest-part-1-set-the-stage/
 
+Patton, S. (2017, April 27). The Definitive Guide to Playtest Questions. Retrieved March 25, 2018, from https://www.schellgames.com/blog/insights/the-definitive-guide-to-playtest-questions
+
 St. John, V. (2013, January 23). Best Practices: Five Tips for Better Playtesting. Retrieved March 25, 2018, from https://www.gamasutra.com/view/feature/185258/best_practices_five_tips_for_.php
+
