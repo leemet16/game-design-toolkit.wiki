@@ -22,7 +22,7 @@ We talked about the many roles within the [development team](Getting-Started#for
 [Writing Professional Code](https://www.edx.org/course/writing-professional-code-microsoft-dev275x-1).
 
 And they've also partnered with the University of Michigan to offer:
-[Leading Change: Go Beyond Gamification with Gameful Learning](https://www.edx.org/course/leading-change-go-beyond-gamification-with-gameful-learning). 
+[Leading Change: Go Beyond Gamification with Gameful Learning](https://www.edx.org/course/leading-change-go-beyond-gamification-with-gameful-learning). We need to be thinking about not only game design and implementation, but also how such games can support learning.
 
 ## Rochester Institute of Technology (RIT)
 The Rochester Institute of Technology (RIT) offers the [Video Game Design XSeries Program] (https://www.edx.org/xseries/video-game-design):
