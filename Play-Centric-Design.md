@@ -3,7 +3,7 @@
 
 This guide encourages you to follow the Play-centric process - which focuses on the game player, is iterative, incremental and [agile](https://youtu.be/rf8Gi2RLKWQ). 
 
-The **game player** is the key. You are building a game for them and you'll want to focus on them and involve them throughout the game creation effort. To succeed, your efforts should proceed in an iterative effort - take small steps, validate and as necessary adjust. Along the way, you can adjust your goals for player experience, create and use [prototypes](Storyboarding,-prototyping,-mockups), and conduct play testing sessions. 
+The **game-player** is the key. You are building a game for them and you'll want to focus on them and involve them throughout the game creation effort. To succeed, your efforts should proceed in an iterative effort - take small steps, validate and as necessary adjust. Along the way, you can adjust your goals for player experience, create and use [prototypes](Storyboarding,-prototyping,-mockups), and conduct play testing sessions. 
 
 # Iterative
 The Play-centric model is iterative. That is, we keep looping through these key steps, many, many times. However, it is important to keep in mind that as we get closer and closer to releasing our game this loops (and hopefully the changes and revisions) get smaller and smaller.
