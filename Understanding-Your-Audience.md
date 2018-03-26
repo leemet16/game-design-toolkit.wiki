@@ -17,14 +17,19 @@ Younger players usually fall under the category of non-gamers or casual gamers a
 
 Keep your audience’s skill level in mind as you design your game to ensure it is neither too difficult nor too easy to complete. Your game should be challenging enough to keep players interested but not so challenging that players feel it is impossible. The best way to ensure the difficulty of your game is appropriate is to get feedback from players during the testing and revision stages (link) of the game development process.
 
-# Motivators 
-Understanding what motivates your audience to play video games can hep you identify and incorporate more engaging elements into your game. People play video games for a variety of different reasons but some of the main motivators are as follows:
+# Motivations and Interests 
+In order to better develop a game that appeals’ to your audience’s interest, take some time to figure out what sorts of games your audience usually plays. This will give you a better sense of what types of challenges and stories your audience will enjoy.
+
+Understanding what motivates your audience to play video games can also hep you identify and incorporate more engaging elements into your game. People play video games for a variety of different reasons but some of the main motivators are as follows:
 * **Social motivators:** People want to interact with and make friends with other characters or players.
 * **Emotional motivators**: People want to have fun, experience the satisfaction of achieving rewards (eg. a high score).
 * **Intellectual motivators**: People want to feel challenged and have opportunities to be creative, compete, discover, and experience different identities (Sherry).
 
 When you’re developing your game, ask yourself how you can take advantage of these motivators. Will you include social elements in your game? What sort of rewards will players receive for progressing in your game? Also, keep in mind that different age groups are motivated by slightly different things. Older audiences tend to be more interested in role playing, social interaction, and competition than younger audiences (Sherry). 
 
-(Activity)
+![Activity!!](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity.png)<br>
+Who will be your audience for your video game?
+
+Write out a detailed description that includes age, skill level, interests, and motivations. Include as much detail as you possibly can as you will refer to this description often throughout the game development process. 
 
 ### References:
