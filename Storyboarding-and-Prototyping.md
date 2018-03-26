@@ -23,7 +23,7 @@ http://filmmakeriq.com/2010/10/500-storyboard-tutorials-resources/
 
 
 ## Prototyping
-A prototype is basically just a starting example of your game that serves as the basis for future versions.
+A prototype is basically just a starting example of what your game will eventually look like that serves as the basis for future versions. Through the various iterations, your prototype may go through major changes or minor tweaks.
 
 ![Lessons](https://github.com/leemet16/game-design-toolkit/blob/master/lessons%20in%20prototyping.png)
 
@@ -35,6 +35,7 @@ A prototype is basically just a starting example of your game that serves as the
 ## Hints/Tips about prototypes:
 * Prototypes should never take too much time
 * Digital prototypes aren’t supposed to look pretty
+* Prototypes can be made out of anything
 * Prototypes should solve problems and answer questions
 * Some ideas only work well in your head
 
@@ -62,3 +63,4 @@ Examples of Some iPad focused paper prototypes:
  Create your design document that includes your storyboards and details. Return to the previous page and work on your prototype.
 
 # References
+Singh, A. (2016, November 6). Lessons in Prototyping from Game Design ? theuxblog.com. Retrieved from https://medium.theuxblog.com/lessons-in-prototyping-from-game-design-8752df8daa8b
