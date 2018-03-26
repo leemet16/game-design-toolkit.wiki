@@ -5,7 +5,7 @@ The first step to designing for your audience is understanding who they are and 
 * [What motivates them to play games?](https://github.com/leemet16/game-design-toolkit/wiki/Understanding-Your-Audience)
 
 # Creating User Friendly Design
-Once you actually begin creating your game, make sure you keep user friendliness at the forefront of your design. Instructions and goals of your game should be clear clear so that players understand exactly how to play the game. This will also give them a sense of purpose and motivation to complete it (reference). 
+Once you actually begin creating your game, make sure you keep user friendliness at the forefront of your design. Instructions and goals of your game should be clear so that players understand exactly how to play the game. This will also give them a sense of purpose and motivation to complete it (reference). 
 
 The actual game play and layout of the game should be fairly straightforward and intuitive to prevent any confusion on the part of players. This will be especially helpful for players who are not experienced gamers. Visit the [visual and audio considerations](https://github.com/leemet16/game-design-toolkit/wiki/Visual-and-audio-considerations) page to learn more about how you can make your game more user friendly.
 
