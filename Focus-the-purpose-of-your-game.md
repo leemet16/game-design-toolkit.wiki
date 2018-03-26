@@ -18,7 +18,7 @@ Another example, perhaps the goal of your game is to increase the players knowle
 
 ![Activity!!](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity.png)<br>
 
-In your teams use [this worksheet](https://github.com/leemet16/game-design-toolkit/blob/master/templates/Action%20Mapping%20Worksheet.pdf) identify:
+In your teams use [this worksheet](https://github.com/leemet16/game-design-toolkit/blob/master/templates/Action%20Mapping%20Worksheet.pdf) to identify:
 1. the goal of your game;
 2. what actions the player needs to do to meet that goal;
 3. what activities you could do to make them do those actions; and,
