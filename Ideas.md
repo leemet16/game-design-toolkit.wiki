@@ -32,7 +32,7 @@ The canvas introduces the [MDA Framework](The-MDA-Framework) - helpful for think
 Keep the following tips in mind to ensure the game is engaging and fun:
 [What makes a game successful](https://github.com/leemet16/game-design-toolkit/wiki/Characteristics-of-successful-games) 
 
-# References
+### References
 Caruana, S. (2015, May 13). Brainstorming game ideas (with Adriel Wallick) - GameDevElement episode #3. Retrieved March 25, 2018, from https://www.youtube.com/watch?v=dFZBAmB51VY
 
 GG Interactive. (2015, October 29). Game Design Brainstorming Challenge. Retrieved March 25, 2018, from https://youtu.be/2TmKmPHcxnk
