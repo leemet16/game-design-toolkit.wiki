@@ -5,4 +5,4 @@
 [Plan & Prototype](https://github.com/leemet16/game-design-toolkit/wiki/Plan-&-Prototype)<br>
 [Playtest](https://github.com/leemet16/game-design-toolkit/wiki/Playtest)<br>
 [Evaluate](https://github.com/leemet16/game-design-toolkit/wiki/Evaluate)<br>
-[Facilitator Guide(FG)](https://github.com/leemet16/game-design-toolkit/wiki/Facilitator-Guide)<br>
+[Facilitator Guide](https://github.com/leemet16/game-design-toolkit/wiki/Facilitator-Guide-(FG))<br>
