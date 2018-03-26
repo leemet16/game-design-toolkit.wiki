@@ -1,4 +1,4 @@
-You're likely not going to achieve the visual quality of major AAA games (**TS:** I didn't know what AAA referred to). These games have budgets in the millions of dollars, have years of development, and have professionals who have been honing their craft for years. But that isn't to say you can't create something that looks good. Whether you are creating a 2D or 3D environment there are are a number of things you should consider.
+You're likely not going to achieve the visual quality of major [AAA games](https://en.wikipedia.org/wiki/AAA_(video_game_industry). These games have budgets in the millions of dollars, have years of development, and have professionals who have been honing their craft for years. But that isn't to say you can't create something that looks good. Whether you are creating a 2D or 3D environment there are are a number of things you should consider.
 
 ![Picture of a busy user interface](https://static.giantbomb.com/uploads/original/13/135838/2788019-healerui+40+man.jpg)
 
