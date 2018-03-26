@@ -3,12 +3,22 @@ Should your game have a story? Does it need a story?
 Unlike movies, TV shows, and novels, games do not require a story in order to appeal to audiences and be successful (Tetris is a good example of that). Ultimately, the most crucial aspect of a game is its gameplay and the level of interactivity players experience (Lee). 
 
 If you are, however, considering incorporating storytelling elements into your game, ask yourself the following questions:
-* [What is the story](https://github.com/leemet16/game-design-toolkit/wiki/Creating-Your-Story)
+* [What is the story?](https://github.com/leemet16/game-design-toolkit/wiki/Creating-Your-Story)
 * What is the setting of the story?
 * [Who are the characters?](https://github.com/leemet16/game-design-toolkit/wiki/Character-Design)
 * [Will there be narration and/or dialogue?](https://github.com/leemet16/game-design-toolkit/wiki/Narration-and-Dialogue)
 * [How will I incorporate the story into my game?](https://github.com/leemet16/game-design-toolkit/wiki/Traditional-and-Emergent-Storylines)
 
-If you’ve decided to include a story in your video game and have finished reading through the above pages, complete the following activity:
+Once you have finished reading through these pages you will have a better idea of what decisions you have to make when creating a story for your video game. Follow this up by completing the following activity (you do not need to complete this activity if you are not including a story in your video game):
 
-(Activity)
+![Activity!!](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity.png)<br>
+In order to start creating your own story for your video game, answer the following questions (remember to keep your answers brief as too much detail will limit you):
+* What is the story?
+* Where will the story take place?
+* Who are the characters?
+* Is there a background story that players must know in order to understand your story? What is it?
+* Do you want your story to have narration and/or dialogue?
+* Do you want your story to have a linear or emergent storyline?
+
+These questions are designed to help you start thinking about elements of your story and storytelling process. Keep in mind that your answers may change as you actually start designing your game. 
+
