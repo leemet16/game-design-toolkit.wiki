@@ -31,7 +31,4 @@ Watch the video below to learn how to get started in recording your own sounds.
 alt="Video Image" width="340" height="280" border="10" /></a>
 
 ![Activity!!](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity.png)<br>
-///Add in activity///
-
-Access [free resources here](https://github.com/leemet16/game-design-toolkit/wiki/Free-Resources:-Images-and-Sounds)<br>
-Make sure you consider [Copyright Issues](Copyright-Issues)
+Find at least five sounds that you are going to use in your game. In your [Game Development Journal](Game-Development-Journal), describe what the sound is, and where and how you are going to use it. You can access some [free resources here](https://github.com/leemet16/game-design-toolkit/wiki/Free-Resources:-Images-and-Sounds). Make sure to always consider [copyright issues](Copyright-Issues).
