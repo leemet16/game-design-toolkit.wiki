@@ -18,7 +18,7 @@ See below an example of a storyboard:
 ![Storyboard](https://github.com/leemet16/game-design-toolkit/blob/master/images/Storyboard_for_The_Radio_Adventures_of_Dr._Floyd.jpg)
 
 
-
+Review the following link for more ideas about storyboards and associated resources. 
 http://filmmakeriq.com/2010/10/500-storyboard-tutorials-resources/
 
 
@@ -60,3 +60,5 @@ Examples of Some iPad focused paper prototypes:
 
 ![Activity!!](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity.png)<br>
  Create your design document that includes your storyboards and details. Return to the previous page and work on your prototype.
+
+# References
