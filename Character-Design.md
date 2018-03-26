@@ -11,3 +11,5 @@ In order to define and flesh out the characters in your game, answer the followi
 Keep in mind that the actions, appearances, and goals of your characters should not be random. They should all combine to make characters that make sense. They should coincide with the nature of the characters and their purpose in the game. They should also coincide with the overall story you are trying to tell (http://www.emeraldinsight.com.ezproxy.library.ubc.ca/doi/full/10.1108/02640470210424428. Their dialogue and actions should drive the story forward.  
 
 Depending on capabilities of the the (game development tool) you choose to use, you may have very little control over how you design your characters. You also may prefer to have very simple characters in your game. Either way you would not need to answer all of the above questions. This is fine as long as your characters make sense, drive the story forward, and are generally fun to look at and play. Players will be engaged if you characters accomplish these things (https://www.gamedesigning.org/learn/character-design/).
+
+(Activity)
