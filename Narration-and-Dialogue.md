@@ -1,0 +1,17 @@
+Your game doesn’t necessarily have to have narration and/or dialogue to tell its story. There are plenty of games (http://www.gameinformer.com/b/features/archive/2016/09/25/five-great-games-that-tell-stories-without-words.aspx) that tell their stories without these elements. You also don’t necessarily have to use both narration and dialogue at the same time. You may choose to only use one or the other. 
+
+Regardless of whether you choose to use narration and/or dialogue, both can be very useful for providing extra detail and layers of complexity to your story. They can both be used to help explain background stories, characters, setting, and key plot points. Dialogue can be especially useful when creating an (emergent storyline) as you can use dialogue choices to determine how players progress through your game. 
+
+If you’re considering adding narration and/or dialogue to your game, watch the following videos for more information: 
+
+**More Than Exposition - Building Worlds without Info Dumps - Extra Credits** ~5:44
+
+<a href="https://www.youtube.com/watch?v=TEERJ1a2rsU&t=1s
+" target="_blank"><img src="http://img.youtube.com/vi/TEERJ1a2rsU/0.jpg" 
+alt="Video Image" width="340" height="280" border="10" /></a>
+
+**Word Choice - How to Handle Exposition in Games - Extra Credits** ~7:02
+
+<a href="https://www.youtube.com/watch?v=5j1PXhkXJ2A
+" target="_blank"><img src="http://img.youtube.com/vi/5j1PXhkXJ2A/0.jpg" 
+alt="Video Image" width="340" height="280" border="10" /></a>
