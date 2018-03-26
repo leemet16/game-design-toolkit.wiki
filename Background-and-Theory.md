@@ -9,9 +9,9 @@ The creation of the toolkit is influenced by the learning and learning environme
 ## Social Constructivism, the Zone of Proximal Development (ZPD), and Scaffolding
 The ideas of Piaget and Vygotsky play a key role in the decision to use a wiki-based, toolkit approach and to guide students to collaborate in teams. These ideas include social constructivism, the zone of proximal development, and scaffolding (Blake & Pope, 2008). (Piaget constructivism…) 
 
-Vygotsky stated that social interaction was the basis for learning and development and that higher forms of mental activity occurred during these interactions (Shabani, 2016). Shayer states that this type of “...learning awakens a variety of internal developmental processes that are able to operate only when the child is interacting with people in his environment and in cooperation with his peers.” (2003, p.471). 
+Vygotsky stated that social interaction was the basis for learning and development (Shabani, 2016). He believed that knowledge was constructed through social interactions between more and less knowledgeable individuals in the ZPD (Lantolf, 2008). More knowledgeable students assist (scaffold) learning for less knowledgeable students so that they can perform beyond their usual limitations.
 
-Vygotsky believed that knowledge was constructed through social interactions between more and less knowledgeable individuals in the ZPD (Lantolf, 2008). More knowledgeable students assist (scaffold) learning for less knowledgeable students so that they can perform beyond their usual limitations. He also believed that knowledge construction was mediated through the use of different sociocultural tools and that language was the most powerful of these tools (Vygotsky, 1978/1995).
+Vygotsky stated that higher forms of mental activity occurred during these interactions and encouraged “...a variety of internal developmental processes that are able to operate only when the child is interacting with people in his environment and in cooperation with his peers.” (Shayer, 2003, p.471). He also believed that knowledge construction was mediated through the use of different sociocultural tools and that language was the most powerful of these tools (Vygotsky, 1978/1995).
 
 (Piaget constructivism…)
 
