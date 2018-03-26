@@ -13,7 +13,7 @@ How to bring your game design to life after you have settled on an idea for the 
 
 Start with designs of the characters. Then sketch some sample "frames" that depict the situation for all the major plot points. Use the storyboard to detail the overall story of the game. Make sure the entire plot of the game is depicted on the storyboard so that you can use it to create your prototype. 
 
-See below of what a storyboard may look like. 
+See below an example of a storyboard:
 
 ![Storyboard](https://github.com/leemet16/game-design-toolkit/blob/master/images/Storyboard_for_The_Radio_Adventures_of_Dr._Floyd.jpg)
 
