@@ -1,4 +1,3 @@
-![Challenge!!](https://github.com/leemet16/game-design-toolkit/blob/master/images/instructions.png)<br>
 ![Playcentric Design Process](https://github.com/leemet16/game-design-toolkit/blob/master/images/Playcentric.png)
 
 In building your game, we encourage you to follow the [Play-centric process](https://github.com/leemet16/game-design-toolkit/wiki/Play-Centric-Design) - which focuses on the game player, is iterative, incremental and, [agile](https://youtu.be/rf8Gi2RLKWQ). We also encourage you to keep a [Game Development Journal](https://github.com/leemet16/game-design-toolkit/wiki/Game-Development-Journal) as you go through this process.
