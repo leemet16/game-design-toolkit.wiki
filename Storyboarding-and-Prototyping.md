@@ -25,6 +25,8 @@ http://filmmakeriq.com/2010/10/500-storyboard-tutorials-resources/
 ## Prototyping
 A prototype is basically just a starting example of what your game will eventually look like that serves as the basis for future versions. Through the various iterations, your prototype may go through major changes or minor tweaks.
 
+Keep in mind that with early [iterations](Play-Centric-Design#iterative), you'll want to keep your prototypes as simple as possible. Paper, markers and simple available physical game elements allow you to figure out your game. As you loop through your [iterations](Play-Centric-Design#iterative), you'll start to introduce digital prototypes.
+
 ![Lessons](https://github.com/leemet16/game-design-toolkit/blob/master/lessons%20in%20prototyping.png)
 
 
