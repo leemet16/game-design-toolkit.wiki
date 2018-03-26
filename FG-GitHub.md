@@ -1,6 +1,5 @@
 The Game Design Toolkit itself is hosted at [GitHub](https://github.com). We **highly** recommend students and facilitators [“Fork This!”](Fork-This!) toolkit.  
-
-# Why GitHub?
+### Why GitHub?
 GitHub provides a free, social collaboration space that enables teams to build and learn together. When we discuss constructionism, 21st century skills, and multi-literacy – GitHub can and should be a key resource. Take a look at these papers and articles for further background and motivation for using GitHub:
 * [GitHub for the rest of us](https://www.infoworld.com/article/2886828/collaboration-software/github-for-the-rest-of-us.html)
 * [Why you should use GitHub: Lessons for the classroom and newsroom](http://www.storybench.org/use-github-lessons-classroom-newsroom/)
@@ -8,12 +7,12 @@ GitHub provides a free, social collaboration space that enables teams to build a
 * [Student Experiences Using GitHub in Software Engineering Courses: A Case Study](http://chisel.cs.uvic.ca/pubs/feliciano-ICSE2016.pdf)
 * [Enhancing Student Engagement Using GitHub as an Educational Tool](http://portal.research.lu.se/ws/files/27854342/group1_github_final.pdf)
 
-# Enablement and Support for Educators
+### Enablement and Support for Educators
 * [GitHub Education Community](https://education.github.community)
 * [GitHub Campus Advisors](https://education.github.com/advisors) program which provides support and online training focused on helping you to use GitHub with your class. 
 * [GitHub Classroom](https://classroom.github.com) offers further support for how you and your class can use GitHub.
 
-# References
+### References
 Feliciano, J., Storey, M. A., & Zagalsky, A. (2016, May). Student experiences using GitHub in software engineering courses: a case study. In Proceedings of the 38th International Conference on Software Engineering Companion (pp. 422-431). ACM.
 
 Gunnarsson, S., Larsson, P., Mansson, S., Martensson, E., & Sönnerup, J. (2017, June). Enhancing Student Engagement Using GitHub as an Educational Tool. In Lunds universitets pedagogiska utvecklingskonferens 2017Lunds universitets pedagogiska utvecklingskonferens 2017. AHU, Lunds universitet.
