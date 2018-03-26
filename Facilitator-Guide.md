@@ -18,7 +18,7 @@ add content
 The toolkit itself embeds and highlights the many, many resources available to help you facilitate this game design experience. In the sections below, we’ll introduce some additional enablement materials. However – **the best way** to prepare to facilitate this experience is to follow and use the toolkit to build a game of your own! Connect with other potential facilitators and [Get Started](Getting-Started)!
 
 ### Configurations and Tailoring
-* Reflection and Journaling: Decide on approach for the [Development Journal](Game-Development-Journal). This should include the tool (or tool used), length of posts, frequency of posts and whether it is written on an individual or a team basis.
+* Reflection and Journaling: Decide on approach for the [Game Development Journal](Game-Development-Journal). This should include the tool (or tool used), length of posts, frequency of posts and whether it is written on an individual or a team basis.
 * Duration and Effort: This toolkit requires significant effort and is best offered over the course of a semester. 
 * [Prepare and Coordinate Target Game Players and Goals](FG-Prepare-and-Coordinate-Game-Players-and-Goals): This effort requires support from other teachers and students. This support is important and must be coordinated. 
 
