@@ -1,10 +1,4 @@
-# Introduction to the Game Design Toolkit
-Welcome to the facilitator guide for the Game Design Toolkit! This guide will discuss a number of topics including:
-* [the purpose and goals of the Game Design Toolkit](https://github.com/leemet16/game-design-toolkit/wiki/Facilitator-Guide/_edit#purpose-and-goals-of-the-game-design-toolkit)
-* [theory and background behind the Game Design Toolkit](https://github.com/leemet16/game-design-toolkit/wiki/Facilitator-Guide/_edit#theory-and-background) (I know the parts on this page are quite small but could we link them to separate pages? The only reason I ask is because this part is quite long. I've created a [separate page](https://github.com/leemet16/game-design-toolkit/wiki/Background-and-Theory) for it for now...)
-* [how to prepare to use the Game Design Toolkit in your class](https://github.com/leemet16/game-design-toolkit/wiki/Facilitator-Guide/_edit#preparation)
-* [suggested methods for assessing your students who are using the Game Design Toolkit](https://github.com/leemet16/game-design-toolkit/wiki/Facilitator-Guide/_edit#assessment-guidelines)
-
+Welcome to the facilitator guide for the Game Design Toolkit!
 
 ## Why a "Toolkit?"
 The toolkit provides many tools that can be used in designing and building a video game. A nice analogy to consider is the toolkit that a mechanic uses for repairing a car. There are many tools within her toolkit. However, there isn't one that is called the "repair car" tool. Instead, the mechanic considers the situations, evaluates the problem and then picks the tool or tools that will help her to fix the car. We encourage you to consider the Game Design Toolkit in a similar fashion. Your game developers will need to use many of the tools provided. The tool selected will depend on their goals and the current situation (and progress made to date).
