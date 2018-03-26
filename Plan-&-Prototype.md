@@ -11,4 +11,4 @@ Visit the pages below and complete their associated activities. Then, come back 
 
 
 ![Activity!!](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity.png)<br>
-Create a prototype. Use the Game Design Canvas from earlier to guide the creation of your prototype.
+Create a prototype. Use the [Game Design Canvas](Game-Design-Canvas) from earlier to guide the creation of your prototype.
