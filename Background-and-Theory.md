@@ -23,14 +23,14 @@ The social element is important because…)
 
 (The toolkit will be published as a publicly accessible wiki that allows for contributions and collaboration , which further supports constructionism and literacy.)
 
-## Play-Centric Design, Scalable Game Design, and the MDA Framework
+## Game Design Frameworks
 The toolkit will incorporate ideas from the following game design frameworks: Play-Centric Design, Scalable Game Design, and the MDA framework. The toolkit will highlight that games are designed by putting “...player experience at the heart of the design process to create deeper audience involvement, richer characters, more complex stories, and more meaningful interactions” (Fullerton, 2006, p. 38). 
 
 (What does Play-Centric Design look like in classroom…
 What does Scalable Game Design look like in classroom…
 What does MDA (Mechanics-Dynamics-Aesthetics) look like in classroom…)
 
-## Lean Software Development and Agile 
+## Software Development Approaches
 The toolkit will embrace modern software development approaches such as Lean and Agile that are collaborative, team-based, iterative, incremental, feedback driven, flexible, and focused on delivering value, all while executing at a sustainable pace. Students can follow these approaches by using paper prototypes, storyboards, and software mock-ups when planning a project. They can then play-test and revise their project over time before committing to a final design. This iterative process allows students to rework their concepts and develop them into sophisticated final products (Fullerton, 2006, p.39).
 
 # Digital Literacy
