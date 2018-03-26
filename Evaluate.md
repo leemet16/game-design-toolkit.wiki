@@ -14,4 +14,4 @@ Delve into the feedback and results of the playtesting phase to verify if the cr
 
 ![Activity!!](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity.png)<br>
 
-Review your "Evaluate" phase and describe the number of times you passed through the "Evaluate" phase and describe 2 or 3 results that provided the most compelling feedback that will be used to drive updates and revisions to your game. Log them in your Game Development Journal.
+Describe your Evaluate efforts in your Game Development Journal. Summarize the 2 or 3 results that provided the most compelling feedback that will be used to drive updates and revisions to your game. 
