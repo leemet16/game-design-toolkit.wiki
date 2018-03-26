@@ -4,8 +4,8 @@
 
 Visit the pages below and complete their associated activities. Then, come back to this page and complete the activity below to complete the "Plan & Prototype" section of this guide.
 
-1. [Storyboarding and Prototyping](Storyboarding-and-Prototyping). 
-2. [Development Tools](Development-Tools) As you loop through your [iterations](Play-Centric-Design#iterative), you'll start to introduce digital prototypes.
+1. [Storyboarding and Prototyping](Storyboarding-and-Prototyping) 
+2. [Development Tools](Development-Tools) 
 3. [Visual Considerations](Visual-Considerations)
 4. [Audio Considerations](Audio-Considerations)
 
