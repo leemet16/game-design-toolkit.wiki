@@ -1,5 +1,7 @@
 ![Activities!!](https://github.com/leemet16/game-design-toolkit/blob/master/images/activities.png)<br>
 Here are the activities that you've been asked to complete in building your game:
+
+### Ideas
 * [Form a Team](Getting-Started#form-your-team)
 * Complete the Team Roles Worksheet
 * Select a Development Tool
@@ -12,3 +14,12 @@ Here are the activities that you've been asked to complete in building your game
 * Fork this Game Design Toolkit
 * Create a Kanban board
 * Game Development Journal
+
+
+### Plan & Prototype
+* Audio Considerations
+* Visual Considerations
+
+### Playtest
+
+###Evaluate
