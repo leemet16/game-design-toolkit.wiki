@@ -6,6 +6,7 @@ The toolkit provides many tools that can be used in designing and building a vid
 ## Theory and Background
 add content
 
+
 ## Preparation
 The toolkit itself embeds and highlights the many, many resources available to help you facilitate this game design experience. In the sections below, we’ll introduce some additional enablement materials. However – **the best way** to prepare to facilitate this experience is to follow and use the toolkit to build a game of your own! Connect with other potential facilitators and [Get Started](Getting-Started)!
 
