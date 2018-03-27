@@ -1,13 +1,11 @@
-How do you know if you've successfully created your game?
+How will your students know if they've successfully created a game? At a minimum, this toolkit guides the students to complete a series of activities. So, you could look at checking for the completion of the [activities](https://github.com/leemet16/game-design-toolkit/wiki/Activities). 
 
-Have you completed all of the toolkit's activities? Each of the activities is graded as follows:
-
-Beyond the activities, the goal was to create a video game. The game is also graded according to the following criteria:
-* Receive positive feedback from your game players
-* Receive positive feedback from the teacher for your game players' class
+Beyond the activities, the goal was to create a video game for their game-playing audience (the students in the lower grade, somewhere between grades 1 to 8). The game could also be graded according criteria, such as:
+* Receive positive feedback from the game-players
+* Receive positive feedback from the game-players' teacher
 * Compile and run bug free
-* Be innovative and imaginative
-* Receive positive feedback from other teams regarding sharing of ideas and feedback
-* Be a good teammate
+* Innovation and imagination
+* Receive positive feedback from other teams
+* Contributing to the game development community
+* Be a good, collaborative teammate
 
-And last, but not least, creating a video game is a team sport. How well did you work with your teammates?
