@@ -1,6 +1,3 @@
-Lee: Suggest that we take these ideas and use them for the rubric. Rename this page to Rubric?
-
---------
 How do you know if you've successfully created your game?
 
 Have you completed all of the toolkit's activities? Each of the activities is graded as follows:
