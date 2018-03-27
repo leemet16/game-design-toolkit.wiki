@@ -5,6 +5,7 @@ Why are you creating this game? It's not just so your player can have fun, altho
 To help us do this, read the blog [linked here](http://blog.cathy-moore.com/online-learning-conference-anti-handout) to learn about a process called Action Mapping.
 
 ![Action Mapping](https://github.com/leemet16/game-design-toolkit/blob/master/images/everything-supports-goal.png)
+
 Image Source: [Cathy Moore](http://blog.cathy-moore.com/online-learning-conference-anti-handout/)
 
 Action mapping helps us to do a number of things. It helps us to:
