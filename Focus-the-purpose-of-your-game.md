@@ -4,10 +4,10 @@ Why are you creating this game? It's not just so your player can have fun, altho
 ## Action Mapping
 To help us do this, read the blog [linked here](http://blog.cathy-moore.com/online-learning-conference-anti-handout) to learn about a process called Action Mapping.
 
-![Action Mapping](http://blog.cathy-moore.com/wp-content/432x352xeverything-supports-goal.png.pagespeed.ic.cjiR-6Tasl.png)(**TS**: should we edit this to remove "business goals" as it seems out of context?)
+![Action Mapping](https://github.com/leemet16/game-design-toolkit/blob/master/images/everything-supports-goal.png)
 
 Action mapping helps us to do a number of things. It helps us to:
-1. identify what the goal of our training is; (**TS**: is training the appropriate word here?)
+1. identify what the goal of your game is;
 2. identify what the player needs to "do" in order to achieve that goal;
 4. design our [game's activities](https://github.com/leemet16/game-design-toolkit/wiki/Game-Development-Process---Strategies-and-Techniques) around these actions; and,
 3. determine what content the player needs to know in order to successfully complete the game's activities.
