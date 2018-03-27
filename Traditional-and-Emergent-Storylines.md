@@ -7,9 +7,9 @@ In emergent storylines, these choices impact how the player progresses through t
 Whether you choose to use a linear or emergent storyline will have a large impact on how you go about creating your story. If you decide to use an emergent storyline, you will need to account for all the different paths a player could take. This can be quite time consuming if there are a lot of player choices. 
 
 Ask yourself the following questions if you are considering using an emergent storyline:
-Does the game creation tool I’m using allow me to create an emergent storyline? In other words, does the tool allow me incorporate player choice in a way that affects the overall story?
-Is an emergent storyline appropriate for the type of story I’m trying to tell (i.e. a very basic puzzle game may not benefit from having a storyline)?
-What choices should players be given and how will these choices affect the story?
+* Does the game creation tool I’m using allow me to create an emergent storyline? In other words, does the tool allow me incorporate player choice in a way that affects the overall story?
+* Is an emergent storyline appropriate for the type of story I’m trying to tell (i.e. a very basic puzzle game may not benefit from having a storyline)?
+* What choices should players be given and how will these choices affect the story?
 
 In order to learn more about emergent storylines and how player choice can shape a game’s story, watch the following videos:
 
