@@ -12,8 +12,3 @@ Here are the activities that you've been asked to complete in building your game
 * Fork this Game Design Toolkit
 * Create a Kanban board
 * Game Development Journal
-
-
-
-
-TODO: Make each of these link back to the page where they are detailed. Add in a brief description.
