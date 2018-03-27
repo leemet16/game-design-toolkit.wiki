@@ -6,7 +6,7 @@ alt="Video Image" width="340" height="280" border="10" /></a>
 
 Audio is important. As is discussed in the above video, if you need to choose between quality visuals and quality audio, go with the quality audio. Audio takes the visual environment and makes it real and immersive for the player. The art of creating the audio environment is called sound design. Next time you play a video game or watch a movie, turn the audio off. Think about your level of immersion while watching. Can you actually tell what is going on?
 
-We cause use audio in a number of ways to help immerse the player. This can include:
+Audio can be used in a number of ways to help immerse the player. This can include:
 * background music;
 * ambient sound (background environment sound);
 * sound effects; and,
@@ -20,7 +20,7 @@ Sound can also be used to provide "feedback" to the player. This can include sou
 * for successful or unsuccessful actions; and,
 * to indicate that the player is not able to perform a specific action.
 
-How do you get started with sound? You have two main options, purchase sound or download free sound, and record sound yourself. There are a number of websites where you can purchase sound or download free sound. You can find that in the resources section on this wiki site. 
+How do you get started with sound? You have two main options, purchase sound or download [free sound](https://github.com/leemet16/game-design-toolkit/wiki/Free-Resources:-Images-and-Sounds#sounds), and record sound yourself. There are a number of websites where you can purchase sound or download free sound. You can find that in the resources section on this wiki site. 
 
 Watch the video below to learn how to get started in recording your own sounds.
 
