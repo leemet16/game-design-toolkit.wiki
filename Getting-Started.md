@@ -26,6 +26,7 @@ Ever wonder about people that develop software? Check out these videos:
 
 Being [diverse](https://youtu.be/UXyr-9dstPo), inclusive and bringing together many skills is the path to success.
 
+<div id="activity">
 ![Activity!!](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity.png)<br>
  
 Have each member of your team fill out a row in the [Team Roles worksheet](https://github.com/leemet16/game-design-toolkit/blob/master/templates/Team%20Roles.pdf). During the project, roles may change, but it is a good idea to start out thinking about how each person is going to contribute. Revisit the worksheet periodically to make sure that everyone has a clear role and a chance to contribute.  
