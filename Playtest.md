@@ -1,4 +1,6 @@
 ![Playcentric Design Process](https://github.com/leemet16/game-design-toolkit/blob/master/images/Playtest.png)
+Image Source: [David Mullich](https://www.slideshare.net/dmullich/lafs-game-design-6-conceptualization)
+
 ----
 No one wants to build a game that people don't like. Working on a game project is hard work and to find that it misses the mark is deflating and disappointing. Remember - the goal is to have fun and enjoy the project of designing an educational game!
 
@@ -16,3 +18,6 @@ Visit the page below and complete its associated activity. Then, come back to th
 2. Other Pages fit here?
 
 ![Activity!!](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity.png)<br>
+
+### References
+Mullich, D. (2014, June 18). LAFS Game Design 6 - Conceptualization. Retrieved March 27, 2018, from https://www.slideshare.net/dmullich/lafs-game-design-6-conceptualization
