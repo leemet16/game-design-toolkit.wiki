@@ -27,7 +27,7 @@ Understanding what motivates your audience to play video games can also hep you 
 
 When you’re developing your game, ask yourself how you can take advantage of these motivators. Will you include social elements in your game? What sort of rewards will players receive for progressing in your game? Also, keep in mind that different age groups are motivated by slightly different things. Older audiences tend to be more interested in role playing, social interaction, and competition than younger audiences (Sherry). 
 
-![Activity!!](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity.png)<br>
+## ![Activity](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity-small.png)Understand Your Audience
 Who will be your audience for your video game?
 
 Write out a detailed description that includes age, skill level, interests, and motivations. Include as much detail as you possibly can as you will refer to this description often throughout the game development process. 
