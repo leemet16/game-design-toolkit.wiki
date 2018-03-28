@@ -11,7 +11,7 @@ By the time you finish going through this guide, you should have developed your 
 Speaking of activities, let's begin our first one!
 
 
-## Form Your Team!
+## ![Activity](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity-small.png)Form Your Team!
 Like other teams, to succeed we need many skills, many perspectives, flexibility and a willingness to work together. Think about playing basketball - there are five players on the team. Each player understands the rules of the game, can run, dribble and shoot. But - some players are more focused on defence or passing, while other players are focused on blocking or scoring. Similar scenarios play out in theatre, movies, music (bands or orchestras), and most creative endeavors.   
 
 Everyone on a game development team is focused on producing [a good game](Characteristics-of-successful-games) - a game that appeals to many game players and provides a positive experience. The video game development team has many roles, and as needed anyone and everyone can play one or more roles. As shown in the following image, roles support the [coding](Development-Tools), [creating art](Visual-and-audio-considerations), focusing on [music and sounds](https://github.com/leemet16/game-design-toolkit/wiki/Visual-and-audio-considerations#audio-considerations), game design, testing, writing documentation, story telling and even helping to keep the team [coordinated and collaborating](https://github.com/leemet16/game-design-toolkit/wiki/Managing-your-project).
@@ -28,9 +28,8 @@ Ever wonder about people that develop software? Check out these videos:
 
 Being [diverse](https://youtu.be/UXyr-9dstPo), inclusive and bringing together many skills is the path to success.
 
-# ![Activity](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity-small.png)Team Roles
+## ![Activity](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity-small.png)Team Roles
 
-![Activity!!](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity.png)<br>
  
 Have each member of your team fill out a row in the [Team Roles worksheet](https://github.com/leemet16/game-design-toolkit/blob/master/templates/Team%20Roles.pdf). During the project, roles may change, but it is a good idea to start out thinking about how each person is going to contribute. Revisit the worksheet periodically to make sure that everyone has a clear role and a chance to contribute.  
 
