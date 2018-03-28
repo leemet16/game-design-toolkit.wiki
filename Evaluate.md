@@ -1,4 +1,6 @@
 ![Playcentric Design Process](https://github.com/leemet16/game-design-toolkit/blob/master/images/Evaluate.png)
+Image Source: [David Mullich](https://www.slideshare.net/dmullich/lafs-game-design-6-conceptualization)
+
 ----
 An important phase in the game design process is to evaluate and prioritize the feedback and actions from the playtest phase. And, that we continue to do so in an [iterative](Play-Centric-Design#iterative) manner.
 
@@ -15,3 +17,6 @@ Delve into the feedback and results of the playtesting phase to verify if the cr
 ![Activity!!](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity.png)<br>
 
 Describe your Evaluate efforts in your Game Development Journal. Summarize the 2 or 3 results that provided the most compelling feedback that will be used to drive updates and revisions to your game. 
+
+### References
+Mullich, D. (2014, June 18). LAFS Game Design 6 - Conceptualization. Retrieved March 27, 2018, from https://www.slideshare.net/dmullich/lafs-game-design-6-conceptualization
