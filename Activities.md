@@ -6,8 +6,8 @@ Here are the activities that you've been asked to complete in building your game
 * Complete the Team Roles Worksheet
 
 ### Ideas
-* [Create a Story](https://github.com/leemet16/game-design-toolkit/wiki/Storytelling-Principles)
-* [Understand Your Audience](https://github.com/leemet16/game-design-toolkit/wiki/Understanding-Your-Audience) 
+* [Create a Story](https://github.com/leemet16/game-design-toolkit/wiki/Storytelling-Principles#create-a-story)
+* [Understand Your Audience](https://github.com/leemet16/game-design-toolkit/wiki/Understanding-Your-Audience#understand-your-audience) 
 * Complete the Action Mapping Worksheet
 * Be a Member of the Community
 * Fork this Game Design Toolkit
