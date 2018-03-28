@@ -1,7 +1,3 @@
-This wiki-based, video game building toolkit provides the guidance and scaffolding needed to develop a video game for elementary school students. High-school students and teachers are the toolkit’s target audience but the wiki is also publicly accessible.
-
-The toolkit is influenced by the learning and learning environment ideas of Piaget (Piaget, 1936), Vygotsky (Vygotsky, 1978), and Papert (Papert, 1998). Building on their ideas, the toolkit also leverages more recent ideas about design and team collaboration including Lean Software Development, Agile, Play-Centric Design, Scalable Game Design, and the Mechanics, Dynamics, and Aesthetics (MDA) framework.   
-
 # Constructivism and Social Learning
 The ideas of Piaget and Vygotsky play a key role in the decision to use a wiki-based, toolkit approach and to guide students to collaborate in teams. These ideas include constructivism, social learning, the zone of proximal development (ZPD), and scaffolding (Blake & Pope, 2008). 
 
