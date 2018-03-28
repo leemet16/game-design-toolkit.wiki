@@ -1,6 +1,7 @@
 ![Playcentric Design Process](https://github.com/leemet16/game-design-toolkit/blob/master/images/Ideas.png)
 Image Source: [David Mullich](https://www.slideshare.net/dmullich/lafs-game-design-6-conceptualization)
------
+
+
 The first step in creating your game is coming up with the idea for your game. Brainstorming, imagining, and sharing ideas is a great way to start. You need to think of the topic or story as well as the rules and mechanics of the game. Here are some videos that introduce brainstorming for new games:
 * [Brainstorming Game Ideas with Adriel Wallick](https://youtu.be/dFZBAmB51VY)
 * [Game Design Brainstorming Challenge](https://youtu.be/2TmKmPHcxnk)
