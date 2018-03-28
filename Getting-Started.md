@@ -28,6 +28,7 @@ Ever wonder about people that develop software? Check out these videos:
 
 Being [diverse](https://youtu.be/UXyr-9dstPo), inclusive and bringing together many skills is the path to success.
 
+# ![Activity](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity-small.png)Team Roles
 
 ![Activity!!](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity.png)<br>
  
