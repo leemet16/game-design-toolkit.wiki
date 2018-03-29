@@ -17,4 +17,4 @@ For more examples and tips about good game design, check out the [Good Game Desi
 ## ![Activity](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity-small.png)Game Reflection!
 In your [Game Development Journal](https://github.com/leemet16/game-design-toolkit/wiki/Game-Development-Journal), write an entry about the characteristics of your favourite games.
 
-## References:
+### References:
