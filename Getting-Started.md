@@ -31,5 +31,7 @@ Being [diverse](https://youtu.be/UXyr-9dstPo), inclusive, and bringing together 
 
 Have each member of your team fill out a row in the [Team Roles worksheet](https://github.com/leemet16/game-design-toolkit/blob/master/templates/Team%20Roles.pdf). During the project, roles may change, but it is a good idea to start out thinking about how each person is going to contribute. Revisit the worksheet periodically to make sure that everyone has a clear role and a chance to contribute.  
 
+>>**_should we include a line saying "When you have completed this activity, you can click on "Ideas" in the navigation menu to move on" or "move onto the "Ideas" portion of the "Play-Centric Design process by clicking on "Ideas" in the navigation menu". just so students know they are done with this page and know where to click to move onto the next page. there may be some confusion when people are first using the site. - H__**<<
+
 ### References
 Mullich, D. (2014, June 18). LAFS Game Design 6 - Conceptualization. Retrieved March 27, 2018, from https://www.slideshare.net/dmullich/lafs-game-design-6-conceptualization
