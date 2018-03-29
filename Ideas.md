@@ -31,6 +31,9 @@ Work as a team and come up with ideas for your game. Use the [Game Design Canvas
 The canvas introduces the [MDA Framework](The-MDA-Framework), which is helpful for thinking about perspectives and what is needed in a game. Make sure to also keep the following tips in mind to ensure the game is engaging and fun:
 [What Makes a Game Successful](https://github.com/leemet16/game-design-toolkit/wiki/Characteristics-of-successful-games).
 
+# Next Steps
+You've completed Getting Started! Proceed to [Plan & Prototype](https://github.com/leemet16/game-design-toolkit/wiki/Plan-&-Prototype)!
+
 ### References
 Caruana, S. (2015, May 13). Brainstorming game ideas (with Adriel Wallick) - GameDevElement episode #3. Retrieved March 25, 2018, from https://www.youtube.com/watch?v=dFZBAmB51VY
 
