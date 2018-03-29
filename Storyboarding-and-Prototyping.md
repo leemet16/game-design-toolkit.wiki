@@ -64,5 +64,5 @@ Examples of Some iPad focused paper prototypes:
 ## ![Activity](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity-small.png)Develop your storyboard!
 Create your design document that includes your storyboards and details. Return to the previous page and work on your prototype. ------> **should we create a design document template? DR**
 
-# References
+### References
 Singh, A. (2016, November 6). Lessons in Prototyping from Game Design ? theuxblog.com. Retrieved from https://medium.theuxblog.com/lessons-in-prototyping-from-game-design-8752df8daa8b
