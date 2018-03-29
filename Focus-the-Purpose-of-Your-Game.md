@@ -18,7 +18,7 @@ When identifying the actions the player needs to "do", use verbs to describe tho
 
 Another example, perhaps the goal of your game is to increase the players knowledge of country names. In order to achieve this goal your players need to be able to recall country names when looking at a world map. Your game could simply be having the players identify countries on a world map, adding some game mechanics around that to make it fun and interesting (e.g. how many countries can you identify in 1 minute, compare your score with your friends). With the game in this example, you may not need to teach any content as the repetitive nature of the game will be the mechanism that allows learning to occur.
 
-![Activity!!](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity.png)<br>
+## ![Activity](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity-small.png)Identify Action, Activities and Information!
 
 In your teams use [this worksheet](https://github.com/leemet16/game-design-toolkit/blob/master/templates/Action%20Mapping%20Worksheet.pdf) to identify:
 1. the goal of your game;
