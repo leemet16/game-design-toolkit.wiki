@@ -8,7 +8,7 @@ The toolkit provides many tools that can be used in designing and building a vid
 ## Theory and Background
 The toolkit is influenced by the learning and learning environment ideas of [Piaget](https://en.wikipedia.org/wiki/Jean_Piaget) (Piaget, 1936), [Vygotsky](https://en.wikipedia.org/wiki/Lev_Vygotsky) (Vygotsky, 1978), and [Papert](https://en.wikipedia.org/wiki/Seymour_Papert) (Papert, 1998). Building on their ideas, the toolkit also leverages more recent ideas about design and team collaboration including [Lean](https://en.wikipedia.org/wiki/Lean_software_development) and [Agile](https://en.wikipedia.org/wiki/Agile_software_development) Software Development, [Play-Centric Design](http://host.conseiljedi.com/~kira/Game%20Design%20Workshop-A%20playcentric%20approach%20to%20creating%20innovative%20games-2nd%20Edition.pdf), Scalable Game Design, and the Mechanics, Dynamics, and Aesthetics ([MDA](https://en.wikipedia.org/wiki/MDA_framework)) framework.
 
-Click [here](https://github.com/leemet16/game-design-toolkit/wiki/Background-and-Theory) for more information regarding these ideas and how they relate to this toolkit. 
+Click [here](FG-Background-and-Theory) for more information regarding these ideas and how they relate to this toolkit. 
 
 ## Preparation
 The toolkit itself embeds and highlights the many resources available to help you facilitate this game design experience. In the sections below, we’ll introduce some additional enablement materials. However, **the best way** to prepare to facilitate this experience is to follow and use the toolkit to build a game of your own! Connect with other potential facilitators and [Get Started](Getting-Started)!
