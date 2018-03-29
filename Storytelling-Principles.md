@@ -9,11 +9,11 @@ If you are, however, considering incorporating storytelling elements into your g
 * [Will there be narration and/or dialogue?](https://github.com/leemet16/game-design-toolkit/wiki/Narration-and-Dialogue)
 * [How will I incorporate the story into my game?](https://github.com/leemet16/game-design-toolkit/wiki/Traditional-and-Emergent-Storylines)
 
-Once you have finished reading through these pages you will have a better idea of what decisions you have to make when creating a story for your video game. Follow this up by completing the following activity (you do not need to complete this activity if you are not including a story in your video game):
+Once you have finished reading through the above pages you will have a better idea of what decisions you have to make when creating a story for your video game. If you have decided that you want to create a story for your game, complete the following activity (**you do not need to complete this activity if you do not want your game to have a story**):
 
 ## ![Activity](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity-small.png)Create a Story
-In order to start creating your own story for your video game, answer the following questions (remember to keep your answers brief as too much detail will limit you):
-* What is the story?
+In order to start creating your own story for your video game, answer the following questions (remember to keep your answers brief as too much detail may limit you):
+* What is your story?
 * Where will the story take place?
 * Who are the characters?
 * Is there a background story that players must know in order to understand your story? What is it?
