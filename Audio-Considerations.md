@@ -1,4 +1,4 @@
-**Audio Quality vs. Video Quality** ~1:57
+### Audio Quality vs. Video Quality ~1:57
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=-PLMiA18tBc
 " target="_blank"><img src="http://img.youtube.com/vi/-PLMiA18tBc/0.jpg" 
@@ -24,7 +24,7 @@ How do you get started with sound? You have two main options: purchase or downlo
 
 Watch the video below to learn how to get started in recording your own sounds.
 
-**Video Game Sound Design Tutorial - How to Get Started in Sound Design** ~4:27
+### Video Game Sound Design Tutorial - How to Get Started in Sound Design ~4:27
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=atw5HhcPc20
 " target="_blank"><img src="http://img.youtube.com/vi/atw5HhcPc20/0.jpg" 
