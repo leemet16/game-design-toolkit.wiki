@@ -19,7 +19,7 @@ Check out some of these videos for inspiration:
 Visit the pages below and complete their associated activities. Then, come back to this page and complete the activity below to complete the "Ideas" section of this guide.
 
 1. [Managing Your Project](https://github.com/leemet16/game-design-toolkit/wiki/Managing-your-project) 
-2. [Focusing the Purpose of Your Game](https://github.com/leemet16/game-design-toolkit/wiki/Focus-the-purpose-of-your-game)
+2. [Focusing the Purpose of Your Game](Focusing-the-Purpose-of-Your-Game)
 3. [Designing for Your Audience](https://github.com/leemet16/game-design-toolkit/wiki/Designing-for-your-Audience)
 4. [Storytelling Principles](https://github.com/leemet16/game-design-toolkit/wiki/Storytelling-Principles)
 
