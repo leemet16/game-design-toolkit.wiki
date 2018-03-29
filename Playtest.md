@@ -10,11 +10,10 @@ A better approach is to take small steps, make some progress, and then get feedb
 
 When you start to figure out the goals and mechanics of your game, practice playing the game... and keep your play testing as simple as possible. There's no need to program the game at this point. Use your prototype, whether it is made of paper, your imagination, toy soldiers, dice, etc. The goal is to be as close as possible to the final version of the game without investing a lot of time.  
 
-Visit the page below and complete its associated activity. Then, come back to this page and complete the activity below to complete the "Playtest" section of this guide.
+Visit [Playtesting: Get that Feedback!](https://github.com/leemet16/game-design-toolkit/wiki/Playtesting:-get-that-feedback!) and complete its associated activity. Then, come back to this page and complete the activity below to complete the "Playtest" section of this guide.
 
-1. [Playtesting: Get that Feedback!](https://github.com/leemet16/game-design-toolkit/wiki/Playtesting:-get-that-feedback!) 
 
-## ![Activity](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity-small.png)Improving Your Playtest Sessions!
+## ![Activity](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity-small.png)Improve Your Playtest Sessions!
 Write down in your [Game Development Journal](https://github.com/leemet16/game-design-toolkit/wiki/Game-Development-Journal) what you learned from organizing and running a playtesting session. What improvements could you make for the next playtesting session? 
 
 
