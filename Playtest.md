@@ -15,6 +15,9 @@ Visit the page below and complete its associated activity. Then, come back to th
 1. [Playtesting: Get that Feedback!](https://github.com/leemet16/game-design-toolkit/wiki/Playtesting:-get-that-feedback!) 
 
 ![Activity!!](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity.png)<br>
+Write down what you learned from playtesting your game in your Game Development Journal. What did you find to be the most and least useful feedback and why?
+
+>>**just added. might change if I can think of something better. - H**<<
 
 ### References
 Mullich, D. (2014, June 18). LAFS Game Design 6 - Conceptualization. Retrieved March 27, 2018, from https://www.slideshare.net/dmullich/lafs-game-design-6-conceptualization
