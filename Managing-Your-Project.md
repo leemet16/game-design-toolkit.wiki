@@ -8,5 +8,6 @@ One tool that you can use is a Kanban board. A Kanban board, at its simplest, is
 
 ![Simple Kanban board](https://github.com/leemet16/game-design-toolkit/blob/master/images/kanban-sample.png)
 
-![Activity!!](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity.png)<br>
+## ![Activity](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity-small.png)Create your Kanban Board!
+
 Create and use a Kanban board to manage your project. Best to start by [forking](Fork-This!) this project. As an alternative you could also use [Trello](https://trello.com) for your board. The nice thing about using [Github](https://github.com) is that all of your project work will be kept in one place.
