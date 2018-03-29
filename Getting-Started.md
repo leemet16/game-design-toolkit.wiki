@@ -11,7 +11,7 @@ This Game Design Toolkit contains many pages to guide you through the design and
 Speaking of activities, let's begin our first one!
 
 ### Form Your Team!
-Like most teams, to succeed we need many skills, many perspectives, flexibility, and a willingness to work together. Think about playing basketball - >>**how can we convert these to em dashes? - H**<< there are five players on the team. Each player understands the rules of the game, can run, dribble, and shoot; but some players are more focused on defence or passing, while other players are focused on blocking or scoring. Similar scenarios play out in theatre, movies, music (bands or orchestras), and most creative endeavors.   
+Like most teams, to succeed we need many skills, many perspectives, flexibility, and a willingness to work together. Think about playing basketball. There are five players on the team. Each player understands the rules of the game, can run, dribble, and shoot; but some players are more focused on defence or passing, while other players are focused on blocking or scoring. Similar scenarios play out in theatre, movies, music (bands or orchestras), and most creative endeavors.   
 
 Everyone on a game development team is focused on producing [a good game](Characteristics-of-successful-games) - a game that appeals to many game-players and provides a positive experience. The video game development team has many roles and everyone can play one or more roles as needed. As shown in the following image, roles support [coding](Development-Tools), [creating art](Visual-and-audio-considerations), focusing on [music and sounds](https://github.com/leemet16/game-design-toolkit/wiki/Visual-and-audio-considerations#audio-considerations), game design, testing, writing documentation, story telling, and even helping to keep the team [coordinated and collaborating](https://github.com/leemet16/game-design-toolkit/wiki/Managing-your-project).
 
@@ -31,8 +31,6 @@ Being [diverse](https://youtu.be/UXyr-9dstPo), inclusive, and bringing together 
 
 Have each member of your team fill out a row in the [Team Roles worksheet](https://github.com/leemet16/game-design-toolkit/blob/master/templates/Team%20Roles.pdf). During the project, roles may change, but it is a good idea to start out thinking about how each person is going to contribute. Revisit the worksheet periodically to make sure that everyone has a clear role and a chance to contribute.  
 
->>**_should we include a line saying "When you have completed this activity, you can click on "Ideas" in the navigation menu to move on" or "move onto the "Ideas" portion of the "Play-Centric Design process by clicking on "Ideas" in the navigation menu". just so students know they are done with this page and know where to click to move onto the next page. there may be some confusion when people are first using the site. - H__**<<
-
 ## ![Activity](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity-small.png)Identify Audience and Educational Goals!
 
 For your [educational game](https://github.com/leemet16/game-design-toolkit/wiki/Educational-Games), discuss and then record your answers in your [Game Development Journal](https://github.com/leemet16/game-design-toolkit/wiki/Game-Development-Journal):
@@ -40,6 +38,7 @@ For your [educational game](https://github.com/leemet16/game-design-toolkit/wiki
 * What topic or part of the curriculum is being targeted?
 * What do you know about the topic?
 
+You've completed Getting Started! Proceed to [Ideas](https://github.com/leemet16/game-design-toolkit/wiki/Ideas)!
 
 ### References
 Mullich, D. (2014, June 18). LAFS Game Design 6 - Conceptualization. Retrieved March 27, 2018, from https://www.slideshare.net/dmullich/lafs-game-design-6-conceptualization
