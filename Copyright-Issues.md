@@ -15,3 +15,8 @@ Click the links below to learn more about licenses.
 [https://creativecommons.org/publicdomain/](https://creativecommons.org/publicdomain/)
 
 [https://creativecommons.org/licenses/](https://creativecommons.org/licenses/)
+
+### References
+Youtube Help. (2013, July 1). _YouTube Copyright Basics_ [video file]. Retrieved from https://www.youtube.com/watch?v=Cp1Jn4Q0j6E
+
+Youtube. (n.d.). _Copyright on youtube_. Retrieved from https://www.youtube.com/yt/about/copyright/#support-and-troubleshooting
