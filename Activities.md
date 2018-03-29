@@ -23,7 +23,7 @@ Here are the activities that you've been asked to complete in building your game
 * [Create a Prototype](https://github.com/leemet16/game-design-toolkit/wiki/Plan-&-Prototype#create-a-prototype)
 
 ### Playtest
-[Playtest!](https://github.com/leemet16/game-design-toolkit/wiki/Playtesting:-get-that-feedback!#playtest)
+* [Playtest!](https://github.com/leemet16/game-design-toolkit/wiki/Playtesting:-get-that-feedback!#playtest)
 
 ### Evaluate
-[Document your Evaluation Efforts!](https://github.com/leemet16/game-design-toolkit/wiki/Evaluate#document-your-evaluation-efforts)
+* [Document your Evaluation Efforts!](https://github.com/leemet16/game-design-toolkit/wiki/Evaluate#document-your-evaluation-efforts)
