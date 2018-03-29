@@ -2,6 +2,9 @@ Movie storylines have a set beginning, middle, and end, and are referred to as l
 
 Games, on the other hand, allow players to step into the experience and make decisions that, depending on the mechanics of the game, could possibly impact how the story unfolds. Storylines that unfold based on player decisions are referred to as emergent storylines. Decisions that can affect the storyline include actions (e.g. choosing to take one path over another) and [narrative choices](https://github.com/leemet16/game-design-toolkit/wiki/Narration-and-Dialogue) (e.g. choosing to say something nice to a character as opposed to something mean). 
 
+![](https://github.com/leemet16/game-design-toolkit/blob/master/images/dialogue-tree.jpg)
+Image source: http://www.wikiwand.com/en/Dialog_tree
+
 In emergent storylines, these choices impact how the player progresses through the game and can potentially lead to very different paths and endings. For example, choosing to go east instead of west may lead you to a more difficult level with more reward points.
 
 Whether you choose to use a linear or emergent storyline will have a large impact on how you go about creating your story. If you decide to use an emergent storyline, you will need to account for all the different paths a player could take. This can be quite time consuming if there are a lot of player choices. 
