@@ -1,13 +1,14 @@
 # Perspectives
 
-There's the old adage stating "...walk a mile in someone else's shoes..." that reminds us to consider situations from someone else's viewpoint. In Play-Centric design, we've highlighted the critical importance of the game player in our design efforts. 
+There's the old adage stating "...walk a mile in someone else's shoes..." that reminds us to consider situations from someone else's perspective. In Play-Centric design, we've highlighted the critical importance of the game player in our design efforts. 
 
-## ![Activity](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity-small.png)Consider Viewpoints!
+## ![Activity](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity-small.png)Consider Perspectives!
 
 In your [Game Development Journal](https://github.com/leemet16/game-design-toolkit/wiki/Game-Development-Journal), answer the following questions:
-1. What would be the other key viewpoint when creating a game?
-2. Why do we need to consider both viewpoints?
+1. What would be the other key perspective when creating a game?
+2. Why do we need to consider both perspective?
 
+# MDA Overview
 The Mechanics, Dynamics and Aesthetics (**MDA**) framework suggests that there are two key perspectives: the game-player and the game-designer. 
 
 ![MDA Overview](https://github.com/leemet16/game-design-toolkit/blob/master/images/MDAOverview.png)
