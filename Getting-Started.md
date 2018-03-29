@@ -35,7 +35,7 @@ Have each member of your team fill out a row in the [Team Roles worksheet](https
 
 ## ![Activity](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity-small.png)Identify Audience and Educational Goals!
 
-For your [educational game](https://github.com/leemet16/game-design-toolkit/wiki/Educational-Games), discuss and then record your answers in your game development journal:
+For your [educational game](https://github.com/leemet16/game-design-toolkit/wiki/Educational-Games), discuss and then record your answers in your [Game Development Journal](https://github.com/leemet16/game-design-toolkit/wiki/Game-Development-Journal):
 * What grade are your game players in?
 * What topic or part of the curriculum is being targeted?
 * What do you know about the topic?
