@@ -29,7 +29,8 @@ Start your playtesting cycle and get feedback (you choose the method by which yo
 # References
 Laurie, L. (2014, October 24). How to Playtest – Part 1 "Set the Stage". Retrieved March 25, 2018, from http://www.leagueofgamemakers.com/how-to-playtest-part-1-set-the-stage/
 
+Mullich, D. (2014, June 23). LAFS Game Design 8 - Playtesting. Retrieved March 29, 2018, from https://www.slideshare.net/dmullich/lafs-game-design-8-playtesting
+
 Patton, S. (2017, April 27). The Definitive Guide to Playtest Questions. Retrieved March 25, 2018, from https://www.schellgames.com/blog/insights/the-definitive-guide-to-playtest-questions
 
 St. John, V. (2013, January 23). Best Practices: Five Tips for Better Playtesting. Retrieved March 25, 2018, from https://www.gamasutra.com/view/feature/185258/best_practices_five_tips_for_.php
-
