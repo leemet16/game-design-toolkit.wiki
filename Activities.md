@@ -4,6 +4,7 @@ Here are the activities that you've been asked to complete in building your game
 ### Getting Started
 * [Game Development Journal](https://github.com/leemet16/game-design-toolkit/wiki/Game-Development-Journal#create-your-first-journal-entry)
 * [Complete the Team Roles Worksheet](https://github.com/leemet16/game-design-toolkit/wiki/Getting-Started#capture-team-roles)
+* [Identify Audience and Educational Goals!](https://github.com/leemet16/game-design-toolkit/wiki/Getting-Started#identify-audience-and-educational-goals)
 
 ### Ideas
 * [Create your Kanban board](https://github.com/leemet16/game-design-toolkit/wiki/Managing-Your-Project#create-your-kanban-board)
