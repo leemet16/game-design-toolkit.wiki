@@ -10,7 +10,7 @@ This Game Design Toolkit contains many pages to guide you through the design and
 
 Speaking of activities, let's begin our first one!
 
-## ![Activity](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity-small.png)Form Your Team! >>**can we remove "Activity" since this part is strictly informative rather than actually directing students to complete an activity? - H**<<
+### Form Your Team!
 Like most teams, to succeed we need many skills, many perspectives, flexibility, and a willingness to work together. Think about playing basketball - >>**how can we convert these to em dashes? - H**<< there are five players on the team. Each player understands the rules of the game, can run, dribble, and shoot; but some players are more focused on defence or passing, while other players are focused on blocking or scoring. Similar scenarios play out in theatre, movies, music (bands or orchestras), and most creative endeavors.   
 
 Everyone on a game development team is focused on producing [a good game](Characteristics-of-successful-games) - a game that appeals to many game-players and provides a positive experience. The video game development team has many roles and everyone can play one or more roles as needed. As shown in the following image, roles support [coding](Development-Tools), [creating art](Visual-and-audio-considerations), focusing on [music and sounds](https://github.com/leemet16/game-design-toolkit/wiki/Visual-and-audio-considerations#audio-considerations), game design, testing, writing documentation, story telling, and even helping to keep the team [coordinated and collaborating](https://github.com/leemet16/game-design-toolkit/wiki/Managing-your-project).
