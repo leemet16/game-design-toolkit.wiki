@@ -70,4 +70,7 @@ Create your design document that includes your storyboards and details. Return t
 https://github.com/leemet16/game-design-toolkit/blob/master/templates/Design%20Document.docx
 
 ### References
+
+Kirkley, S. E., & Kirkley, J. R. (2005). Creating next generation blended learning environments using mixed reality, video games and simulations. TechTrends, 49(3), 42-53.
+
 Singh, A. (2016, November 6). Lessons in Prototyping from Game Design ? theuxblog.com. Retrieved from https://medium.theuxblog.com/lessons-in-prototyping-from-game-design-8752df8daa8b
