@@ -22,7 +22,7 @@ https://blog.instabug.com/2017/05/what-to-ask-mobile-app-beta-testers/
 
 And note that Playtesting is a critical step that all game developers incorporate in their efforts - even professional game development companies such as [Microsoft](https://www.microsoft.com/en-us/playtest), [Ubisoft](https://playtest-secure.ubi.com/index.php), [EA](https://www.ea.com/playtesting), [Activision](https://www.activision.com/company/playtest) and others.
 
-![Activity!!](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity.png)<br>
+## ![Activity](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity-small.png)Playtest!
 
 Start your playtesting cycle and get feedback (you choose the method by which you get that feedback) from at least 5 players within your targetted audience.
 
