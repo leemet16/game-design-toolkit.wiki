@@ -6,26 +6,24 @@ This toolkit provides the guidance and scaffolding needed to develop a video gam
 The toolkit provides many tools that can be used in designing and building a video game. A nice analogy to consider is the toolkit that a mechanic uses for repairing a car. There are many tools within their toolkit. However, there isn't one that is called the "repair car" tool. Instead, the mechanic considers the situations, evaluates the problem, and then picks the tool or tools that will help them fix the car. We encourage you to consider the Game Design Toolkit in a similar fashion. Your game developers (students) will need to use many of the tools provided. >>**is this referring to the game development tool or the resources we've provided? - H**<< The tool selected will depend on their goals and the current situation (and progress made to date). >>**same question here - H**<<
 
 ## Theory and Background
-This wiki-based, video game building toolkit provides the guidance and scaffolding needed to develop a video game for elementary school students. High-school students and teachers are the toolkit’s target audience but the wiki is also publicly accessible. >>maybe move or remove this para -H<<
-
 The toolkit is influenced by the learning and learning environment ideas of [Piaget](https://en.wikipedia.org/wiki/Jean_Piaget) (Piaget, 1936), [Vygotsky](https://en.wikipedia.org/wiki/Lev_Vygotsky) (Vygotsky, 1978), and [Papert](https://en.wikipedia.org/wiki/Seymour_Papert) (Papert, 1998). Building on their ideas, the toolkit also leverages more recent ideas about design and team collaboration including [Lean](https://en.wikipedia.org/wiki/Lean_software_development) and [Agile](https://en.wikipedia.org/wiki/Agile_software_development) Software Development, [Play-Centric Design](http://host.conseiljedi.com/~kira/Game%20Design%20Workshop-A%20playcentric%20approach%20to%20creating%20innovative%20games-2nd%20Edition.pdf), Scalable Game Design, and the Mechanics, Dynamics, and Aesthetics ([MDA](https://en.wikipedia.org/wiki/MDA_framework)) framework.
 
 Click [here](https://github.com/leemet16/game-design-toolkit/wiki/Background-and-Theory) for more information regarding these ideas and how they relate to this toolkit. 
 
 ## Preparation
-The toolkit itself embeds and highlights the many, many resources available to help you facilitate this game design experience. In the sections below, we’ll introduce some additional enablement materials. However – **the best way** to prepare to facilitate this experience is to follow and use the toolkit to build a game of your own! Connect with other potential facilitators and [Get Started](Getting-Started)!
+The toolkit itself embeds and highlights the many resources available to help you facilitate this game design experience. In the sections below, we’ll introduce some additional enablement materials. However, **the best way** to prepare to facilitate this experience is to follow and use the toolkit to build a game of your own! Connect with other potential facilitators and [Get Started](Getting-Started)!
 
 ### Configurations and Tailoring
-* Reflection and Journaling: Decide on an approach for the [Game Development Journal](Game-Development-Journal). This should include the tool (or tools used), length of posts, frequency of posts and whether it is written on an individual or a team basis.
-* Duration and Effort: This toolkit requires significant effort and is best offered over the course of a semester. 
-* [Preparing and Coordinating Target Game Players and Goals](FG-Preparing-and-Coordinating-Game-Players-and-Goals): This effort requires support from other teachers and students. This support is important and must be coordinated. 
+* **Reflection and Journaling**: Decide on an approach for the [Game Development Journal](Game-Development-Journal). This should include the tool (or tools used), length of posts, frequency of posts, and whether it is written on an individual or a team basis.
+* **Duration and Effort**: This toolkit requires significant effort and is best offered over the course of a semester. 
+* [**Preparing and Coordinating Target Game Players and Goals**](FG-Preparing-and-Coordinating-Game-Players-and-Goals): This effort requires support from other teachers and students. This support is important and must be coordinated. 
 
-### Additional guidance:
-* As a facilitator it is critical that you learn about [GitHub](FG-GitHub).
-* Dig deeper into [Game Design and Programming](FG-Game-Design-and-Programming).
+### Additional Guidance
+* As a facilitator it is critical that you learn about [GitHub](FG-GitHub)
+* Dig deeper into [Game Design and Programming](FG-Game-Design-and-Programming)
 
 ## Assessment Guidelines
-* Use the [Development Journal](https://github.com/leemet16/game-design-toolkit/wiki/Game-Development-Journal) as ongoing assessment
+* Use the [Game Development Journal](https://github.com/leemet16/game-design-toolkit/wiki/Game-Development-Journal) as an ongoing assessment
 * Assess the various [activities](Activities) throughout the Game Development Toolkit
-Basic guidance to the students on succeeding in this [project](https://github.com/leemet16/game-design-toolkit/wiki/Winning) **----> where did this page go? DR**
-* And [build a rubric](https://github.com/leemet16/game-design-toolkit/wiki/FG-Building-a-Rubric) for your students
+Basic >>**is this a typo? - H**<< guidance to the students on succeeding in this [project](https://github.com/leemet16/game-design-toolkit/wiki/Winning) **----> where did this page go? DR**
+* [Build a rubric](https://github.com/leemet16/game-design-toolkit/wiki/FG-Building-a-Rubric) for your students
