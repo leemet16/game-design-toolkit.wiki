@@ -16,7 +16,7 @@ The toolkit itself embeds and highlights the many, many resources available to h
 ### Configurations and Tailoring
 * Reflection and Journaling: Decide on an approach for the [Game Development Journal](Game-Development-Journal). This should include the tool (or tools used), length of posts, frequency of posts and whether it is written on an individual or a team basis.
 * Duration and Effort: This toolkit requires significant effort and is best offered over the course of a semester. 
-* [Preparing and Coordinating Target Game Players and Goals](FG-Prepare-and-Coordinate-Game-Players-and-Goals): This effort requires support from other teachers and students. This support is important and must be coordinated. 
+* [Preparing and Coordinating Target Game Players and Goals](https://github.com/leemet16/game-design-toolkit/wiki/FG-Preparing-and-Coordinating-Game-Players-and-Goals): This effort requires support from other teachers and students. This support is important and must be coordinated. 
 
 ### Additional guidance:
 * As a facilitator it is critical that you learn about [GitHub](FG-GitHub).
