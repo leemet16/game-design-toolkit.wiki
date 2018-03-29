@@ -26,7 +26,7 @@ And note that Playtesting is a critical step that all game developers incorporat
 
 Start your playtesting cycle and get feedback (you choose the method by which you get that feedback) from at least 5 players within your targetted audience.
 
-# References
+### References
 Laurie, L. (2014, October 24). How to Playtest – Part 1 "Set the Stage". Retrieved March 25, 2018, from http://www.leagueofgamemakers.com/how-to-playtest-part-1-set-the-stage/
 
 Mullich, D. (2014, June 23). LAFS Game Design 8 - Playtesting. Retrieved March 29, 2018, from https://www.slideshare.net/dmullich/lafs-game-design-8-playtesting
