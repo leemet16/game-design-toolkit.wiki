@@ -29,7 +29,7 @@ Even if if you don’t know what types of video games your audience plays or the
 
 When you’re developing your game, ask yourself which of these elements should be incorporated into your game. Will you include social elements like [role playing](https://en.wikipedia.org/wiki/Role-playing_video_game)? What sort of rewards will players receive for progressing through your game? Will players be competing with other characters or players? Incorporating some of these elements into your game can make your game much more interesting and engaging for your audience.
 
-## ![Activity](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity-small.png)Describe Your Audience
+## ![Activity](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity-small.png)Describe Your Audience!
 Who will be your audience for your video game?
 
 Write out a detailed description that includes age, skill level, and what types of video games they play (or what types of video games you think they play or would play based on their age and skill level). Remember to refer to this description often throughout the game development process so that your game is both engaging and appropriate for your audience.
