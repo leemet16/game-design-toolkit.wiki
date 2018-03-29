@@ -13,7 +13,7 @@ Here are the activities that you've been asked to complete in building your game
 * [Describe Your Audience!](https://github.com/leemet16/game-design-toolkit/wiki/Understanding-Your-Audience#describe-your-audience) 
 * [Create a Story](https://github.com/leemet16/game-design-toolkit/wiki/Storytelling-Principles#create-a-story)
 * [Complete the Game Design Canvas](https://github.com/leemet16/game-design-toolkit/wiki/Plan-&-Prototype#create-a-prototype)
-* [Be a Member of the Community](https://github.com/leemet16/game-design-toolkit/wiki/Succeeding-with-Communities#get-support-give-support) **<-----where is this linked from? DR**
+* [Get Support! Give Support!](https://github.com/leemet16/game-design-toolkit/wiki/Succeeding-with-Communities#get-support-give-support) **<-----where is this linked from? DR**
 
 ### Plan & Prototype
 * [Storyboard & Prototype](https://github.com/leemet16/game-design-toolkit/wiki/Storyboarding-and-Prototyping#develop-your-storyboard)
