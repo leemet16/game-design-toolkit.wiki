@@ -8,7 +8,7 @@ One possible way to deal with this issue is to work through all the tasks, build
 
 A better approach is to take small steps, make some progress, and then get feedback. Taking an [iterative](Play-Centric-Design#iterative) approach is the best approach to creating a game. It helps you validate that the progress you have made is going in the right direction. For example, when you come up with an idea for the underlying story for your game, talk to your target game players about the story. Do they understand the concept? Do they find it appealing? Let them ask questions and listen carefully to what they say. 
 
-When you start to figure out the goals and mechanics of your game, practice playing the game... and keep your play testing as simple as possible. There's no need to program the game at this point. Use your prototype, whether it is made of paper, your imagination, toy soldiers, dice, etc. The goal is to be as close as possible to the final version of the game without investing a lot of time.  
+When you start to figure out the goals and mechanics of your game, practice playing the game... and keep your play testing as simple as possible. There's no need to program the game at this point. Use your prototype, whether it is made of paper, your imagination, toy soldiers, dice, etc (Fullerton, 2014). The goal is to be as close as possible to the final version of the game without investing a lot of time.  
 
 Visit [Playtesting: Get that Feedback!](https://github.com/leemet16/game-design-toolkit/wiki/Playtesting:-get-that-feedback!) and complete its associated activity. Then, come back to this page and complete the activity below to complete the "Playtest" section of this guide.
 
@@ -21,4 +21,6 @@ Write down in your [Game Development Journal](https://github.com/leemet16/game-d
 You've completed Playtest! Proceed to [Evaluate](https://github.com/leemet16/game-design-toolkit/wiki/Evaluate)!
 
 ### References
+Fullerton, T. (2014). Game design workshop: a playcentric approach to creating innovative games. CRC press.
+
 Mullich, D. (2014, June 18). LAFS Game Design 6 - Conceptualization. Retrieved March 27, 2018, from https://www.slideshare.net/dmullich/lafs-game-design-6-conceptualization
