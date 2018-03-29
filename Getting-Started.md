@@ -38,6 +38,7 @@ For your [educational game](https://github.com/leemet16/game-design-toolkit/wiki
 * What topic or part of the curriculum is being targeted?
 * What do you know about the topic?
 
+# Next Steps
 You've completed Getting Started! Proceed to [Ideas](https://github.com/leemet16/game-design-toolkit/wiki/Ideas)!
 
 ### References
