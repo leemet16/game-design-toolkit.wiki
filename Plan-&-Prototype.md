@@ -12,9 +12,9 @@ Visit the pages below and complete their associated activities. Then, come back 
 4. [Audio Considerations](Audio-Considerations)
 
 
-## ![Activity](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity-small.png)Create a Prototype
+## ![Activity](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity-small.png)Create a Prototype!
 
-Create a prototype. Use the [Game Design Canvas](Game-Design-Canvas) from earlier to guide the creation of your prototype.
+Use the [Game Design Canvas](Game-Design-Canvas) from earlier to guide the creation of your prototype.
 
 ### References
 Mullich, D. (2014, June 18). LAFS Game Design 6 - Conceptualization. Retrieved March 27, 2018, from https://www.slideshare.net/dmullich/lafs-game-design-6-conceptualization
