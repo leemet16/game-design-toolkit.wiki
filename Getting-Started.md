@@ -25,7 +25,7 @@ Ever wonder about people that develop software? Check out these videos:
 * [Katrina Owen - project manager](https://youtu.be/MjKwvdF7SrA)
 * [Alicia Carr - programmer and activist](https://youtu.be/u4tq9Ef5czw)
 
-Being [diverse](https://youtu.be/UXyr-9dstPo), inclusive, and bringing together many skills is the path to success.
+Let's aim to be [diverse](https://youtu.be/UXyr-9dstPo) and inclusive. We want everyone to have a great and fun experience.
 
 ## ![Activity](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity-small.png)Capture Team Roles!
 
