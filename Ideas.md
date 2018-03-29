@@ -9,12 +9,10 @@ The first step in creating your game is coming up with the idea for your game. B
 * [How to brainstorm in groups](https://youtu.be/aPnTPK0c53w)
 * [Brainstorming](https://youtu.be/AxslhhkNj0s)
 
-Check out some of these videos for inspiration:
-* [Shigeru Miyamoto - Creator of Donkey Kong, Mario, Zelda (and many other games)](https://youtu.be/6voK6C10RRU). This video highlights creativity, the many influences that shape game design and the importance of teamwork.
+These videos highlight creativity, the many influences that shape game design and the importance of teamwork:
+* [Shigeru Miyamoto - Creator of Donkey Kong, Mario, Zelda (and many other games)](https://youtu.be/6voK6C10RRU). 
 * [How the inventor of Mario designs a game](https://youtu.be/K-NBcP0YUQI)
 * [Yuji Naka - Creator of Sonic the Hedgehog, ChuChu Rocket, Samba de Amigo (and many other games)](https://youtu.be/2SQJ8XeArso)
-
->>**for consistency's sake, should we consider having the link text as the actual video/article name and then if we want accompanying descriptions, we include these for every bullet point (at least in that particular list)? - H**<<
 
 Visit the pages below and complete their associated activities. Then, come back to this page and complete the activity below to complete the "Ideas" section of this guide.
 
