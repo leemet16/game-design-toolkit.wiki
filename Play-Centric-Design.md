@@ -12,7 +12,8 @@ The Play-centric model is iterative. That is, we keep looping through these key 
 
 ![Iterative](https://github.com/leemet16/game-design-toolkit/blob/master/images/model_for_iterative_game_design.png)
 
-<<add in reference to Game Design Workshop - figure 9.1>>
+Fig. 1. Fullerton, T. (2014). Model for iterative game design: playtest, evaluate, and revise.
+From Game design workshop: a playcentric approach to creating innovative games. CRC press.
 
 # Digging Deeper
 David Mullich from the Los Angeles Film School, has posted a great series of presentations that cover the [game design process](https://www.slideshare.net/dmullich/sgi-3-design). Some additional presentations include: 
