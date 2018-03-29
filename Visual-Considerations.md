@@ -1,4 +1,4 @@
-You're likely not going to achieve the visual quality of major [AAA games](https://en.wikipedia.org/wiki/AAA_(video_game_industry)). These games have budgets in the millions of dollars, take years to develop, and have professionals who have been honing their craft for years; but that isn't to say you can't create something that is based on good visual principles. Whether you are creating a 2D or 3D environment there are are a number of things you should consider.
+You're likely not going to achieve the visual quality of major [AAA games](https://en.wikipedia.org/wiki/AAA_(video_game_industry)). These games have budgets in the millions of dollars, take years to develop, and have professionals who have been honing their craft for years; but that isn't to say you can't create an [educational game](https://github.com/leemet16/game-design-toolkit/wiki/Educational-Games) that is based on good visual principles. Whether you are creating a 2D or 3D environment there are are a number of things you should consider.
 
 ![Picture of a busy user interface](https://static.giantbomb.com/uploads/original/13/135838/2788019-healerui+40+man.jpg)
 
