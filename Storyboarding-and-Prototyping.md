@@ -1,7 +1,8 @@
-How to bring your game design to life after you have settled on an idea for the game:
+After you have settled on an idea for the game, follow these steps to bring your game design to life:
 
 
-1. Create **storyboards** (see below) of your game world, the main characters, and the action.
+1. Create **storyboards** (see below) of your game world, the main characters, and the action (if your game has a story).
+>>**I included a note here and below indicating that it is not absolutely necessary for the game to have a story - H**<<
 
 1. List the details of your game and take into consideration everything about the game's “**universe.**”
 
@@ -11,23 +12,22 @@ How to bring your game design to life after you have settled on an idea for the 
 
 ## Storyboarding
 
-Start with designs of the characters. Then sketch some sample "frames" that depict the situation for all the major plot points. Use the storyboard to detail the overall story of the game. Make sure the entire plot of the game is depicted on the storyboard so that you can use it to create your prototype. 
+If you have decided to include a story in your game, then you can start the storyboarding process with the designs of the characters. Then sketch some sample "frames" that depict the situation for all the major plot points. Use the storyboard to detail the overall story of the game. Make sure the entire plot of the game is depicted on the storyboard so that you can use it to create your prototype; however, keep in mind that some of these details may change depending on the capabilities and limitations of the game design tool you are using.
 
-See below an example of a storyboard:
+>>**I included some notes about the fact that details will change as they start developing their story (taken from my page Creating Your Story).- H**<<
+
+See an example of a storyboard below:
 
 ![Storyboard](https://github.com/leemet16/game-design-toolkit/blob/master/images/Storyboard_for_The_Radio_Adventures_of_Dr._Floyd.jpg)
 
 Image Source: https://www.flickr.com/photos/tmray02/
 
-Review the following link for more ideas about storyboards and associated resources:
-
-http://filmmakeriq.com/2010/10/500-storyboard-tutorials-resources/
-
+Review this [page](http://filmmakeriq.com/2010/10/500-storyboard-tutorials-resources/) for more ideas about storyboards and associated resources.
 
 ## Prototyping
 A prototype is basically just a starting example of what your game will eventually look like that serves as the basis for future versions. Through the various iterations, your prototype may go through major changes or minor tweaks.
 
-Keep in mind that with early [iterations](Play-Centric-Design#iterative), you'll want to keep your prototypes as simple as possible. Paper, markers and simple available physical game elements allow you to figure out your game. As you loop through your [iterations](Play-Centric-Design#iterative), you'll start to introduce digital prototypes.
+Keep in mind that with early [iterations](Play-Centric-Design#iterative), you'll want to keep your prototypes as simple as possible. Paper, markers, and simple available physical game elements allow you to figure out your game. As you loop through your [iterations](Play-Centric-Design#iterative), you'll start to introduce digital prototypes.
 
 ![Lessons](https://github.com/leemet16/game-design-toolkit/blob/master/lessons%20in%20prototyping.png)
 
@@ -37,34 +37,33 @@ Keep in mind that with early [iterations](Play-Centric-Design#iterative), you'll
 
 Image Source: Amar Singh https://medium.theuxblog.com/lessons-in-prototyping-from-game-design-8752df8daa8b
 
-## Hints/Tips about prototypes:
+## Hints/Tips About Prototypes
 * Prototypes should never take too much time
 * Digital prototypes aren’t supposed to look pretty
 * Prototypes can be made out of anything
 * Prototypes should solve problems and answer questions
 * Some ideas only work well in your head
 
-## Resources:
-http://finegamedesign.com/script/
+## Resources
+* http://finegamedesign.com/script/
+* https://mayraitup.com/2012/11/05/10-great-tools-for-storyboarding/
+* https://www.gamasutra.com/blogs/MarcoMignano/20160725/277766/Use_Paper_Prototyping_to_design_your_games.php
+* https://www.nyfa.edu/student-resources/getting-the-most-out-of-your-prototype-game/
+* https://www.gamecareerguide.com/features/622/paper_prototyping_5_facts_for_.php?print=1
 
-https://mayraitup.com/2012/11/05/10-great-tools-for-storyboarding/
+>>**I put this in a bulleted list just to be consistent with other sections. can we also add title text to replace the URLs as this is also what we've been doing in other sections? - H**<<
 
-https://www.gamasutra.com/blogs/MarcoMignano/20160725/277766/Use_Paper_Prototyping_to_design_your_games.php
-
-https://www.nyfa.edu/student-resources/getting-the-most-out-of-your-prototype-game/
-
-https://www.gamecareerguide.com/features/622/paper_prototyping_5_facts_for_.php?print=1
-
-## Examples
+## Examples >>**maybe we can include this section as a subheader under "Resources"? - H**<<
+Click on the following links for examples of storyboards and prototypes:
 * [Paper Prototype Game Design](https://www.youtube.com/watch?v=y5U645KA5NM)
 * [Storyboard for game](https://www.youtube.com/watch?v=cHWcp1EQkmQ)
 
-Examples of Some iPad focused paper prototypes:
+Click on the following links for examples of iPad focused paper prototypes:
 * [Game Design Fundamentals - Game Paper Prototyping](https://www.youtube.com/watch?v=k-nfWQLmlMk)
 * [Runsii - Games Paper Prototype](https://www.youtube.com/watch?v=x48qOA2Z_xQ)
 * [Virtual Surgery Game](https://www.youtube.com/watch?v=PNcPQDCEjtA)
 
-## ![Activity](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity-small.png)Develop your storyboard!
+## ![Activity](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity-small.png)Develop Your Storyboard!
 Create your design document that includes your storyboards and details. Return to the previous page and work on your prototype. ------> **should we create a design document template? DR**
 
 https://github.com/leemet16/game-design-toolkit/blob/master/templates/Design%20Document.docx
