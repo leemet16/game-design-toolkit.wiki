@@ -11,7 +11,7 @@ Here are the activities that you've been asked to complete in building your game
 * [Complete the Action Mapping Worksheet](https://github.com/leemet16/game-design-toolkit/wiki/Focus-the-Purpose-of-Your-Game#identify-action-activities-and-information)
 * [Be a Member of the Community](https://github.com/leemet16/game-design-toolkit/wiki/Succeeding-with-Communities#get-support-give-support)
 * [Fork this Game Design Toolkit](https://github.com/leemet16/game-design-toolkit/wiki/Fork-This!#fork-the-toolkit)
-* Create a Kanban board
+* [Create your Kanban board](https://github.com/leemet16/game-design-toolkit/wiki/Managing-Your-Project#create-your-kanban-board)
 * [Game Development Journal](https://github.com/leemet16/game-design-toolkit/wiki/Game-Development-Journal#create-your-first-journal-entry)
 * [Complete the Game Design Canvas](https://github.com/leemet16/game-design-toolkit/wiki/Plan-&-Prototype#create-a-prototype)
 
