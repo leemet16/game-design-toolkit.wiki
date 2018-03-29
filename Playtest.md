@@ -19,5 +19,8 @@ Write down what you learned from playtesting your game in your Game Development 
 
 >>**just added. might change if I can think of something better. - H**<<
 
+# Next Steps
+You've completed Getting Started! Proceed to [Evaluate](https://github.com/leemet16/game-design-toolkit/wiki/Evaluate)!
+
 ### References
 Mullich, D. (2014, June 18). LAFS Game Design 6 - Conceptualization. Retrieved March 27, 2018, from https://www.slideshare.net/dmullich/lafs-game-design-6-conceptualization
