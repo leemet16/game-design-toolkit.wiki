@@ -61,5 +61,6 @@ alt="Video Image" width="340" height="280" border="10" /></a>
 " target="_blank"><img src="http://img.youtube.com/vi/XsJHUdvLDzA/0.jpg" 
 alt="Video Image" width="340" height="280" border="10" /></a>
 
-![Activity!!](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity.png)<br>
+## ![Activity](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity-small.png)Document Game Visuals!
+
 In your [Game Development Journal](Game-Development-Journal), write down at least ten ideas you have when it comes to the visuals of your game, whether it has to do with UI, UX, or visual assets. You can access some [free resources here](https://github.com/leemet16/game-design-toolkit/wiki/Free-Resources:-Images-and-Sounds). Make sure to always consider [copyright issues](Copyright-Issues).
