@@ -2,18 +2,19 @@
 Here are the activities that you've been asked to complete in building your game:
 
 ### Getting Started
+* [Game Development Journal](https://github.com/leemet16/game-design-toolkit/wiki/Game-Development-Journal#create-your-first-journal-entry)
 * [Form a Team](Getting-Started#form-your-team)
 * [Complete the Team Roles Worksheet](https://github.com/leemet16/game-design-toolkit/wiki/Getting-Started#capture-team-roles)
 
 ### Ideas
-* [Create a Story](https://github.com/leemet16/game-design-toolkit/wiki/Storytelling-Principles#create-a-story)
-* [Describe Your Audience](https://github.com/leemet16/game-design-toolkit/wiki/Understanding-Your-Audience#understand-your-audience) 
-* [Complete the Action Mapping Worksheet](https://github.com/leemet16/game-design-toolkit/wiki/Focus-the-Purpose-of-Your-Game#identify-action-activities-and-information)
-* [Be a Member of the Community](https://github.com/leemet16/game-design-toolkit/wiki/Succeeding-with-Communities#get-support-give-support)
-* [Fork this Game Design Toolkit](https://github.com/leemet16/game-design-toolkit/wiki/Fork-This!#fork-the-toolkit)
 * [Create your Kanban board](https://github.com/leemet16/game-design-toolkit/wiki/Managing-Your-Project#create-your-kanban-board)
-* [Game Development Journal](https://github.com/leemet16/game-design-toolkit/wiki/Game-Development-Journal#create-your-first-journal-entry)
+* [Fork this Game Design Toolkit](https://github.com/leemet16/game-design-toolkit/wiki/Fork-This!#fork-the-toolkit)
+* [Complete the Action Mapping Worksheet](https://github.com/leemet16/game-design-toolkit/wiki/Focus-the-Purpose-of-Your-Game#identify-action-activities-and-information)
+* [Describe Your Audience](https://github.com/leemet16/game-design-toolkit/wiki/Understanding-Your-Audience#understand-your-audience) 
+* [Create a Story](https://github.com/leemet16/game-design-toolkit/wiki/Storytelling-Principles#create-a-story)
 * [Complete the Game Design Canvas](https://github.com/leemet16/game-design-toolkit/wiki/Plan-&-Prototype#create-a-prototype)
+
+* [Be a Member of the Community](https://github.com/leemet16/game-design-toolkit/wiki/Succeeding-with-Communities#get-support-give-support) **<-----where is this linked from?**
 
 ### Plan & Prototype
 * [Storyboard & Prototype](https://github.com/leemet16/game-design-toolkit/wiki/Storyboarding-and-Prototyping#develop-your-storyboard)
