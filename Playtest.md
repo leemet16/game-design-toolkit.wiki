@@ -2,7 +2,7 @@
 Image Source: [David Mullich](https://www.slideshare.net/dmullich/lafs-game-design-6-conceptualization)
 
 ----
-No one wants to build a game that people don't like. Working on a game project is hard work and to find that it missed the mark is deflating and disappointing (remember - the goal is to have fun and enjoy the project of designing an educational game!).
+No one wants to build a game that people don't like. Working on a game project is hard work and to find that it missed the mark is deflating and disappointing (remember - the goal is to have fun and enjoy the project of designing an [educational game](https://github.com/leemet16/game-design-toolkit/wiki/Educational-Games)!).
 
 One possible way to deal with this issue is to work through all the tasks, build the game, and share it with your target audience. However, this may lead to frustration and disappointment. Whether you are creating a new video game, a new TV show, movie or a car, it is virtually impossible to have a perfect idea, build it perfectly, and then have everyone love it.
 
