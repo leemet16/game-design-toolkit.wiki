@@ -9,7 +9,7 @@ Here are the activities that you've been asked to complete in building your game
 ### Ideas
 * [Create your Kanban board](https://github.com/leemet16/game-design-toolkit/wiki/Managing-Your-Project#create-your-kanban-board)
 * [Fork this Game Design Toolkit](https://github.com/leemet16/game-design-toolkit/wiki/Fork-This!#fork-the-toolkit)
-* [Complete the Action Mapping Worksheet](https://github.com/leemet16/game-design-toolkit/wiki/Focus-the-Purpose-of-Your-Game#identify-action-activities-and-information)
+* [Complete the Action Mapping Worksheet](https://github.com/leemet16/game-design-toolkit/wiki/Focusing-the-Purpose-of-Your-Game#identify-action-activities-and-information)
 * [Describe Your Audience](https://github.com/leemet16/game-design-toolkit/wiki/Understanding-Your-Audience#understand-your-audience) 
 * [Create a Story](https://github.com/leemet16/game-design-toolkit/wiki/Storytelling-Principles#create-a-story)
 * [Complete the Game Design Canvas](https://github.com/leemet16/game-design-toolkit/wiki/Plan-&-Prototype#create-a-prototype)
