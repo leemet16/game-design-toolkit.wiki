@@ -17,7 +17,7 @@ Visit the pages below and complete their associated activities. Then, come back 
 Create your prototype using the [Game Design Canvas](Game-Design-Canvas) you developed in the [Ideas](Ideas) stage and the development tool of your choice.
 
 # Next Steps
-You've completed Getting Started! Proceed to [Playtest](https://github.com/leemet16/game-design-toolkit/wiki/Playtest)!
+You've completed Plan & Prototype! Proceed to [Playtest](https://github.com/leemet16/game-design-toolkit/wiki/Playtest)!
 
 ### References
 Mullich, D. (2014, June 18). LAFS Game Design 6 - Conceptualization. Retrieved March 27, 2018, from https://www.slideshare.net/dmullich/lafs-game-design-6-conceptualization
