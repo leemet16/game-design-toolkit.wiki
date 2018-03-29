@@ -14,10 +14,9 @@ Visit the page below and complete its associated activity. Then, come back to th
 
 1. [Playtesting: Get that Feedback!](https://github.com/leemet16/game-design-toolkit/wiki/Playtesting:-get-that-feedback!) 
 
-![Activity!!](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity.png)<br>
-Write down what you learned from playtesting your game in your Game Development Journal. What did you find to be the most and least useful feedback and why?
+## ![Activity](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity-small.png)Improving Your Playtest Sessions!
+Write down in your [Game Development Journal](https://github.com/leemet16/game-design-toolkit/wiki/Game-Development-Journal) what you learned from organizing and running a playtesting session. What improvements could you make for the next playtesting session? 
 
->>**just added. might change if I can think of something better. - H**<<
 
 # Next Steps
 You've completed Getting Started! Proceed to [Evaluate](https://github.com/leemet16/game-design-toolkit/wiki/Evaluate)!
