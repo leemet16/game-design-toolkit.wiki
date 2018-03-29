@@ -35,6 +35,7 @@ Keep in mind that with early [iterations](Play-Centric-Design#iterative), you'll
 
 
 
+Image Source: Amar Singh https://medium.theuxblog.com/lessons-in-prototyping-from-game-design-8752df8daa8b
 
 ## Hints/Tips about prototypes:
 * Prototypes should never take too much time
