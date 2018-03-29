@@ -15,8 +15,6 @@ Visit the page below and complete its associated activity. Then, come back to th
 
 1. [Playtesting: get that feedback!](https://github.com/leemet16/game-design-toolkit/wiki/Playtesting:-get-that-feedback!) 
 
-2. Other Pages fit here?
-
 ![Activity!!](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity.png)<br>
 
 ### References
