@@ -5,7 +5,7 @@ Image Source: [David Mullich](https://www.slideshare.net/dmullich/lafs-game-desi
 An important phase in the game design process is to evaluate and prioritize the feedback and actions from the playtest phase. And, that we continue to do so in an [iterative](Play-Centric-Design#iterative) manner.
 
 All of the steps in the Play-Centric approach connect. For instance:
-1. [Playtest](Playtest), Evaluate and Revise work together. Your success in Evaluate is going to depend on how well you set up your [Playtest](Playtest). Not only do we want to get [feedback](Playtesting:-get-that-feedback!), but we need to have Playtest goals.
+1. [Playtest](Playtest), Evaluate and Revise work together. Your success in Evaluate is going to depend on how well you set up your [Playtest](Playtest). Not only do you want to get [feedback](Playtesting:-get-that-feedback!), but you need to have Playtest goals.
 2. Your [Game Design Canvas](Game-Design-Canvas) is important as it can help you to identify the area (or areas) to target or improve. In addition, making a change in one area of the game may require you to make changes elsewhere. The Game Design Canvas can help you to identify the implications of change. 
 2. [Communities](Succeeding-with-Communities) can help you to understand feedback, challenges and alternate approaches to overcoming game issues (story, development, mechanics, and so on.)
 
