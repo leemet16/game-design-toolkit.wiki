@@ -17,8 +17,10 @@ See below an example of a storyboard:
 
 ![Storyboard](https://github.com/leemet16/game-design-toolkit/blob/master/images/Storyboard_for_The_Radio_Adventures_of_Dr._Floyd.jpg)
 
+Image Source: https://www.flickr.com/photos/tmray02/
 
-Review the following link for more ideas about storyboards and associated resources. 
+Review the following link for more ideas about storyboards and associated resources:
+
 http://filmmakeriq.com/2010/10/500-storyboard-tutorials-resources/
 
 
