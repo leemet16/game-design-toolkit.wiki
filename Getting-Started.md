@@ -33,5 +33,13 @@ Have each member of your team fill out a row in the [Team Roles worksheet](https
 
 >>**_should we include a line saying "When you have completed this activity, you can click on "Ideas" in the navigation menu to move on" or "move onto the "Ideas" portion of the "Play-Centric Design process by clicking on "Ideas" in the navigation menu". just so students know they are done with this page and know where to click to move onto the next page. there may be some confusion when people are first using the site. - H__**<<
 
+## ![Activity](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity-small.png)Identify Audience and Educational Goals!
+
+For your [educational game](https://github.com/leemet16/game-design-toolkit/wiki/Educational-Games), discuss and then record your answers in your game development journal:
+* What grade are your game players in?
+* What topic or part of the curriculum is being targeted?
+* What do you know about the topic?
+
+
 ### References
 Mullich, D. (2014, June 18). LAFS Game Design 6 - Conceptualization. Retrieved March 27, 2018, from https://www.slideshare.net/dmullich/lafs-game-design-6-conceptualization
