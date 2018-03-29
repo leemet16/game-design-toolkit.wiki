@@ -8,6 +8,9 @@ The **user** (aka your **game-player**), is the key to all of these efforts. You
 
 This Game Design Toolkit contains many pages to guide you through the design and development of your game. Throughout the guide there are activities that you should complete before continuing on.
 
+### Support
+Game development is a social experience. Communities can help you understand feedback, challenges, and alternate approaches to overcoming game issues (regarding story, development, mechanics, etc.).
+
 ### Forming Your Team
 Like most teams, to succeed we need many skills, many perspectives, flexibility, and a willingness to work together. Think about playing basketball. There are five players on the team. Each player understands the rules of the game, can run, dribble, and shoot; but some players are more focused on defence or passing, while other players are focused on blocking or scoring. Similar scenarios play out in theatre, movies, music (bands or orchestras), and most creative endeavors.   
 
