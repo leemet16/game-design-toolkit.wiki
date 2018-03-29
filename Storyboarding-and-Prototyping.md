@@ -61,8 +61,8 @@ Examples of Some iPad focused paper prototypes:
 * [Runsii - Games Paper Prototype](https://www.youtube.com/watch?v=x48qOA2Z_xQ)
 * [Virtual Surgery Game](https://www.youtube.com/watch?v=PNcPQDCEjtA)
 
-![Activity!!](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity.png)<br>
- Create your design document that includes your storyboards and details. Return to the previous page and work on your prototype.
+## ![Activity](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity-small.png)Develop your storyboard!
+Create your design document that includes your storyboards and details. Return to the previous page and work on your prototype.
 
 # References
 Singh, A. (2016, November 6). Lessons in Prototyping from Game Design ? theuxblog.com. Retrieved from https://medium.theuxblog.com/lessons-in-prototyping-from-game-design-8752df8daa8b
