@@ -40,3 +40,5 @@ Caruana, S. (2015, May 13). Brainstorming game ideas (with Adriel Wallick) - Gam
 GG Interactive. (2015, October 29). Game Design Brainstorming Challenge. Retrieved March 25, 2018, from https://youtu.be/2TmKmPHcxnk
 
 Mullich, D. (2014, June 18). LAFS Game Design 6 - Conceptualization. Retrieved March 27, 2018, from https://www.slideshare.net/dmullich/lafs-game-design-6-conceptualization
+
+Mullich, D. (2013, October 30). LAFS PREPRO Session 1 - Brainstorming and Game Pitches. Retrieved March 29, 2018, from https://www.slideshare.net/dmullich/pre-pro-1-assignments
