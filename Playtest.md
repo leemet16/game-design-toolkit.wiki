@@ -13,7 +13,7 @@ When you start to figure out the goals and mechanics of your game, practice play
 
 Visit the page below and complete its associated activity. Then, come back to this page and complete the activity below to complete the "Playtest" section of this guide.
 
-1. [Playtesting: get that feedback!](https://github.com/leemet16/game-design-toolkit/wiki/Playtesting:-get-that-feedback!) 
+1. [Playtesting: Get that Feedback!](https://github.com/leemet16/game-design-toolkit/wiki/Playtesting:-get-that-feedback!) 
 
 ![Activity!!](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity.png)<br>
 
