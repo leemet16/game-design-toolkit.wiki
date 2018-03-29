@@ -33,3 +33,8 @@ alt="Video Image" width="340" height="280" border="10" /></a>
 ## ![Activity](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity-small.png)Find Sounds!
 
 Find at least five sounds that you are going to use in your game. In your [Game Development Journal](Game-Development-Journal), describe what the sound is, and where and how you are going to use it. You can access some [free resources here](https://github.com/leemet16/game-design-toolkit/wiki/Free-Resources:-Images-and-Sounds). Make sure to always consider [copyright issues](Copyright-Issues).
+
+### References
+Akash Thakkar. (2016, July 17). _Video Game Sound Design Tutorial - How to Get Started in Sound Design_. Retrieved from https://www.youtube.com/watch?v=atw5HhcPc20
+
+raindancecanada. (2014, December 10). _Audio Quality vs. Video Quality_. Retrieved from https://www.youtube.com/watch?v=-PLMiA18tBc
