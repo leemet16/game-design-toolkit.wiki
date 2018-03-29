@@ -7,7 +7,6 @@ An important phase in the game design process is evaluating and prioritizing the
 All of the steps in the Play-Centric approach connect as follows:
 1. [Playtest](Playtest) and Evaluate (including revisions) work together. Your success in the Evaluate phase is going to depend on how well you set up your [Playtest](Playtest). You need to ensure that you not only get [feedback](Playtesting:-get-that-feedback!) but also satisfy your Playtest goals.
 2. Your [Game Design Canvas](Game-Design-Canvas) can help you during the revision process as it can help you identify the area (or areas) to target or improve. In addition, making a change in one area of the game may require you to make changes elsewhere; and the Game Design Canvas can help you identify the implications of such changes. 
-2. [Communities](Succeeding-with-Communities) >>**__which phase in the Play-Centric approach is this part of and which phase does it connect with? - H__**<< can help you understand feedback, challenges, and alternate approaches to overcoming game issues (regarding story, development, mechanics, etc.).
 
 Delve into the feedback and results of the playtesting phase to verify if the criteria for your game have been met:
 * Are the results and feedback quite negative? Are there major flaws with the game? If so, return to the initial considerations in game design. >>**add link here? - H**<<
