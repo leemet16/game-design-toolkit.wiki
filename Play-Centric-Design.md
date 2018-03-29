@@ -26,7 +26,7 @@ David Mullich from the Los Angeles Film School, has posted a great series of pre
 * [Playtesting](https://www.slideshare.net/dmullich/lafs-game-design-8-playtesting)
 * [Brainstorming and Game Pitches](https://www.slideshare.net/dmullich/pre-pro-1-assignments)
  
-### Reference
+### References
 Fullerton, T. (2006). Play-centric games education. Computer, 39(6), 36-42.
 
 Fullerton, T. (2014). Game design workshop: a playcentric approach to creating innovative games. CRC press.
