@@ -1,10 +1,10 @@
-You're likely not going to achieve the visual quality of major [AAA games](https://en.wikipedia.org/wiki/AAA_(video_game_industry)). These games have budgets in the millions of dollars, have years of development, and have professionals who have been honing their craft for years. But that isn't to say you can't create something that looks good. Whether you are creating a 2D or 3D environment there are are a number of things you should consider.
+You're likely not going to achieve the visual quality of major [AAA games](https://en.wikipedia.org/wiki/AAA_(video_game_industry)). These games have budgets in the millions of dollars, take years to develop, and have professionals who have been honing their craft for years; but that isn't to say you can't create something that looks good. Whether you are creating a 2D or 3D environment there are are a number of things you should consider.
 
 ![Picture of a busy user interface](https://static.giantbomb.com/uploads/original/13/135838/2788019-healerui+40+man.jpg)
 
 The interface in the above picture is a little difficult to follow isn't it? What's wrong with this interface? What can you learn from it?
 
-There's a lot to consider when it comes to creating a good user interface (UI). Creating this starts with considering the user experience (UX), or in other words, how the player should and would want to interact with your game. Watch the video below for an introduction into UX design and how that can inform your UI and other aspects of your game.
+There's a lot to consider when it comes to creating a good user interface (UI). Creating a UI starts with considering the user experience (UX), or in other words, how the player should and would want to interact with your game. Watch the video below for an introduction to UX design and how it can inform your UI and other aspects of your game.
 
 **Intro to UX Design - User Experience and You - Extra Credits** ~8:25
 
@@ -12,7 +12,7 @@ There's a lot to consider when it comes to creating a good user interface (UI). 
 " target="_blank"><img src="http://img.youtube.com/vi/mPD5dUBFsps/0.jpg" 
 alt="Video Image" width="340" height="280" border="10" /></a>
 
-Great, so we know that UX and UI are important, but how do we do this? Watch the videos series below to learn more.
+Great, so we know that UX and UI are important, but how do we do this >>**do what? - H**<< ? Watch the video series below to learn more.
 
 **Introduction - UI/UX Best Practices for Game Developers** ~0:40
 
@@ -63,4 +63,4 @@ alt="Video Image" width="340" height="280" border="10" /></a>
 
 ## ![Activity](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity-small.png)Find Visuals!
 
-In your [Game Development Journal](Game-Development-Journal), write down at least ten ideas you have when it comes to the visuals of your game, whether it has to do with UI, UX, or visual assets. You can access some [free resources here](https://github.com/leemet16/game-design-toolkit/wiki/Free-Resources:-Images-and-Sounds). Make sure to always consider [copyright issues](Copyright-Issues).
+In your [Game Development Journal](Game-Development-Journal), write down at least ten ideas you have when it comes to the visuals of your game. These ideas can relate to UI, UX, or visual assets. You can access some [free resources here](https://github.com/leemet16/game-design-toolkit/wiki/Free-Resources:-Images-and-Sounds). Make sure to always consider [copyright issues](Copyright-Issues).
