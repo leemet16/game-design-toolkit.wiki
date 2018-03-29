@@ -31,4 +31,4 @@ In your teams, use [this worksheet](https://github.com/leemet16/game-design-tool
 The template has room for four actions; however, you could have less or more than this.
 
 ### References
-Cathy Moore (n.d.) Action mapping on one page. Retrieved from http://blog.cathy-moore.com/online-learning-conference-anti-handout/
+Cathy Moore. (n.d.) _Action mapping on one page_. Retrieved from http://blog.cathy-moore.com/online-learning-conference-anti-handout/
