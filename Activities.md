@@ -3,7 +3,6 @@ Here are the activities that you've been asked to complete in building your game
 
 ### Getting Started
 * [Game Development Journal](https://github.com/leemet16/game-design-toolkit/wiki/Game-Development-Journal#create-your-first-journal-entry)
-* [Form a Team](Getting-Started#form-your-team)
 * [Complete the Team Roles Worksheet](https://github.com/leemet16/game-design-toolkit/wiki/Getting-Started#capture-team-roles)
 
 ### Ideas
