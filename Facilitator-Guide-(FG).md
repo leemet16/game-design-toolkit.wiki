@@ -25,5 +25,5 @@ The toolkit itself embeds and highlights the many, many resources available to h
 ## Assessment Guidelines
 * Use the [Development Journal](https://github.com/leemet16/game-design-toolkit/wiki/Game-Development-Journal) as ongoing assessment
 * Assess the various [activities](Activities) throughout the Game Development Toolkit
-Basic guidance to the students on succeeding in this [project](https://github.com/leemet16/game-design-toolkit/wiki/Winning)
+Basic guidance to the students on succeeding in this [project](https://github.com/leemet16/game-design-toolkit/wiki/Winning) **----> where did this page go? DR**
 * And [build a rubric](https://github.com/leemet16/game-design-toolkit/wiki/FG-Building-a-Rubric) for your students
