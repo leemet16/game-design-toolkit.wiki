@@ -19,7 +19,7 @@ Younger players usually fall under the category of non-gamers or casual gamers a
 
 Keep your audience’s skill level in mind as you design your game to ensure it is neither too difficult nor too easy to complete. Your game should be challenging enough to keep players interested but not so challenging that players feel it is impossible. The best way to ensure the difficulty of your game is appropriate is to get feedback from players during the [playtesting](https://github.com/leemet16/game-design-toolkit/wiki/Playtesting:-get-that-feedback!) process.
 
-# Motivations and Interests 
+# Interests and Motivations
 In order to better understand what your audience enjoys when it comes to video games, take some time to figure out what kinds of games they usually play. Doing this will give you a better sense of the challenges and stories they enjoy. It will also help you understand what motivates them to play, which will help you determine what sorts of elements you should consider putting into your game.
 
 Even if if you don’t know what types of video games your audience plays or they don’t play video games at all ([non-gamers](https://github.com/leemet16/game-design-toolkit/wiki/Understanding-Your-Audience/_edit#skill-level)), you can still incorporate “motivating” elements into your game. People are motivated to play video games for a variety of reasons but some of the more common reasons are as follows:
@@ -27,9 +27,7 @@ Even if if you don’t know what types of video games your audience plays or the
 * **Emotional reasons**: People want to have fun and experience the satisfaction of achieving rewards (eg. a high score).
 * **Intellectual reasons**: People want to feel challenged and have opportunities to be creative, compete, discover, and experience different identities (Sherry).
 
-When you’re developing your game, ask yourself which of these elements should be incorporated into your game. Will you include social elements? What sort of rewards will players receive for progressing through your game? Will players be competing with other characters or players?
-
-Keep in mind that different age groups are motivated by slightly different things. Older audiences tend to be more interested in [role playing](https://www.techopedia.com/definition/27052/role-playing-game-rpg), social interaction, and competition than younger audiences (Sherry). Younger audiences tend to enjoy… (incomplete)
+When you’re developing your game, ask yourself which of these elements should be incorporated into your game. Will you include social elements like [role playing](https://en.wikipedia.org/wiki/Role-playing_video_game)? What sort of rewards will players receive for progressing through your game? Will players be competing with other characters or players? Incorporating some of these elements into your game can make your game much more interesting and engaging for your audience.
 
 ## ![Activity](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity-small.png)Describe Your Audience
 Who will be your audience for your video game?
