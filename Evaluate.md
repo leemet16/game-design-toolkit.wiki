@@ -14,7 +14,7 @@ Delve into the feedback and results of the playtesting phase to verify if the cr
 * Do the results and feedback show that only slight tweaks and improvements are required? If so, then do the modifications and retest. 
 * If all the results and feedback are positive and the game appears to be successful on all fronts then congratulations - the iterative process has been completed!
 
-![Activity!!](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity.png)<br>
+## ![Activity](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity-small.png)Document your Evaluation Efforts!
 
 Describe your Evaluate efforts in your Game Development Journal. Summarize the 2 or 3 results that provided the most compelling feedback that will be used to drive updates and revisions to your game. 
 
