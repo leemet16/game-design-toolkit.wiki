@@ -12,7 +12,8 @@ Visit the pages below and complete their associated activities. Then, come back 
 4. [Audio Considerations](Audio-Considerations)
 
 
-![Activity!!](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity.png)<br>
+## ![Activity](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity-small.png)Create a Prototype
+
 Create a prototype. Use the [Game Design Canvas](Game-Design-Canvas) from earlier to guide the creation of your prototype.
 
 ### References
