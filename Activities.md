@@ -14,6 +14,7 @@ Here are the activities that you've been asked to complete in building your game
 * [Create a Story](https://github.com/leemet16/game-design-toolkit/wiki/Storytelling-Principles#create-a-story)
 * [Complete the Game Design Canvas](https://github.com/leemet16/game-design-toolkit/wiki/Plan-&-Prototype#create-a-prototype)
 
+
 * [Be a Member of the Community](https://github.com/leemet16/game-design-toolkit/wiki/Succeeding-with-Communities#get-support-give-support) **<-----where is this linked from?**
 
 ### Plan & Prototype
