@@ -10,9 +10,7 @@ Think about what to list as the "fun factors" in your Gameplay Design Canvas bea
 6. Know your target audience - in this case, elementary students.
 7. Diverse team: games are most engaging when multiple perspectives are used to contribute to the game. Make sure every team member gets involved.
 
-Watch this video to understand how to use emotion to create engaging games:
-
-https://www.youtube.com/watch?v=EEmNRRRqgNc
+Watch this video to understand [how to use emotion to create engaging games](https://www.youtube.com/watch?v=EEmNRRRqgNc)
 
 For more examples and tips about good game design, check out the [Good Game Design playlist](https://www.youtube.com/playlist?list=PLrSZDOvRCmRBLuY5_DPZ0xqdMonjbNjZ_)
 
