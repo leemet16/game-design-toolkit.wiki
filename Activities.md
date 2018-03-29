@@ -24,6 +24,7 @@ Here are the activities that you've been asked to complete in building your game
 
 ### Playtest
 * [Playtest!](https://github.com/leemet16/game-design-toolkit/wiki/Playtesting:-get-that-feedback!#playtest)
+* [Improving Your PlaytestSessions!](https://github.com/leemet16/game-design-toolkit/wiki/Playtest#improving-your-playtest-sessions)
 
 ### Evaluate
 * [Document your Evaluation Efforts!](https://github.com/leemet16/game-design-toolkit/wiki/Evaluate#document-your-evaluation-efforts)
