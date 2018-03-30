@@ -3,7 +3,6 @@ In order to ensure your game achieves its **goal**, it will be necessary to obta
 Here's some background on the value and process of playtesting: Watch this video
 [Playtesting](https://www.youtube.com/watch?v=on7endO4lPY)
 
->>**on other pages where we've included videos, we've included a screen grab as a link. we should probably include this here for conistency's sake - H**<<
 
 ![Feedback](https://github.com/leemet16/game-design-toolkit/blob/master/images//game-survey.jpeg.jpg)
 
