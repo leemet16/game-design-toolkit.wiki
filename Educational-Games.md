@@ -1,4 +1,4 @@
-The video game ecosystem has many ways to play, many games and within those games different genres and ways of playing. At one time or another we've been asked to: 
+The video game ecosystem has many ways to play, many genres and within those genres many different games. At one time or another we've been asked to: 
 * Save the princess. 
 * Destroy the castle. 
 * Be the fastest around the track. 
