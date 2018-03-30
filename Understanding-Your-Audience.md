@@ -1,4 +1,4 @@
-Answering some basic questions about your audience and keeping them in mind throughout the game development process will help you develop a game that not only appeals to players’ interests but also keeps them engaged. This is crucial since your audience is ultimately the people who will determine whether or not your game is successful.
+Answering some basic questions about your [audience]((https://www.linkedin.com/pulse/designing-games-audience-troy-dunniway)) and keeping them in mind throughout the game development process will help you develop a game that not only appeals to players’ interests but also keeps them engaged. This is crucial since your audience is ultimately the people who will determine whether or not your game is successful.
 
 # Age
 Imagine you are developing two games: one for six year olds and another for twelve year olds. How different would these games look? 
@@ -13,7 +13,7 @@ Age is also related to skill level, which is something you should also take into
 * Hard-core gamers (highly skilled)
 * Average gamers (moderately skilled)
 * Casual gamers (basic skill level)
-* Non-gamers (very little skill) (https://www.linkedin.com/pulse/designing-games-audience-troy-dunniway)
+* Non-gamers (very little skill) 
 
 Younger players usually fall under the category of non-gamers or casual gamers as they possess the least amount of gaming skill and experience. A larger number of older players fall into the categories of average or hard-core gamers as they possess more skill and experience gaming. Not everyone in a particular age group falls into the same category but most children typically fall under the category of “casual gamers” (https://www.linkedin.com/pulse/designing-games-audience-troy-dunniway).
 
