@@ -17,6 +17,6 @@ One tool that can help you coordinate and manage work is a  Kanban board. A Kanb
 
 ![Simple Kanban board](https://github.com/leemet16/game-design-toolkit/blob/master/images/kanban-sample.png)
 
-## ![Activity](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity-small.png)Create your Kanban Board!
+## ![Activity](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity-small.png)Create Your Kanban Board!
 
 Create and use a Kanban board to manage your project. The best way to start is by [forking](Fork-This!) this project. The nice thing about using [Github](https://github.com) is that all of your project work will be kept in one place. As an alternative you could also use [Trello](https://trello.com) for your board, but then your Kanban board would be separate from the rest of your work. 
