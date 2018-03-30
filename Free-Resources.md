@@ -9,7 +9,7 @@ You can find many free and reusable images at [OpenGameArt](https://opengameart.
 You can access free and reusable sounds at [freesound](https://freesound.org/). Of course, you could also just go to Google and search for images and sounds. But if you do, you need to be especially aware of whether you can legally reuse the content - remember to [respect the rights of others](Copyright-Issues).
 
 # Tools
-There are free tools that allow you to create and edit your own asset. Check out:
+Check out the following free tools that allow you to create and edit your own asset:
 
 **Image Editing**<br>
 [<img src="https://www.gimp.org/images/frontpage/wilber-big.png" width= "50"> Gimp 2](https://www.gimp.org/)
@@ -25,4 +25,3 @@ There are free tools that allow you to create and edit your own asset. Check out
 
 **Animation**<br>
 [<img src="https://d3v4eglovri8yt.cloudfront.net/static/c98cc7236e589bc2/go/img/business_video/home/logo.png" width= "75"> GoAnimate](https://goanimate.com/)
-
