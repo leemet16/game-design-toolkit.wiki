@@ -19,7 +19,7 @@ The toolkit itself embeds and highlights the many resources available to help yo
 * [**Preparing and Coordinating Target Game Players and Goals**](FG-Preparing-and-Coordinating-Game-Players-and-Goals): This effort requires support from other teachers and students. This support is important and must be coordinated. 
 
 ### Additional Guidance
-* As a facilitator it is critical that you learn about [GitHub](FG-GitHub)
+* As a facilitator it is critical that you learn about [GitHub](FG-GitHub). Your students should manage their game's source code via GitHub. They should then post details on how to access the executable game file.
 * Dig deeper into [Game Design and Programming](FG-Game-Design-and-Programming)
 
 ## Assessment Guidelines
