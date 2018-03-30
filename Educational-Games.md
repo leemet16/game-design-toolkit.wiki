@@ -17,7 +17,6 @@ Check out these videos that provide further insights into how games and video ga
 * [Is Gaming the Future of Education?](https://www.youtube.com/watch?v=QY3FbIzkNss)
 * [Play is more than just fun](https://www.ted.com/talks/stuart_brown_says_play_is_more_than_fun_it_s_vital)
 * [Gaming can make a better world](https://www.ted.com/talks/jane_mcgonigal_gaming_can_make_a_better_world)
-* [How a video game might help us build better cities](https://www.ted.com/talks/karoliina_korppoo_how_a_video_game_might_help_us_build_better_cities)
 * [The game layer on top of the world](https://www.ted.com/talks/seth_priebatsch_the_game_layer_on_top_of_the_world)
 * [Games in Education - How Games Can Improve Our Schools](https://youtu.be/1HTS2nxpRqM)
 
@@ -26,3 +25,13 @@ Here are some examples of educational games and video games:
 * [EduCycle](https://www.neste.com/preorderthefuture/topics/renewable-learning-space/)
 * [Teaching with the World Peace Game](https://www.ted.com/talks/john_hunter_on_the_world_peace_game)
 * [Angry Birds Space](https://www.angrybirds.com/games/angry-birds-space/)
+* [Minecraft](https://education.minecraft.net)
+* [How a video game might help us build better cities](https://www.ted.com/talks/karoliina_korppoo_how_a_video_game_might_help_us_build_better_cities)
+* [CodeMonkey](https://www.playcodemonkey.com)
+* [CodeCombat](https://codecombat.com)
+
+### References
+
+Banville, Lee. “Research Shows Games Have Significant Impact on Student Performance.” Games and Learning, 1 Oct. 2013, www.gamesandlearning.org/2013/10/01/research-shows-games-have-significant-impact-on-student-performance/.
+
+Cortez, M. B. (2016, September 26). 3 Ways Video Games Can Help Students Thrive. Retrieved March 30, 2018, from https://edtechmagazine.com/k12/article/2016/09/3-ways-video-games-can-help-students-thrive
