@@ -8,8 +8,8 @@ Here are the activities that you've been asked to complete in building your game
 * [Identify Audience and Educational Goals!](https://github.com/leemet16/game-design-toolkit/wiki/Getting-Started#identify-audience-and-educational-goals)
 
 ### Ideas
+* [Fork the Toolkit!](https://github.com/leemet16/game-design-toolkit/wiki/Managing-your-project#fork-the-toolkit)
 * [Create your Kanban board!](https://github.com/leemet16/game-design-toolkit/wiki/Managing-Your-Project#create-your-kanban-board)
-* [Fork the Toolkit!](https://github.com/leemet16/game-design-toolkit/wiki/Fork-This!#fork-the-toolkit)
 * [Identify Action, Activities, and Information!](https://github.com/leemet16/game-design-toolkit/wiki/Focusing-the-Purpose-of-Your-Game#identify-action-activities-and-information)
 * [Describe Your Audience!](https://github.com/leemet16/game-design-toolkit/wiki/Understanding-Your-Audience#describe-your-audience) 
 * [Create a Story!](https://github.com/leemet16/game-design-toolkit/wiki/Storytelling-Principles#create-a-story)
