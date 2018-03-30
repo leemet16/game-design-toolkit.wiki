@@ -6,9 +6,6 @@ The [Game Design Canvas](https://github.com/leemet16/game-design-toolkit/blob/ma
 ![Game Design Canvas](https://github.com/leemet16/game-design-toolkit/blob/master/images/GDCanvasGraphic.png)
 Image Source: [Ari Bancale](https://www.slideshare.net/bancale/gameplay-design-canvas)
 
-## ![Activity](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity-small.png)Capture Design Ideas!
-
-Create at least three instances of the [Game Design Canvas](https://github.com/leemet16/game-design-toolkit/blob/master/templates/Game%20Design%20Canvas.pdf) for your game. You'll go through many iterations of your design for your game and will likely end up with more than 3 copies. The last copy that you create should be an accurate reflection of the game that is built.
 
 # References
 Bancale, A. (2015, January 24). Gameplay Design Canvas. Retrieved March 17, 2018, from https://www.slideshare.net/bancale/gameplay-design-canvas
