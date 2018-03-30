@@ -1,4 +1,4 @@
-As a facilitator, you should have the freedom and flexibility to define the specific assessment criteria for your class. The purpose of this guide is not to tell you how to assess, but to provide a framework and opportunities for assessment.
+As a facilitator, you should have the freedom and flexibility to define the specific assessment criteria with your class. The purpose of this guide is not to tell you how to assess, but to provide a framework and opportunities for assessment.
 
 How will your students know if they've successfully created a game? At a minimum, this toolkit guides the students to complete a series of activities. So, you should look at checking for the completion of the [activities](https://github.com/leemet16/game-design-toolkit/wiki/Activities). In addition, remember to review and evaluate the [Game Development Journal](Game-Development-Journal) as you see fit.
 
