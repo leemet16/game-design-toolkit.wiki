@@ -20,14 +20,14 @@ Visit the pages below and complete their associated activities. Then, come back 
 2. [Focusing the Purpose of Your Game](Focusing-the-Purpose-of-Your-Game)
 3. [Designing for Your Audience](https://github.com/leemet16/game-design-toolkit/wiki/Designing-for-your-Audience)
 4. [Storytelling Principles](https://github.com/leemet16/game-design-toolkit/wiki/Storytelling-Principles)
+5. [Tips for Successful Games](https://github.com/leemet16/game-design-toolkit/wiki/Tips-for-Successful-Games) 
 
 
 ## ![Activity](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity-small.png)Generate Game Ideas!
 
 Work as a team and come up with ideas for your game. Use the [Game Design Canvas](Game-Design-Canvas) to help generate and document your ideas. As you get started with the template, use a set of stickies to capture ideas. Place the stickies on the relevant section of the canvas. A stickie note is easy to move, rearrange, or remove. 
 
-The canvas introduces the [MDA Framework](The-MDA-Framework), which is helpful for thinking about perspectives and what is needed in a game. Make sure to also keep the following tips in mind to ensure the game is engaging and fun:
-[What Makes a Game Successful](https://github.com/leemet16/game-design-toolkit/wiki/Characteristics-of-successful-games).
+The canvas introduces the [MDA Framework](The-MDA-Framework), which is helpful for thinking about perspectives and what is needed in a game. 
 
 # Next Steps
 You've completed Ideas! Proceed to [Plan & Prototype](https://github.com/leemet16/game-design-toolkit/wiki/Plan-&-Prototype)!
