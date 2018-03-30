@@ -9,7 +9,7 @@ All of the steps in the Play-Centric approach connect as follows:
 2. Your [Game Design Canvas](Game-Design-Canvas) can help you during the revision process as it can help you identify the area (or areas) to target or improve. In addition, making a change in one area of the game may require you to make changes elsewhere; and the Game Design Canvas can help you identify the implications of such changes. 
 
 Delve into the feedback and results of the playtesting phase to verify if the criteria for your game have been met:
-* Are the results and feedback quite negative? Are there major flaws with the game? If so, return to the initial considerations in [game design](Ideas). 
+* Are the results and feedback quite negative? Are there major flaws with the game? If so, return to the initial considerations in your [game design](Ideas). 
 * Do the results and feedback show that only slight tweaks and improvements are required? If so, perform the modifications and then retest. 
 * If all the results and feedback are positive and the game appears to be successful on all fronts, then congratulations - you have completed the iterative process of evaluating your game!
 
