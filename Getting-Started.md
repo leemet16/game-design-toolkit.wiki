@@ -17,7 +17,6 @@ During your game creation efforts, record your community experiences. In your [G
 1. How you used a community to solve a problem.
 2. How you helped someone else from the community solve a problem.
 
-
 ## Forming Your Team
 Like most teams, to succeed we need many skills, many perspectives, flexibility, and a willingness to work together. Think about playing basketball. There are five players on the team. Each player understands the rules of the game, can run, dribble, and shoot; but some players are more focused on defence or passing, while other players are focused on blocking or scoring. Similar scenarios play out in theatre, movies, music (bands or orchestras), and most creative endeavors.   
 
