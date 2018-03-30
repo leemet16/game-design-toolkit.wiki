@@ -1,6 +1,6 @@
 The Game Design Toolkit itself is hosted at [GitHub](https://github.com). We **highly** recommend students and facilitators [“Fork This!”](Fork-This!) toolkit.  
 ### Why GitHub?
-GitHub provides a free, social collaboration space that enables teams to build and learn together. When we discuss constructionism, 21st century skills, and multi-literacy – GitHub can and should be a key resource. Take a look at these papers and articles for further background and motivation for using GitHub:
+GitHub provides a free, social collaboration space that enables teams to build and learn together. When we discuss constructionism, 21st century skills, and multi-literacy, GitHub can and should be a key resource. Take a look at these papers and articles for further background and motivation for using GitHub:
 * [GitHub for the rest of us](https://www.infoworld.com/article/2886828/collaboration-software/github-for-the-rest-of-us.html)
 * [Why you should use GitHub: Lessons for the classroom and newsroom](http://www.storybench.org/use-github-lessons-classroom-newsroom/)
 * [The Emergence of GitHub as a Collaborative Platform for Education](http://alexeyza.com/pdf/cscw15.pdf)
@@ -11,6 +11,8 @@ GitHub provides a free, social collaboration space that enables teams to build a
 * [GitHub Education Community](https://education.github.community)
 * [GitHub Campus Advisors](https://education.github.com/advisors) program which provides support and online training focused on helping you to use GitHub with your class. 
 * [GitHub Classroom](https://classroom.github.com) offers further support for how you and your class can use GitHub.
+
+>>**can we remove the additional text beside the links so the list is consistent with other lists - H**<<
 
 ### Open Source Collaboration
 The original contributors to this toolkit will continue to make updates to this wiki based on [Issues](https://github.com/leemet16/game-design-toolkit/issues) created. However, if you'd like to contribute to the main version of this toolkit, join GitHub and request to join the project as a **Contributor**. From there you can edit, add, or remove content. If you'd like to just provide input, please create a new [Issue](https://github.com/leemet16/game-design-toolkit/issues).
