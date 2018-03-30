@@ -35,3 +35,5 @@ Here are some examples of educational games and video games:
 Banville, Lee. “Research Shows Games Have Significant Impact on Student Performance.” Games and Learning, 1 Oct. 2013, www.gamesandlearning.org/2013/10/01/research-shows-games-have-significant-impact-on-student-performance/.
 
 Cortez, M. B. (2016, September 26). 3 Ways Video Games Can Help Students Thrive. Retrieved March 30, 2018, from https://edtechmagazine.com/k12/article/2016/09/3-ways-video-games-can-help-students-thrive
+
+Dondlinger, M. J. (2007). Educational video game design: A review of the literature. Journal of applied educational technology, 4(1), 21-31.
