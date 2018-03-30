@@ -14,5 +14,7 @@ Watch this video to understand [how to use emotion to create engaging games](htt
 
 For more examples and tips about good game design, check out the [Good Game Design playlist](https://www.youtube.com/playlist?list=PLrSZDOvRCmRBLuY5_DPZ0xqdMonjbNjZ_)
 
+## ![Activity](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity-small.png)Game Reflection!
+In your [Game Development Journal](https://github.com/leemet16/game-design-toolkit/wiki/Game-Development-Journal), write an entry about the characteristics of your favourite games.
 
 ### References:
