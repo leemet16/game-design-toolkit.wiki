@@ -65,7 +65,7 @@ alt="Video Image" width="340" height="280" border="10" /></a>
 
 ## ![Activity](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity-small.png)Find Visuals!
 
-In your [Game Development Journal](Game-Development-Journal), write down at least ten ideas you have when it comes to the visuals of your game. These ideas can relate to UI, UX, or visual assets. You can access some [free resources here](https://github.com/leemet16/game-design-toolkit/wiki/Free-Resources:-Images-and-Sounds). Make sure to always consider [copyright issues](Copyright-Issues).
+In your [Game Development Journal](Game-Development-Journal), write down at least ten ideas you have when it comes to the visuals of your game. These ideas can relate to UI, UX, or visual assets. You can access some [free resources here](https://github.com/leemet16/game-design-toolkit/wiki/Free-Resources). Make sure to always consider [copyright issues](Copyright-Issues).
 
 ### References
 Black Shell Media. (2017, June 20). _UI/UX Best Practices for Game Designers - Presented_ [video file]. Retrieved from https://www.youtube.com/watch?v=exIw7o2JK2s&index=1&list=PLzOZD569v5GvOJV4TM_5tNwejljkBACaS
