@@ -30,7 +30,7 @@ The toolkit itself embeds and highlights the many resources available to help yo
 ## Assessment Guidelines
 * Use the [Game Development Journal](https://github.com/leemet16/game-design-toolkit/wiki/Game-Development-Journal) as an ongoing assessment.
 * Assess the various [activities](Activities) throughout the Game Development Toolkit.
-* [Build a rubric](https://github.com/leemet16/game-design-toolkit/wiki/FG-Building-a-Rubric) for your students.
+* [Build a rubric](https://github.com/leemet16/game-design-toolkit/wiki/FG-Building-a-Rubric) with your students.
 
 ### References
 Cagiltay, N. E. (2007). Teaching software engineering by means of computer‐game development: Challenges and opportunities. British Journal of Educational Technology, 38(3), 405-415.
