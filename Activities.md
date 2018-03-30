@@ -20,7 +20,7 @@ Here are the activities that you've been asked to complete in building your game
 * [Develop your Storyboard!](https://github.com/leemet16/game-design-toolkit/wiki/Storyboarding-and-Prototyping#develop-your-storyboard)
 * [Pick a Development Tool!](https://github.com/leemet16/game-design-toolkit/wiki/Development-Tools#pick-a-development-tool)
 * [Find Sounds!](https://github.com/leemet16/game-design-toolkit/wiki/Audio-Considerations#find-sounds)
-* [Find Visuals!](https://github.com/leemet16/game-design-toolkit/wiki/Visual-Considerations#document-game-visuals)
+* [Find Visuals!](https://github.com/leemet16/game-design-toolkit/wiki/Visual-Considerations#find-visuals)
 * [Create a Prototype!](https://github.com/leemet16/game-design-toolkit/wiki/Plan-&-Prototype#create-a-prototype)
 
 ### Playtest
