@@ -29,6 +29,8 @@ Here are some examples of educational games and video games:
 * [How a video game might help us build better cities](https://www.ted.com/talks/karoliina_korppoo_how_a_video_game_might_help_us_build_better_cities)
 * [CodeMonkey](https://www.playcodemonkey.com)
 * [CodeCombat](https://codecombat.com)
+* [Gamestar Mechanic](https://gamestarmechanic.com)
+
 
 ### References
 
