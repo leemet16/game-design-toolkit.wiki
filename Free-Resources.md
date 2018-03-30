@@ -11,10 +11,19 @@ You can access free and reusable sounds at [freesound](https://freesound.org/). 
 
 # Tools
 There are tools for creating and editing your own asset (e.g. images, sounds, videos, etc.). Check out:
-* Image Editing:[<img src="https://www.gimp.org/images/frontpage/wilber-big.png" width= "50"> Gimp 2](https://www.gimp.org/)
-* Audio Editing: [<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Audacity_Logo.svg/2000px-Audacity_Logo.svg.png" width= "50"> Audacity](https://www.audacityteam.org/)
-* Video Editing: [<img src="https://thefinishline.pro/wp-content/uploads/2017/09/DaVinci-Resolve-Icon-1404x1404.jpg" width= "50"> Davinci Resolve](https://www.blackmagicdesign.com/ca/products/davinciresolve/)
-* 3D Creation Suite: [<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Blender_logo_no_text.svg/2000px-Blender_logo_no_text.svg.png" width= "50"> Blender](https://www.blender.org/)
-* Animation: [<img src="https://d3v4eglovri8yt.cloudfront.net/static/c98cc7236e589bc2/go/img/business_video/home/logo.png" width= "75"> GoAnimate](https://goanimate.com/)
 
+**Image Editing**<br>
+[<img src="https://www.gimp.org/images/frontpage/wilber-big.png" width= "50"> Gimp 2](https://www.gimp.org/)
+
+**Audio Editing**<br>
+[<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Audacity_Logo.svg/2000px-Audacity_Logo.svg.png" width= "50"> Audacity](https://www.audacityteam.org/)
+
+**Video Editing**<br>
+[<img src="https://thefinishline.pro/wp-content/uploads/2017/09/DaVinci-Resolve-Icon-1404x1404.jpg" width= "50"> Davinci Resolve](https://www.blackmagicdesign.com/ca/products/davinciresolve/)
+
+**3D Creation Suite**<br>
+[<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Blender_logo_no_text.svg/2000px-Blender_logo_no_text.svg.png" width= "50"> Blender](https://www.blender.org/)
+
+**Animation**<br>
+[<img src="https://d3v4eglovri8yt.cloudfront.net/static/c98cc7236e589bc2/go/img/business_video/home/logo.png" width= "75"> GoAnimate](https://goanimate.com/)
 
