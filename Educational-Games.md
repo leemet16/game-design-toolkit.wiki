@@ -1,10 +1,10 @@
 The video game ecosystem has many ways to play, many genres and within those genres many different games. At one time or another we've been asked to: 
-* Save the princess. 
-* Destroy the castle. 
-* Be the fastest around the track. 
-* Solve the puzzle. 
-* Lead the raiding party. 
-* Grow the garden. 
+* Save the princess
+* Destroy the castle
+* Be the fastest around the track
+* Solve the puzzle
+* Lead the raiding party
+* Grow the garden
 * Defeat the zombies!
 
 This toolkit contains support for creating video games. But, the goal is not to produce these games just for the sake of entertainment. We have a goal - we want you to produce a game that provides educational impact for other students. We're making games for the greater good!
