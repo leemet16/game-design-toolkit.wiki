@@ -33,5 +33,10 @@ The toolkit itself embeds and highlights the many resources available to help yo
 * [Build a rubric](https://github.com/leemet16/game-design-toolkit/wiki/FG-Building-a-Rubric) for your students.
 
 ### References
+Cagiltay, N. E. (2007). Teaching software engineering by means of computer‐game development: Challenges and opportunities. British Journal of Educational Technology, 38(3), 405-415.
 
 Carnegie Mellon University. (2016). What are best practices for designing group projects? Retrieved March 30, 2018, from https://www.cmu.edu/teaching/designteach/teach/instructionalstrategies/groupprojects/design.html
+
+Leutenegger, S., & Edgington, J. (2007, March). A games first approach to teaching introductory programming. In ACM SIGCSE Bulletin (Vol. 39, No. 1, pp. 115-118). ACM.
+
+Thomas, M. K., Ge, X., & Greene, B. A. (2011). Fostering 21st century skill development by engaging students in authentic game design projects in a high school computer programming class. Journal of Educational Computing Research, 44(4), 391-408.
