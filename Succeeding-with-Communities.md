@@ -8,11 +8,5 @@ Creating a video game requires creativity, problem solving, patience, technical 
 
 Game development (and software development in general), becomes more enjoyable as you connect and collaborate with more people. Take time to share ideas, to bring forward problems and challenges, and to help others solve their issues. A community becomes valuable as you both ask for help and as you provide help to others.
 
-## ![Activity](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity-small.png)Get Support! Give Support!
-
-In your [Game Development Journal](https://github.com/leemet16/game-design-toolkit/wiki/Game-Development-Journal), record examples of:
-1. How you used a community to solve a problem.
-2. How you helped someone else from the community solve a problem.
-
 # Reference
 Burke, Q., & Kafai, Y. B. (2014). Decade of game making for learning: From tools to communities. Handbook of digital games, 689-709.
