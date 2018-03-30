@@ -13,9 +13,9 @@ Age is also related to skill level, which is something you should also take into
 * Hard-core gamers (highly skilled)
 * Average gamers (moderately skilled)
 * Casual gamers (basic skill level)
-* Non-gamers (very little skill) 
+* Non-gamers (very little skill)(Dunniway, 2015) 
 
-Younger players usually fall under the category of non-gamers or casual gamers as they possess the least amount of gaming skill and experience. A larger number of older players fall into the categories of average or hard-core gamers as they possess more skill and experience gaming. Not everyone in a particular age group falls into the same category but most children typically fall under the category of “casual gamers” (https://www.linkedin.com/pulse/designing-games-audience-troy-dunniway).
+Younger players usually fall under the category of non-gamers or casual gamers as they possess the least amount of gaming skill and experience. A larger number of older players fall into the categories of average or hard-core gamers as they possess more skill and experience gaming. Not everyone in a particular age group falls into the same category but most children typically fall under the category of “casual gamers” (Dunniway, 2015).
 
 Keep your audience’s skill level in mind as you design your game to ensure it is neither too difficult nor too easy to complete. Your game should be challenging enough to keep players interested but not so challenging that players feel it is impossible. The best way to ensure the difficulty of your game is appropriate is to get feedback from players during the [playtesting](https://github.com/leemet16/game-design-toolkit/wiki/Playtesting:-get-that-feedback!) process.
 
@@ -30,3 +30,4 @@ Even if if you don’t know what types of video games your audience plays or the
 When you’re developing your game, ask yourself which of these elements should be incorporated into your game. Will you include social elements like [role playing](https://en.wikipedia.org/wiki/Role-playing_video_game)? What sort of rewards will players receive for progressing through your game? Will players be competing with other characters or players? Incorporating some of these elements into your game can make your game much more interesting and engaging for your audience.
 
 ### References:
+Dunniway, Troy. “Designing Games for an Audience.” LinkedIn, 15 May 2015, www.linkedin.com/pulse/designing-games-audience-troy-dunniway/.
