@@ -1,7 +1,7 @@
 ![Challenge!!](https://github.com/leemet16/game-design-toolkit/blob/master/images/challenge.png)<br>
 Welcome to the Game Design Toolkit Wiki!
 
-The Game Design Toolkit provides guidance and links to many resources to help [you and your team](https://github.com/leemet16/game-design-toolkit/wiki/Getting-Started#form-your-team) build an [educational video game](Characteristics-of-successful-games).
+The Game Design Toolkit provides guidance and links to many resources to help [you and your team](https://github.com/leemet16/game-design-toolkit/wiki/Getting-Started#form-your-team) build an [educational video game](https://github.com/leemet16/game-design-toolkit/wiki/Educational-Games).
 
 **Your challenge** is to use this Game Design Toolkit to create an [educational video game](https://github.com/leemet16/game-design-toolkit/wiki/Educational-Games) for elementary school kids; they'll be your game-players. You will need to get to know the teacher, the students, and a portion of their curriculum.
 
