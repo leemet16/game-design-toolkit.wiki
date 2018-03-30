@@ -1,4 +1,4 @@
-# Free Resources
+
 In addition to tools, we also need resources. You can't build a house without lumber - and you can't build a game without sounds and images! And there are many images and sounds available that we can reuse - and they're free!
 
 # Images
