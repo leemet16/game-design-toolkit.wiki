@@ -3,7 +3,7 @@ Your game doesn’t necessarily need to have narration and/or dialogue to tell i
 You do not need to use both elements at the same time. You may choose to use only one or the other. Regardless of whether you choose to use just one or both, narration and/or dialogue can be used to help explain background stories, [characters](https://github.com/leemet16/game-design-toolkit/wiki/Character-Design), setting, and key plot points. Dialogue can be especially useful when creating an [emergent storyline](https://github.com/leemet16/game-design-toolkit/wiki/Traditional-and-Emergent-Storylines) as you can use dialogue choices to determine how players progress through the game.
 
 ![](https://github.com/leemet16/game-design-toolkit/blob/master/images/narration.jpg)
-Image source: http://nerdsworthacademy.com/2012/02/08/bastion-never-has-a-landless-game-been-so-solid/
+Image Source: [Nerdsworth Academy](http://nerdsworthacademy.com/2012/02/08/bastion-never-has-a-landless-game-been-so-solid/) 
 
 If you’re considering adding narration and/or dialogue to your game, watch the following videos for more information: 
 
