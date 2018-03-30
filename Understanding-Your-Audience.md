@@ -1,4 +1,4 @@
-Answering some basic questions about your [audience]((https://www.linkedin.com/pulse/designing-games-audience-troy-dunniway)) and keeping them in mind throughout the game development process will help you develop a game that not only appeals to players’ interests but also keeps them engaged. This is crucial since your audience is ultimately the people who will determine whether or not your game is successful.
+Answering some basic questions about your [audience](https://www.linkedin.com/pulse/designing-games-audience-troy-dunniway) and keeping them in mind throughout the game development process will help you develop a game that not only appeals to players’ interests but also keeps them engaged. This is crucial since your audience is ultimately the people who will determine whether or not your game is successful.
 
 # Age
 Imagine you are developing two games: one for six year olds and another for twelve year olds. How different would these games look? 
