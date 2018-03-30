@@ -15,4 +15,4 @@ Keep in mind that the appearance, actions, and goals of your characters should n
 
 You may find that you do not need to answer all of the above questions. Depending on the capabilities of the the [game development tool](https://github.com/leemet16/game-design-toolkit/wiki/Development-Tools) you are using, you may have very little control over how you design your characters. Alternatively, you may prefer to have very simple characters. This is fine as long as your characters make sense and are generally fun to look at and play. Players will still be engaged if you characters accomplish these things (https://www.gamedesigning.org/learn/character-design/).
 
-(include images of popular video game characters)
+### References
