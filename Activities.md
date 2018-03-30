@@ -9,7 +9,7 @@ Here are the activities that you've been asked to complete in building your game
 
 ### Ideas
 * [Fork the Toolkit!](https://github.com/leemet16/game-design-toolkit/wiki/Managing-your-project#fork-the-toolkit)
-* [Create your Kanban board!](https://github.com/leemet16/game-design-toolkit/wiki/Managing-Your-Project#create-your-kanban-board)
+* [Create Your Kanban Board!](https://github.com/leemet16/game-design-toolkit/wiki/Managing-Your-Project#create-your-kanban-board)
 * [Identify Action, Activities, and Information!](https://github.com/leemet16/game-design-toolkit/wiki/Focusing-the-Purpose-of-Your-Game#identify-action-activities-and-information)
 * [Describe Your Audience!](https://github.com/leemet16/game-design-toolkit/wiki/Designing-for-Your-Audience#describe-your-audience) 
 * [Create a Story!](https://github.com/leemet16/game-design-toolkit/wiki/Storytelling-Principles#create-a-story)
@@ -17,7 +17,7 @@ Here are the activities that you've been asked to complete in building your game
 * [Generate Game Ideas!](https://github.com/leemet16/game-design-toolkit/wiki/Ideas#generate-game-ideas)
 
 ### Plan & Prototype
-* [Develop your Storyboard!](https://github.com/leemet16/game-design-toolkit/wiki/Storyboarding-and-Prototyping#develop-your-storyboard)
+* [Develop Your Storyboard!](https://github.com/leemet16/game-design-toolkit/wiki/Storyboarding-and-Prototyping#develop-your-storyboard)
 * [Pick a Development Tool!](https://github.com/leemet16/game-design-toolkit/wiki/Development-Tools#pick-a-development-tool)
 * [Find Sounds!](https://github.com/leemet16/game-design-toolkit/wiki/Audio-Considerations#find-sounds)
 * [Find Visuals!](https://github.com/leemet16/game-design-toolkit/wiki/Visual-Considerations#find-visuals)
