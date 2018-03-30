@@ -1,4 +1,4 @@
-In order to develop your game, you will need [assets](http://conceptdevelopmentbendavis.blogspot.ca/2009/02/what-are-game-assets.html) (e.g. images, sounds, etc.). This page lists a number of free resources where you can find these assets as well as free tools you can use to manipulate or develop your own assets. When downloading assets, always consider [copyright issues](Copyright-Issues).
+In order to develop your game, you will need [assets](http://conceptdevelopmentbendavis.blogspot.ca/2009/02/what-are-game-assets.html) (e.g. images, sounds, etc.). This page lists a number of free resources where you can find assets, as well as free tools you can use to manipulate or develop your own assets. When downloading assets, always consider [copyright issues](Copyright-Issues).
 
 In addition to the resources below, [this website](https://e-learning.zeef.com/tracy.parish) offers a number of additional free resources. 
 
