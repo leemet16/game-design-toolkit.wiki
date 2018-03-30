@@ -13,7 +13,7 @@ Game development is a social experience. [Communities](Succeeding-with-Communiti
 
 ### ![Activity](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity-small.png)Get Support! Give Support!
 
-In your [Game Development Journal](https://github.com/leemet16/game-design-toolkit/wiki/Game-Development-Journal), record examples of:
+During your game creation efforts, record your community experiences. In your [Game Development Journal](https://github.com/leemet16/game-design-toolkit/wiki/Game-Development-Journal), record examples of:
 1. How you used a community to solve a problem.
 2. How you helped someone else from the community solve a problem.
 
