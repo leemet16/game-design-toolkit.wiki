@@ -13,6 +13,7 @@ Here are the activities that you've been asked to complete in building your game
 * [Identify Action, Activities, and Information!](https://github.com/leemet16/game-design-toolkit/wiki/Focusing-the-Purpose-of-Your-Game#identify-action-activities-and-information)
 * [Describe Your Audience!](https://github.com/leemet16/game-design-toolkit/wiki/Understanding-Your-Audience#describe-your-audience) 
 * [Create a Story!](https://github.com/leemet16/game-design-toolkit/wiki/Storytelling-Principles#create-a-story)
+* [Game Reflection!](https://github.com/leemet16/game-design-toolkit/wiki/Tips-for-Successful-Games#game-reflection)
 * [Generate Game Ideas!](https://github.com/leemet16/game-design-toolkit/wiki/Plan-&-Prototype#create-a-prototype)
 
 ### Plan & Prototype
