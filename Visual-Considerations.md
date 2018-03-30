@@ -14,7 +14,7 @@ There's a lot to consider when it comes to creating a good user interface (UI). 
 " target="_blank"><img src="http://img.youtube.com/vi/mPD5dUBFsps/0.jpg" 
 alt="Video Image" width="340" height="280" border="10" /></a>
 
-Great, so we know that UX and UI are important, but how do we do this >>**do what? - H**<< ? Watch the video series below to learn more.
+Great, so we know that UX and UI are important, but how do we actually go about creating a good UX and UI? Watch the video series below to learn more.
 
 **Introduction - UI/UX Best Practices for Game Developers** ~0:40
 
