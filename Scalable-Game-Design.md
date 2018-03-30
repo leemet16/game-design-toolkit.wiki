@@ -1,6 +1,7 @@
 
 
 ![Scalable Game Design](https://github.com/leemet16/game-design-toolkit/blob/master/images/scalable-game-design.png)
+
 Fig 1. Repenning, A. (2012). Programming goes back to school. Communications of the ACM, 55(5), 38-40.
 
 
