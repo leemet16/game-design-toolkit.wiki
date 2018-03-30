@@ -25,9 +25,9 @@ The toolkit itself embeds and highlights the many resources available to help yo
 ### Additional Guidance
 * As a facilitator it is critical that you learn about [GitHub](FG-GitHub). 
 * [Your students should manage their game's source code via GitHub](Fork-This!). They should then post details on how to access the executable game file.
-* Dig deeper into [Game Design and Programming](FG-Game-Design-and-Programming)
+* Dig deeper into [Game Design and Programming](FG-Game-Design-and-Programming).
 
 ## Assessment Guidelines
-* Use the [Game Development Journal](https://github.com/leemet16/game-design-toolkit/wiki/Game-Development-Journal) as an ongoing assessment
-* Assess the various [activities](Activities) throughout the Game Development Toolkit
-* [Build a rubric](https://github.com/leemet16/game-design-toolkit/wiki/FG-Building-a-Rubric) for your students
+* Use the [Game Development Journal](https://github.com/leemet16/game-design-toolkit/wiki/Game-Development-Journal) as an ongoing assessment.
+* Assess the various [activities](Activities) throughout the Game Development Toolkit.
+* [Build a rubric](https://github.com/leemet16/game-design-toolkit/wiki/FG-Building-a-Rubric) for your students.
