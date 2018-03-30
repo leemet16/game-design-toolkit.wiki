@@ -13,7 +13,7 @@ Creating a game is fun but there are many challenges - team collaboration being 
 This is a key activity for your project. You will need to be able to collaborate, manage your work, store your work items, and share with your teacher.
 
 ## Kanban
-One tool that can help you answer these questions is a  Kanban board. A Kanban board, at its simplest, is a board with cards. The cards represent the work to be completed. You move cards from left to right on the board - moving from **To Do**, **Doing**, and then **Done**. You can use software tools like [Trello](https://trello.com) or [Github](https://github.com) to create and manage your Kanban board, or you can use some painters tape and sticky notes to make a board on a wall.
+One tool that can help you coordinate and manage work is a  Kanban board. A Kanban board, at its simplest, is a board with cards. The cards represent the work to be completed. You move cards from left to right on the board - moving from **To Do**, **Doing**, and then **Done**. You can use software tools like [Trello](https://trello.com) or [Github](https://github.com) to create and manage your Kanban board, or you can use some painters tape and sticky notes to make a board on a wall.
 
 ![Simple Kanban board](https://github.com/leemet16/game-design-toolkit/blob/master/images/kanban-sample.png)
 
