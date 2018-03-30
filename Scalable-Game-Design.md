@@ -1,3 +1,5 @@
+There are many [Development Tools](https://github.com/leemet16/game-design-toolkit/wiki/Development-Tools) available to create video games. Options we've highlighted in the Game Design Toolkit include [ARIS](https://github.com/leemet16/game-design-toolkit/wiki/ARIS), [Kodu](https://github.com/leemet16/game-design-toolkit/wiki/Kodu-Game-Lab), [GameMaker Studio](https://github.com/leemet16/game-design-toolkit/wiki/GameMaker-Studio), and [Scratch](https://github.com/leemet16/game-design-toolkit/wiki/Scratch). These options provide a range of capabilities and skill requirements. As a facilitator, you will need to be aware of the characteristics of these tools. For instance, a team that is new to programming and computational thinking may find that GameMaker Studio is overwhelming and may find more success with Scratch. Whereas, a team that has some background and experience in programming and computational thinking may find that Scratch is uninteresting and crave a bigger challenge.
+
 
 
 ![Scalable Game Design](https://github.com/leemet16/game-design-toolkit/blob/master/images/scalable-game-design.png)
@@ -13,4 +15,3 @@ Repenning, A., & Ioannidou, A. (2008, March). Broadening participation through s
 Repenning, A., Webb, D., & Ioannidou, A. (2010, March). Scalable game design and the development of a checklist for getting computational thinking into public schools. In Proceedings of the 41st ACM technical symposium on Computer science education (pp. 265-269). ACM.
 
 Repenning, A. (2012). Programming goes back to school. Communications of the ACM, 55(5), 38-40.
-
