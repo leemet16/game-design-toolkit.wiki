@@ -1,4 +1,4 @@
-Creating a game is fun but there are many challenges - team collaboration being one of the biggest ones! For instance, can everyone answer the following questions:
+Creating a game is fun but there are many challenges - team collaboration being one of the biggest ones! For instance, can everyone on the team answer the following questions (and would they all have the same answers)?
 * What work needs to be done and for when? 
 * What is being worked on? 
 * What is finished?
