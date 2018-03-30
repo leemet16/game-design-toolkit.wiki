@@ -4,12 +4,11 @@ The first step to designing for your audience is understanding who they are and 
 * Are they experienced or novice gamers?
 * What motivates them to play games?
 
-Click [here](https://github.com/leemet16/game-design-toolkit/wiki/Understanding-Your-Audience) to learn how the answers to these questions can affect the game design process.
-
 ## ![Activity](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity-small.png)Describe Your Audience!
-Who will be your audience for your video game?
 
-Write out a detailed description that includes age, skill level, and what types of video games they play (or what types of video games you think they play or would play based on their age and skill level). Remember to refer to this description often throughout the game development process so that your game is both engaging and appropriate for your audience.
+First, determine [who will be your audience for your video game](https://github.com/leemet16/game-design-toolkit/wiki/Understanding-Your-Audience).
+
+And then, in your [Game Development Journal](Game-Development-Journal) write out a detailed description that includes age, skill level, and what types of video games they play (or what types of video games you think they play or would play based on their age and skill level). Remember to refer to this description often throughout the game development process so that your game is both engaging and appropriate for your audience.
 
 # Creating User Friendly Design
 Once you actually begin developing your game, make sure you keep user friendliness at the forefront of your design. The instructions and goals of your game should be clear so that players understand exactly how to play the game. This will also give them a sense of purpose and motivation to complete it (reference). 
@@ -18,4 +17,3 @@ The actual game play and layout of the game should be fairly straightforward and
 
 # Testing Your Game
 Another way to keep your audience in mind as you’re developing your game is by including them in the game development process. This can be done by [playtesting](https://github.com/leemet16/game-design-toolkit/wiki/Playtesting:-get-that-feedback!) the game with actual players and gathering their feedback. Make sure to do this throughout the game development process so that you can address player concerns and take their suggestions into consideration.
-
