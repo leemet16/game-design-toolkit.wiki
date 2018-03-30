@@ -6,7 +6,7 @@ The first step in creating your game is coming up with the idea for your [game](
 * [Brainstorming Game Ideas with Adriel Wallick](https://youtu.be/dFZBAmB51VY)
 * [Game Design Brainstorming Challenge](https://youtu.be/2TmKmPHcxnk)
 * [A Cool Way to Come Up with Unique Game Ideas](https://youtu.be/JNsPHg5ydMQ)
-* [How to brainstorm in groups](https://youtu.be/aPnTPK0c53w)
+* [How to Brainstorm in Groups](https://youtu.be/aPnTPK0c53w)
 * [Brainstorming](https://youtu.be/AxslhhkNj0s)
 
 These videos highlight creativity, the many influences that shape game design and the importance of teamwork:
