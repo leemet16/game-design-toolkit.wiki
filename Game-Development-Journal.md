@@ -5,7 +5,7 @@ A Game Development Journal contains your reflections on your journey in building
 ![Journal options](https://github.com/leemet16/game-design-toolkit/blob/master/images/ian-schneider-59335-unsplash.jpg)<br>
 [Photo by Ian Schneider on Unsplash](https://unsplash.com/photos/8COAUK8ckv8)
 
-## ![Activity](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity-small.png)Create your First Journal Entry!
+## ![Activity](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity-small.png)Create Your First Journal Entry!
 
 Keep a journal of your game development efforts! Every day that you work on the project, create a short, reflective entry in your Game Development Journal.
 
