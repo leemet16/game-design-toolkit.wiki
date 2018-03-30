@@ -16,11 +16,3 @@ What do you need to do to get started?
 Check out the [GitHub youTube channel](https://www.youtube.com/channel/UC7c3Kb6jYCRj4JOHHZTxKsQ) for more info about GitHub. In particular, here are some initial videos to help you on your way:
 * [Intro to GitHub](https://youtu.be/w3jLJU7DT5E)
 * [How we build software](https://youtu.be/afvT1c1ii0c)
-
-## ![Activity](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity-small.png)Fork the Toolkit!
-
-[Fork this Game Design Toolkit](https://help.github.com/articles/fork-a-repo/) and make it your own! Once forked you will be able to easily:
-* Create a [Kanban board](Managing-your-project) to manage the team's work
-* Keep track of requests and issues
-* Add, Drop, or Edit pages in this wiki
-* Store code, images, sounds, etc. 
