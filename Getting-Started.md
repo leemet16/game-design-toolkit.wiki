@@ -6,10 +6,10 @@ In building your game, we encourage you to follow the [Play-Centric Design proce
 
 The **user** (aka your **game-player**), is the key to all of these efforts. You are building a game for them and you'll want to focus on them and involve them throughout the game creation effort. To succeed, your efforts should proceed in an [iterative](https://github.com/leemet16/game-design-toolkit/wiki/Play-Centric-Design#iterative) effort: take small steps, validate, and adjust as necessary. Along the way, you can adjust your goals for player experience, create and use [prototypes](Storyboarding,-prototyping,-mockups), and conduct playtesting sessions. 
 
-This Game Design Toolkit contains many pages to guide you through the design and development of your game. Throughout the guide there are activities that you should complete before continuing on.
+This Game Design Toolkit contains many pages to guide you through the design and development of your game. Throughout the guide there are activities that you should complete.
 
 ## Support
-Game development is a social experience. [Communities](Succeeding-with-Communities) can help you understand feedback, challenges, and alternate approaches to overcoming game issues (regarding story, development, mechanics, etc.).
+Game development is a social experience. [Communities](Succeeding-with-Communities) can help you understand feedback, overcome challenges, and become aware of alternate game creation approaches (regarding story, development, mechanics, etc.).
 
 ### ![Activity](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity-small.png)Get Support! Give Support!
 
