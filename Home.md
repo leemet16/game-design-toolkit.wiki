@@ -10,4 +10,5 @@ If you are a teacher, we encourage you to visit the [Facilitator Guide](https://
 ### Get Involved
 If you have any suggestions for this toolkit or notice any problems, please create an [Issue](https://github.com/leemet16/game-design-toolkit/issues)
 
+### Get Started
 To get started, click on the...you guessed it!...[Getting Started](Getting-Started) link on the ![Navigation](https://github.com/leemet16/game-design-toolkit/blob/master/images/navigation.png)sidebar on the right of your screen. You can always come back to this page by clicking the [Home](https://github.com/leemet16/game-design-toolkit/wiki) link.
