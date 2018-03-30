@@ -1,6 +1,6 @@
-Reflection is an important learning technique. Reflecting on our efforts, progress, collaborations, successes and challenges helps us to grow, understand and improve.
+Reflection is an important learning technique. Reflecting on our efforts, progress, collaborations, successes, and challenges helps us to grow, understand, and improve.
 
-A Game Development Journal contains your reflections on your journey in building a video game. A Game Development Journal could be a series of [Tweets](https://twitter.com), [Instagrams](https://www.instagram.com), [Gists](https://gist.github.com/), or entries in a [paper journal](https://www.fastcompany.com/3059321/how-to-buy-a-paper-notebook-that-brings-you-joy). 
+A Game Development Journal contains your reflections on your journey to building a video game. A Game Development Journal could be a series of [Tweets](https://twitter.com), [Instagrams](https://www.instagram.com), [Gists](https://gist.github.com/), or entries in a [paper journal](https://www.fastcompany.com/3059321/how-to-buy-a-paper-notebook-that-brings-you-joy). 
 
 ![Journal options](https://github.com/leemet16/game-design-toolkit/blob/master/images/ian-schneider-59335-unsplash.jpg)<br>
 Image Source: [Ian Schneider on Unsplash](https://unsplash.com/photos/8COAUK8ckv8)
@@ -9,10 +9,7 @@ Image Source: [Ian Schneider on Unsplash](https://unsplash.com/photos/8COAUK8ckv
 
 Keep a journal of your game development efforts! Every day that you work on the project, create a short, reflective entry in your Game Development Journal.
 
-
-
-
-# References
+### References
 
 Dunlap, J. C. (2005). Changes in Students' Use of Lifelong Learning Skills During a Problem‐based Learning Project. Performance Improvement Quarterly, 18(1), 5-33.
 
