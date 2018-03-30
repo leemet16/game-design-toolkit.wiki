@@ -3,6 +3,14 @@ Creating a game is fun but there are many challenges - team collaboration being 
 * What is being worked on? 
 * What is finished?
 
+## ![Activity](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity-small.png)Fork the Toolkit!
+
+[Fork this Game Design Toolkit](https://help.github.com/articles/fork-a-repo/) and make it your own! Once forked you will be able to easily:
+* Keep track of requests and issues
+* Add, Drop, or Edit pages in this wiki
+* Store code, images, sounds, etc. 
+
+## Kanban
 One tool that can help you answer these questions is a  Kanban board. A Kanban board, at its simplest, is a board with cards. The cards represent the work to be completed. You move cards from left to right on the board - moving from **To Do**, **Doing**, and then **Done**. You can use software tools like [Trello](https://trello.com) or [Github](https://github.com) to create and manage your Kanban board, or you can use some painters tape and sticky notes to make a board on a wall.
 
 ![Simple Kanban board](https://github.com/leemet16/game-design-toolkit/blob/master/images/kanban-sample.png)
