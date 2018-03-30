@@ -1,11 +1,11 @@
 # Overview
-[ARIS](https://fielddaylab.org/make/aris/) is a free [development tool](Development-Tools)! And - it is a tool to that you can use to make [Augmented Reality](https://www.edsurge.com/news/2015-11-02-how-to-transform-your-classroom-with-augmented-reality) games for iOS (iPhones and iPads). 
+[ARIS](https://fielddaylab.org/make/aris/) is a free [development tool](Development-Tools)! And - it is a tool to that you can use to make [augmented reality](https://www.edsurge.com/news/2015-11-02-how-to-transform-your-classroom-with-augmented-reality) games for iOS (iPhones and iPads). 
 
-Going down this path for creating a game is pretty exciting. The world is still new to the idea of Augmented Reality. So if you are up for exploring new approaches in learning and technology - this might be the path for you and your team. Augmented reality could help add a gaming dimension to:
-* Field trips
-* Scavenger hunts
-* Interactive textbooks
-* Physical materials (cards, worksheets, etc.)
+Going down this path for creating a game is pretty exciting. The world is still new to the idea of augmented reality. So if you are up for exploring new approaches in learning and technology, this might be the path for you and your team. Augmented reality could help add a gaming dimension to:
+* field trips;
+* scavenger hunts;
+* interactive textbooks; and
+* physical materials (cards, worksheets, etc.)
  
 Along with the excitement and potential of such approaches, also keep in mind that the games created are **only** playable on Apple mobile devices.  
 
@@ -19,7 +19,7 @@ There are some additional Game Recipes and Tutorials to help you learn to work w
 * [Making geology games with ARIS](https://www.youtube.com/watch?v=huKc2xS0UBI)
 
 
-There's also an [active online community](https://fielddaylab.wisc.edu/forums/viewforum.php?f=1) where you can connect with other ARIS enthusiasts and share, learn and debug.
+There's also an [active online community](https://fielddaylab.wisc.edu/forums/viewforum.php?f=1) where you can connect with other ARIS enthusiasts and share, learn, and debug.
 
 # Sample Games
 * [ARIS Games in PE](https://youtu.be/9SIkamwfjYk)
@@ -28,4 +28,4 @@ There's also an [active online community](https://fielddaylab.wisc.edu/forums/vi
 * [Educational Augmented Reality for Kids!](https://www.youtube.com/watch?v=YeZZFoZYXLw)
 
 # Beyond ARIS
-If you're excited by AR and want to dig deeper, check out other toolkits such as [ARKit](https://developer.apple.com/videos/play/wwdc2017/602/) or [Vuforia](https://www.vuforia.com).
+If you're excited about augmented reality and want to dig deeper, check out other toolkits such as [ARKit](https://developer.apple.com/videos/play/wwdc2017/602/) or [Vuforia](https://www.vuforia.com).
