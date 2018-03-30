@@ -5,9 +5,9 @@ Creating a game is fun but there are many challenges - team collaboration being 
 
 ## ![Activity](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity-small.png)Fork the Toolkit!
 
-[Fork this Game Design Toolkit](https://help.github.com/articles/fork-a-repo/) and make it your own! Once forked you will be able to easily:
+[Fork this Game Design Toolkit](https://help.github.com/articles/fork-a-repo/) and make it your own! Once forked you will be able to easily do the following:
 * Keep track of requests and issues
-* Add, Drop, or Edit pages in this wiki
+* Add, drop, or edit pages in this wiki
 * Store code, images, sounds, etc. 
 
 This is a key activity for your project. You will need to be able to collaborate, manage your work, store your work items, and share with your teacher.
