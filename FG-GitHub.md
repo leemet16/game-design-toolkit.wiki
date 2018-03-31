@@ -20,6 +20,8 @@ The original contributors to this toolkit will continue to make updates to this 
 ### References
 Feliciano, J., Storey, M. A., & Zagalsky, A. (2016, May). Student experiences using GitHub in software engineering courses: a case study. In Proceedings of the 38th International Conference on Software Engineering Companion (pp. 422-431). ACM.
 
+Forte, A., & Bruckman, A. (2007, October). Constructing text:: Wiki as a toolkit for (collaborative?) learning. In Proceedings of the 2007 international symposium on Wikis (pp. 31-42). ACM.
+
 Gunnarsson, S., Larsson, P., Mansson, S., Martensson, E., & Sönnerup, J. (2017, June). Enhancing Student Engagement Using GitHub as an Educational Tool. In Lunds universitets pedagogiska utvecklingskonferens 2017Lunds universitets pedagogiska utvecklingskonferens 2017. AHU, Lunds universitet.
 
 Zagalsky, A., Feliciano, J., Storey, M. A., Zhao, Y., & Wang, W. (2015, February). The emergence of github as a collaborative platform for education. In Proceedings of the 18th ACM Conference on Computer Supported Cooperative Work & Social Computing (pp. 1906-1917). ACM.
