@@ -40,3 +40,5 @@ Carnegie Mellon University. (2016). What are best practices for designing group 
 Leutenegger, S., & Edgington, J. (2007, March). A games first approach to teaching introductory programming. In ACM SIGCSE Bulletin (Vol. 39, No. 1, pp. 115-118). ACM.
 
 Thomas, M. K., Ge, X., & Greene, B. A. (2011). Fostering 21st century skill development by engaging students in authentic game design projects in a high school computer programming class. Journal of Educational Computing Research, 44(4), 391-408.
+
+Vygotsky, L. S. (1978). Mind in society: The development of higher mental process.
