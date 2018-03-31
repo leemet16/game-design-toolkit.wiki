@@ -12,7 +12,7 @@ If you are, however, considering incorporating storytelling elements into your g
 Once you have finished reading through the above pages you will have a better idea of what decisions you have to make when creating a story for your video game. If you have decided that you want to create a story for your game, complete the following activity (**you do not need to complete this activity if you do not want your game to have a story**):
 
 ## ![Activity](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity-small.png)Create a Story!
-In order to start creating your own story for your video game, answer the following questions (remember to keep your answers brief as too much detail may limit you):
+In order to start creating your own story, write the answers to the following questions in your [Game Development Journal](https://github.com/leemet16/game-design-toolkit/wiki/Game-Development-Journal) (remember to keep your answers brief as too much detail may limit you):
 * What is your story?
 * Where will the story take place?
 * Who are the characters?
@@ -22,7 +22,7 @@ In order to start creating your own story for your video game, answer the follow
 
 These questions are designed to help you start thinking about elements of your story and storytelling process. Keep in mind that your answers may change as you actually start designing your game. 
 
-When you are ready, you can use some of these answers to complete the [Game Design Canvas](https://github.com/leemet16/game-design-toolkit/wiki/Ideas#generate-game-ideas).
+You can use some of these answers to complete the [Game Design Canvas](https://github.com/leemet16/game-design-toolkit/wiki/Ideas#generate-game-ideas) and to help you during the [storyboarding](https://github.com/leemet16/game-design-toolkit/wiki/Storyboarding-and-Prototyping#storyboarding) process.
 
 ## References
 Mullich, D. (2014, June 09). LAFS Game Design 1 - Dramatic Elements. Retrieved March 29, 2018, from https://www.slideshare.net/dmullich/gd1-session-4
