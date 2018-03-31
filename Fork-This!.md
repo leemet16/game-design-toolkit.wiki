@@ -25,4 +25,6 @@ Forte, A., & Bruckman, A. (2007, October). Constructing text:: Wiki as a toolkit
 
 Gunnarsson, S., Larsson, P., Mansson, S., Martensson, E., & Sönnerup, J. (2017, June). Enhancing Student Engagement Using GitHub as an Educational Tool. In Lunds universitets pedagogiska utvecklingskonferens 2017Lunds universitets pedagogiska utvecklingskonferens 2017. AHU, Lunds universitet.
 
+Hu, Q., & Johnston, E. (2012). Using a wiki-based course design to create a student-centered learning environment: Strategies and lessons. Journal of Public Affairs Education, 493-512.
+
 Zagalsky, A., Feliciano, J., Storey, M. A., Zhao, Y., & Wang, W. (2015, February). The emergence of github as a collaborative platform for education. In Proceedings of the 18th ACM Conference on Computer Supported Cooperative Work & Social Computing (pp. 1906-1917). ACM.
