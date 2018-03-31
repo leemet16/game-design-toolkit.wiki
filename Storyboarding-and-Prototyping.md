@@ -1,14 +1,14 @@
 After you have settled on an idea for the game, follow these steps to bring your game design to life:
 
 
-1. Create **storyboards** (see below) of your game world, the main characters, and the action (if your game has a story).
+1. Create **storyboards** (see below) of your game world, the main [characters](https://github.com/leemet16/game-design-toolkit/wiki/Character-Design), and the action (if your game has a story).
 >>**I included a note here and below indicating that it is not absolutely necessary for the game to have a story - H**<<
 
-1. List the details of your game and take into consideration everything about the game's “**universe.**”
+1. List the details of your game and take into consideration everything about the game's [setting](https://github.com/leemet16/game-design-toolkit/wiki/Setting).
 
-1. Put these concepts all together into a design document, which should resemble something like a movie script that contains everything about your game.
+1. Put these concepts all together into a [Game Design Canvas](https://github.com/leemet16/game-design-toolkit/wiki/Game-Design-Canvas).
 
-1. Use your design document (storyboard plus game details) to create your prototype.
+1. Use your [Game Design Canvas](https://github.com/leemet16/game-design-toolkit/wiki/Game-Design-Canvas) (along with supporting materials such as your storyboard) to create your prototype.
 
 ## Storyboarding
 
