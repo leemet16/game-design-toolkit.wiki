@@ -21,3 +21,15 @@ The [MDA](https://github.com/leemet16/game-design-toolkit/wiki/The-MDA-Framework
 This toolkit will embrace modern software development approaches such as [Lean](https://en.wikipedia.org/wiki/Lean_software_development) and [Agile](https://en.wikipedia.org/wiki/Agile_software_development) that are collaborative, team-based, [iterative](https://github.com/leemet16/game-design-toolkit/wiki/Play-Centric-Design#iterative), incremental, feedback driven, flexible, and focused on delivering value, all while executing at a sustainable pace. Students can follow these approaches by using paper prototypes, storyboards, and software mock-ups when planning a project. They can then [playtest](https://github.com/leemet16/game-design-toolkit/wiki/Playtesting:-Get-that-Feedback!) and revise their project over time before committing to a final design. This [iterative](https://github.com/leemet16/game-design-toolkit/wiki/Play-Centric-Design#iterative) process allows students to rework their concepts and develop them into sophisticated final products (Fullerton, 2006, p.39).
 
 ### References:
+
+Blake, B., & Pope, T. (2008). Blake, B., & Pope, T. Developmental psychology: Incorporating Piaget’s and Vygotsky’s theories in classrooms. Journal of Cross-Disciplinary Perspectives in Education, 1(1), 59-67.
+
+Fullerton, T. (2006). Play-centric games education. Computer, 39(6), 36-42.
+
+Fullerton, T. (2014). Game design workshop: a playcentric approach to creating innovative games. CRC press.
+
+Papert, S. (1988). A critique of technocentrism in thinking about the school of the future. In Children in the Information Age (pp. 3-18).
+
+Repenning, A., & Ioannidou, A. (2008, March). Broadening participation through scalable game design. In ACM SIGCSE Bulletin (Vol. 40, No. 1, pp. 305-309). ACM.
+
+Shayer, M. (2003). Not just Piaget; not just Vygotsky, and certainly not Vygotsky as alternative to Piaget. Learning and instruction, 13(5), 465-485.
