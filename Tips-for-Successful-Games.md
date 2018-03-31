@@ -1,20 +1,20 @@
 Successful games are fun and engaging, but what does it mean to be fun and engaging?
 
-Think about what to list as the "fun factors" in your [Gameplay Design Canvas](https://github.com/leemet16/game-design-toolkit/wiki/Game-Design-Canvas) bearing the following in mind:
+Think about what to list as the "fun factors" in your [Gameplay Design Canvas](https://github.com/leemet16/game-design-toolkit/wiki/Game-Design-Canvas) while bearing the following in mind:
 
 1. Encourage players to keep going by rewarding both small and big accomplishments.
-2. Make it **social**: Give players the opportunity to share their accomplishments, so you add significance to their achievements.
-3. Make it **challenging**, but not _frustrating_: Games that are too easy are boring, but those too difficult are frustrating.
-4. Make the game **make sense**: Every effect should have a direct cause. Players should understand why they won or why they lost. 
+2. Make it **social**: Give players the opportunity to share their accomplishments as this adds significance to their achievements.
+3. Make it **challenging** but not _frustrating_: Games that are too easy are boring but those that are too difficult are frustrating.
+4. Ensure the game **makes sense**: Every effect should have a direct cause. Players should understand why they won or why they lost. 
 5. Feedback: Tell the players what they did wrong or what they could have improved.
-6. Know your target audience - in this case, elementary students.
-7. Diverse team: games are most engaging when multiple perspectives are used to contribute to the game. Make sure every team member gets involved.
+6. Know your target audience (in this case, elementary school students).
+7. Diverse teams: Games are most engaging when multiple perspectives are used to contribute to the game. Make sure every team member gets involved.
 
-Watch this video to understand [how to use emotion to create engaging games](https://www.youtube.com/watch?v=EEmNRRRqgNc)
+Watch this video to understand [how to use emotion to create engaging games](https://www.youtube.com/watch?v=EEmNRRRqgNc).
 
-For more examples and tips about good game design, check out the [Good Game Design playlist](https://www.youtube.com/playlist?list=PLrSZDOvRCmRBLuY5_DPZ0xqdMonjbNjZ_)
+For more examples and tips about good game design, check out the [Good Game Design playlist](https://www.youtube.com/playlist?list=PLrSZDOvRCmRBLuY5_DPZ0xqdMonjbNjZ_).
 
 ## ![Activity](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity-small.png)Game Reflection!
 In your [Game Development Journal](https://github.com/leemet16/game-design-toolkit/wiki/Game-Development-Journal), write an entry about the characteristics of your favourite games.
 
-### References:
+### References
