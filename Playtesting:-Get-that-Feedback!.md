@@ -5,8 +5,9 @@ Here's some background on the value and process of playtesting: Watch this video
 
 
 ![Feedback](https://github.com/leemet16/game-design-toolkit/blob/master/images//game-survey.jpeg.jpg)
+Image Source: ???
 
-GET FEEDBACK EARLY AND OFTEN
+## Get Feedback Early and Often
 
 Explore multiple ways to obtain feedback from playtesting:
 * [Questionnaires](https://www.schellgames.com/blog/insights/the-definitive-guide-to-playtest-questions) 
@@ -26,6 +27,10 @@ Playtesting is a critical step that all game developers must incorporate in thei
 Start your playtesting cycle and get feedback (you choose the method by which you get that feedback) from at least 5 players within your targetted audience.
 
 ### References
+Fullerton, T. (2006). Play-centric games education. Computer, 39(6), 36-42.
+
+Fullerton, T. (2014). Game design workshop: a playcentric approach to creating innovative games. CRC press.
+
 Laurie, L. (2014, October 24). How to Playtest – Part 1 "Set the Stage". Retrieved March 25, 2018, from http://www.leagueofgamemakers.com/how-to-playtest-part-1-set-the-stage/
 
 Mullich, D. (2014, June 23). LAFS Game Design 8 - Playtesting. Retrieved March 29, 2018, from https://www.slideshare.net/dmullich/lafs-game-design-8-playtesting
