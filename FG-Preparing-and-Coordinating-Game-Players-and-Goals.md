@@ -14,4 +14,8 @@ You will also want to assist the game-players' teacher as follows:
 * Ensure game-players are exposed to and part of playtesting, prototyping, iterating, and design thinking efforts (these are critical ideas to expose all learners to and lays a foundation for their future efforts to design and create)
 
 # References
-<< add pointers to materials about educational game play and multi-literacy? educational value of games
+Banville, Lee. “Research Shows Games Have Significant Impact on Student Performance.” Games and Learning, 1 Oct. 2013, www.gamesandlearning.org/2013/10/01/research-shows-games-have-significant-impact-on-student-performance/.
+
+Cortez, M. B. (2016, September 26). 3 Ways Video Games Can Help Students Thrive. Retrieved March 30, 2018, from https://edtechmagazine.com/k12/article/2016/09/3-ways-video-games-can-help-students-thrive
+
+Dondlinger, M. J. (2007). Educational video game design: A review of the literature. Journal of applied educational technology, 4(1), 21-31.
