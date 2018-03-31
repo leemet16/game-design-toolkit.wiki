@@ -8,11 +8,9 @@ After you have settled on an idea for the game, follow these steps to bring your
 
 ## Storyboarding
 
-If you have decided to include a story in your game, then you can start the storyboarding process. Begin with the designs of the characters and then sketch some sample "frames" that depict the situation for all the major plot points. You can refer back to your [Game Development Journal](https://github.com/leemet16/game-design-toolkit/wiki/Game-Development-Journal) to see what details  you wrote down when you [created your story](https://github.com/leemet16/game-design-toolkit/wiki/Storytelling-Principles#create-a-story).
+If you have decided to include a story in your game, then you can start the storyboarding process. Begin with the designs of the [characters](https://github.com/leemet16/game-design-toolkit/wiki/Character-Design) and then sketch some sample "frames" that depict the situation for all the major plot points. You can refer back to your [Game Development Journal](https://github.com/leemet16/game-design-toolkit/wiki/Game-Development-Journal) to see what details  you wrote down when you [created your story](https://github.com/leemet16/game-design-toolkit/wiki/Storytelling-Principles#create-a-story).
 
-Use the storyboard to detail the overall story of the game. Make sure the entire plot of the game is depicted on the storyboard so that you can use it to create your prototype; however, keep in mind that some of these details may change depending on the capabilities and limitations of the game design tool you are using.
-
->>**I included some notes about the fact that details will change as they start developing their story (taken from my page Creating Your Story).- H**<<
+Use the storyboard to detail the overall story of the game. Make sure the entire plot of the game is depicted on the storyboard so that you can use it to create your prototype; however, keep in mind that some of these details may change depending on the capabilities and limitations of the [game development tool](https://github.com/leemet16/game-design-toolkit/wiki/Development-Tools) you are using.
 
 See an example of a storyboard below:
 
