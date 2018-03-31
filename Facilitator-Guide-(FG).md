@@ -15,7 +15,7 @@ The toolkit is influenced by the learning and learning environment ideas of [Pia
 Click [here](FG-Background-and-Theory) for more information regarding these ideas and how they relate to this toolkit. 
 
 ## Preparation
-The toolkit itself embeds and highlights the many resources available to help you facilitate this game design experience. In the sections below, we’ll introduce some additional enablement materials. However, **the best way** to prepare to facilitate this experience is to follow and use the toolkit to build a game of your own! Connect with other potential facilitators and [Get Started](Getting-Started)!
+The toolkit itself embeds and highlights the many resources available to help you facilitate this game design experience. In the sections below, we’ll introduce some additional materials. However, **the best way** to prepare to facilitate this experience is to follow and use the toolkit to build a game of your own! Connect with other potential facilitators and [Get Started](Getting-Started)!
 
 ### Configurations and Tailoring
 * **Reflection and Journaling**: Decide on an approach for the [Game Development Journal](Game-Development-Journal). This should include the tool (or tools used), length of posts, frequency of posts, and whether it is written on an individual or a team basis.
