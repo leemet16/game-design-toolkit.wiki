@@ -2,6 +2,10 @@ Setting is an important because it can help create the mood and tone of your gam
 
 As you are thinking of the setting of your game, think about what is most appropriate given your game’s purpose, players’ goals, and the overall story. Your setting must coincide with other elements in your game (e.g. characters) so that the final product makes sense as a whole. Consider a game that has cats as its main characters but is set in space. Are the characters and setting on the same page? Definitely not. This may leave game-players feeling a bit confused and potentially less engaged with your game.
 
+![Space Setting](https://github.com/leemet16/game-design-toolkit/blob/master/images/space.png)
+
+Image Source: [ac3raven](https://opengameart.org/content/solar-system)
+
 Ask yourself the following questions as you are trying to define the setting for your game:
 * Does this game take place in a fictional universe or the real world?
 * Does this game take place in the past, present, or future?
