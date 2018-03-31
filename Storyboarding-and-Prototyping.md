@@ -1,7 +1,7 @@
 After you have settled on an idea for the game, follow these steps to bring your game design to life:
 
 
-1. Create [storyboards]() of your game world, the main [characters](https://github.com/leemet16/game-design-toolkit/wiki/Character-Design), and the action (if your game has a story).
+1. Create [storyboards](https://github.com/leemet16/game-design-toolkit/wiki/Storyboarding-and-Prototyping#storyboarding) of your game world, the main [characters](https://github.com/leemet16/game-design-toolkit/wiki/Character-Design), and the action (if your game has a story).
 >>**I included a note here and below indicating that it is not absolutely necessary for the game to have a story - H**<<
 
 1. List the details of your game and take into consideration everything about the game's [setting](https://github.com/leemet16/game-design-toolkit/wiki/Setting).
