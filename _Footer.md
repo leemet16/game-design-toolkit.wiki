@@ -1,0 +1,1 @@
+![footer](https://github.com/leemet16/game-design-toolkit/blob/master/images/footer.png)
