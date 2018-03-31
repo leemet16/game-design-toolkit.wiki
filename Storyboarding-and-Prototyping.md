@@ -49,9 +49,7 @@ Image Source: [Amar Singh](https://medium.theuxblog.com/lessons-in-prototyping-f
 * [Virtual Surgery Game](https://www.youtube.com/watch?v=PNcPQDCEjtA)
 
 ## ![Activity](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity-small.png)Develop Your Storyboard!
-Create your design document that includes your storyboards and details. Return to the previous page and work on your prototype. ------> **should we create a design document template? DR**
-
-https://github.com/leemet16/game-design-toolkit/blob/master/templates/Design%20Document.docx
+Create your storyboard. As you work on your storyboard, you'll want to use and align your [Game Design Canvas](https://github.com/leemet16/game-design-toolkit/wiki/Game-Design-Canvas) and any work that you've done regarding your [story](https://github.com/leemet16/game-design-toolkit/wiki/Creating-Your-Story), [characters](https://github.com/leemet16/game-design-toolkit/wiki/Character-Design) and [setting](https://github.com/leemet16/game-design-toolkit/wiki/Setting). This is part of the challenge, and benefit, of working in an [iterative](https://github.com/leemet16/game-design-toolkit/wiki/Play-Centric-Design#iterative) manner. 
 
 ### References
 
