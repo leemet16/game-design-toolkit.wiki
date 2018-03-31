@@ -4,7 +4,7 @@ Unlike movies, TV shows, and novels, games do not require a story in order to ap
 
 If you are, however, considering incorporating storytelling elements into your game, ask yourself the following questions:
 * [What is the story?](https://github.com/leemet16/game-design-toolkit/wiki/Creating-Your-Story)
-* What is the setting of the story? (incomplete)
+* [What is the setting of the story?](https://github.com/leemet16/game-design-toolkit/wiki/Setting)
 * [Who are the characters?](https://github.com/leemet16/game-design-toolkit/wiki/Character-Design)
 * [Will there be narration and/or dialogue?](https://github.com/leemet16/game-design-toolkit/wiki/Narration-and-Dialogue)
 * [How will I incorporate the story into my game?](https://github.com/leemet16/game-design-toolkit/wiki/Traditional-and-Emergent-Storylines)
