@@ -1,6 +1,4 @@
->>**Suggestion for first para: "Video games as a whole span many different genres and types of game play. There are countless different types of video games with countless different types of player goals. At one time or another, game-players have all been asked to do the following:" can scrap if current sentence is preferred. - H**) 
-
-The video game ecosystem has many ways to play, many genres, and, within those genres, many different games. At one time or another, game-players have all been asked to do the following:
+There are many different genres of video games and many ways to play (Mobile, Console, PC). There are countless different types of video games with countless different types of player goals. At one time or another, game-players have been asked to:
 * Save the princess
 * Destroy the castle
 * Be the fastest around the track
