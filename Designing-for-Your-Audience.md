@@ -1,5 +1,5 @@
 # Understanding Your Audience
-The first step to designing for your audience is understanding who they are and what their interests are. Before you even begin creating your game, ask yourself the following questions about your audience:
+The first step to designing for your audience is understanding **who they are** and **what their interests are**. Before you even begin creating your game, ask yourself the following questions about your audience:
 * How old are they?
 * Are they experienced or novice gamers?
 * What motivates them to play games?
@@ -8,7 +8,7 @@ The first step to designing for your audience is understanding who they are and 
 
 First, [determine who will be the audience for your game](https://github.com/leemet16/game-design-toolkit/wiki/Understanding-Your-Audience).
 
-Then, in your [Game Development Journal](Game-Development-Journal) write out a detailed description that includes age, skill level, and what types of video games they play (or what types of video games you think they play or would play based on their age and skill level). Remember to refer to this description often throughout the game development process so that your game is both engaging and appropriate for your audience.
+Then, in your [Game Development Journal](Game-Development-Journal) write out a detailed description that includes **age**, **skill level**, and **what types of video games they play** (or what types of video games you think they play or would play based on their age and skill level). Remember to refer to this description often throughout the game development process so that your game is both engaging and appropriate for your audience.
 
 # Creating User Friendly Design
 Once you actually begin developing your game, make sure you keep user friendliness at the forefront of your design. The instructions and goals of your game should be clear so that players understand exactly how to play the game. This will also give them a sense of purpose and motivation to complete it (reference). 
