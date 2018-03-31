@@ -39,8 +39,8 @@ Image Source: Amar Singh https://medium.theuxblog.com/lessons-in-prototyping-fro
 ## Resources
 * [Game Script and Storyboard Creation](http://finegamedesign.com/script/)
 * [Ten great tools for storyboarding](http://www.americalearningmedia.net/edicion-001/245-solutions-a-apps/3308-ten-tools-storyboarding)
-* [Use Paper Prototyping to design your games] (https://www.gamasutra.com/blogs/MarcoMignano/20160725/277766/Use_Paper_Prototyping_to_design_your_games.php)
-* [Getting the most out of your Video Game Prototype] (https://www.nyfa.edu/student-resources/getting-the-most-out-of-your-prototype-game/)
+* [Use Paper Prototyping to design your games](https://www.gamasutra.com/blogs/MarcoMignano/20160725/277766/Use_Paper_Prototyping_to_design_your_games.php)
+* [Getting the most out of your Video Game Prototype](https://www.nyfa.edu/student-resources/getting-the-most-out-of-your-prototype-game/)
 * [Paper Prototyping: 5 facts for Designing in Low-Tech](https://www.gamecareerguide.com/features/622/paper_prototyping_5_facts_for_.php?print=1)
 * [Paper Prototype Game Design](https://www.youtube.com/watch?v=y5U645KA5NM)
 * [Storyboard for game](https://www.youtube.com/watch?v=cHWcp1EQkmQ)
