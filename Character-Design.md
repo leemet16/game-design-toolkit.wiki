@@ -1,7 +1,7 @@
 Characters can be used both in games that have stories and games that don't have stories; however, they are especially useful tools for storytelling. Characters' [**dialogue**](https://github.com/leemet16/game-design-toolkit/wiki/Narration-and-Dialogue) and **actions** (including interactions amongst characters) can provide detail to your story and drive it forward. Even something as simple as how your characters look can contribute to the overall story being told (e.g. a character’s evil nature could be communicated through all black clothing).
 
-![](https://github.com/leemet16/game-design-toolkit/blob/master/images/characters.jpg)
-Image Source: [Amino](https://aminoapps.com/c/video-games/page/blog/favorite-video-game-character/15S6_uNXXmqmgv2z6n7elYN7gjQzB)
+![](https://github.com/leemet16/game-design-toolkit/blob/master/images/mario-luigi-yoshi.jpg)
+Image Source: [Pexels](https://pexels.com)
 
 In order to define and flesh out the characters in your game, answer the following questions:
 * Who is the main character(s)?
