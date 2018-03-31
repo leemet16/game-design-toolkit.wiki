@@ -1,4 +1,6 @@
-The video game ecosystem has many ways to play, many genres and within those genres many different games. At one time or another we've been asked to: 
+>>**Suggestion for first para: "Video games as a whole span many different genres and types of game play. There are countless different types of video games with countless different types of player goals. At one time or another, game-players have all been asked to do the following:" can scrap if current sentence is preferred. - H**) 
+
+The video game ecosystem has many ways to play, many genres, and, within those genres, many different games. At one time or another, game-players have all been asked to do the following:
 * Save the princess
 * Destroy the castle
 * Be the fastest around the track
@@ -7,7 +9,7 @@ The video game ecosystem has many ways to play, many genres and within those gen
 * Grow the garden
 * Defeat the zombies!
 
-This toolkit contains support for creating video games. But, the goal is not to produce these games just for the sake of entertainment. We have a goal - we want you to produce a game that provides educational impact for other students. We're making games for the greater good!
+This toolkit contains support for creating video games, but the goal is not to produce these games just for the sake of entertainment. We have a different goal in mind - we want you to produce a game that provides educational impact for other students. We're making games for the greater good!
 
 You'll use this toolkit with your classmates and your teacher (playing the role of a facilitator) to build an educational game for other students. Those other students will be in a lower grade (between grades 1 to 8).
 
