@@ -8,11 +8,10 @@ GitHub provides a free, social collaboration space that enables teams to build a
 * [Enhancing Student Engagement Using GitHub as an Educational Tool](http://portal.research.lu.se/ws/files/27854342/group1_github_final.pdf)
 
 ### Enablement and Support for Educators
-GitHub offers programs and support to help you and your class succeed with the platform. This includes a community of other educators, a program to learn how to use the platform, and a special configuration of the platform aimed at the classroom:
+GitHub offers programs and support to help you and your class. This assistance includes an educator community, a program to learn how to use the platform, and a special configuration of the platform aimed at the classroom:
 * [GitHub Education Community](https://education.github.community)
 * [GitHub Campus Advisors](https://education.github.com/advisors)  
 * [GitHub Classroom](https://classroom.github.com) 
-
 
 ### Open Source Collaboration
 The original contributors to this toolkit will continue to make updates to this wiki based on [Issues](https://github.com/leemet16/game-design-toolkit/issues) created. However, if you'd like to contribute to the main version of this toolkit, join GitHub and request to join the project as a **Contributor**. From there you can edit, add, or remove content. If you'd like to just provide input, please create a new [Issue](https://github.com/leemet16/game-design-toolkit/issues).
