@@ -11,7 +11,7 @@ Image Source: [Cathy Moore](http://blog.cathy-moore.com/online-learning-conferen
 Action mapping helps us to do a number of things. It helps us to:
 1. identify what the goal of your game is;
 2. identify what the player needs to do in order to achieve that goal;
-4. design your [game's activities](https://github.com/leemet16/game-design-toolkit/wiki/Game-Development-Process---Strategies-and-Techniques) around these actions; and
+4. design your game's activities around these actions; and
 3. determine what content the player needs to know in order to successfully complete the game's activities.
 
 When identifying the actions the player needs to do, use verbs to describe those actions. [Here](https://github.com/leemet16/game-design-toolkit/blob/master/templates/BloomsTaxonomyTableActionWords.pdf) is a list of common verbs that are used. An example of an action could be "sort the letters correctly into the vowel and consonant buckets". In this case, "sort" is the verb. Reading only the verb itself should give you a sense of what types of activities might be created.
