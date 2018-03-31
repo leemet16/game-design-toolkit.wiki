@@ -10,7 +10,7 @@ The **MDA** framework suggests that there are two key perspectives: the game-pla
 When we create a game, we keep both perspectives in mind and, most importantly, recognize that a change driven from one perspective will impact and drive change for the other perspective. This means that if we make a change to an algorithm, it is likely to change how we are able to generate an emotional response from the game-player. Conversely, if we strive to generate a new or different emotional response from the game-player, then we impact the mechanics of the game.
 
 # Emotional Responses  
-You should have noticed that your team likes a variety of games for a variety of different reasons. In general, games will generate one or more emotional responses. Emotional responses for a game could be (but are not limited to): >>**is this saying that emotional responses are related to the following elements? - H**<<
+People like a variety of games for a variety of different reasons. In general, games will generate one or more emotional responses. Emotional responses for a game could be related to the following elements:
 * fantasy;
 * challenge;
 * fellowship;
