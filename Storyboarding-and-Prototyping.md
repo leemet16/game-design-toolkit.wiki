@@ -27,7 +27,7 @@ Keep in mind that with early [iterations](Play-Centric-Design#iterative), you'll
 
 ![Lessons](https://github.com/leemet16/game-design-toolkit/blob/master/lessons%20in%20prototyping.png)
 
-Image Source: Amar Singh https://medium.theuxblog.com/lessons-in-prototyping-from-game-design-8752df8daa8b
+Image Source: [Amar Singh](https://medium.theuxblog.com/lessons-in-prototyping-from-game-design-8752df8daa8b)
 
 ## Hints/Tips About Prototypes
 * Prototypes should never take too much time
