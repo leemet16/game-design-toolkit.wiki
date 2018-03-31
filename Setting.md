@@ -5,6 +5,7 @@ As you are thinking of the setting of your game, think about what is most approp
 ![Cat](https://github.com/leemet16/game-design-toolkit/blob/master/images/cat.png)
 
 Image Source: [durmieu](https://opengameart.org/content/tom)
+
 What settings would make sense for this character? Would space be the right setting?
 
 ![Space Setting](https://github.com/leemet16/game-design-toolkit/blob/master/images/space.png)
