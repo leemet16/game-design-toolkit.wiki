@@ -1,6 +1,6 @@
 Reflection is an important part of learning. Reflecting on our efforts, progress, collaborations, successes, and challenges helps us to grow, understand, and improve.
 
-A Game Development Journal contains your reflections on your [video game](https://github.com/leemet16/game-design-toolkit/wiki/Educational-Games) building journey. A Game Development Journal could be a series of [Tweets](https://twitter.com), [Instagrams](https://www.instagram.com), [Gists](https://gist.github.com/), or entries in a [paper journal](https://www.fastcompany.com/3059321/how-to-buy-a-paper-notebook-that-brings-you-joy). 
+A Game Development Journal contains your reflections on your [video game](https://github.com/leemet16/game-design-toolkit/wiki/Educational-Games) building journey. A Game Development Journal could be a series of [Tweets](https://twitter.com), [Gists](https://gist.github.com/), or entries in a [paper journal](https://www.fastcompany.com/3059321/how-to-buy-a-paper-notebook-that-brings-you-joy). 
 
 ![Journal options](https://github.com/leemet16/game-design-toolkit/blob/master/images/ian-schneider-59335-unsplash.jpg)<br>
 Image Source: [Ian Schneider on Unsplash](https://unsplash.com/photos/8COAUK8ckv8)
