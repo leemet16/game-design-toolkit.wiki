@@ -17,7 +17,7 @@ Delve into the feedback and results of the playtesting phase to verify if the cr
 
 Describe your evaluation efforts in your [Game Development Journal](Game-Development-Journal). Summarize the 2 or 3 results that provided the most compelling feedback that will be used to drive updates and revisions to your game. 
 
-Revisit and update (or create a new, clean version) of your [Game Design Canvas](https://github.com/leemet16/game-design-toolkit/blob/master/templates/Game%20Design%20Canvas.pdf). You'll go through many iterations of your design for your game and will likely end up with many copies. The last copy that you create should be an accurate reflection of the game that is built.
+Revisit and update (or create a new, clean version) of your [Game Design Canvas](https://github.com/leemet16/game-design-toolkit/wiki/Game-Design-Canvas). You'll go through many iterations of your design for your game and will likely end up with many copies. The last copy that you create should be an accurate reflection of the game that is built.
 
 
 ### References
