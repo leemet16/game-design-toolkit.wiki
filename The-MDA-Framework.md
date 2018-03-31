@@ -3,7 +3,7 @@
 There's the old adage stating "...walk a mile in someone else's shoes..." that reminds us to consider situations from someone else's perspective. In Play-Centric design, we've highlighted the critical importance of the game-player in our design efforts. 
 
 # Mechanics, Dynamics, and Aesthetics (MDA) Overview
-The **MDA** framework, as summarized in the following figure(Hunicke, LeBlanc, & Zubek, 2004), suggests that there are two key perspectives: the game-player and the game-designer. 
+The **MDA** framework, as summarized in the following figure (Hunicke, LeBlanc, & Zubek, 2004), suggests that there are two key perspectives: the game-player and the game-designer. 
 
 ![MDA Overview](https://github.com/leemet16/game-design-toolkit/blob/master/images/MDAOverview.png)
 
