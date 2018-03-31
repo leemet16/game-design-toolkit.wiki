@@ -5,6 +5,7 @@ Here's some background on the value and process of playtesting: Watch this video
 
 
 ![Feedback](https://github.com/leemet16/game-design-toolkit/blob/master/images//game-survey.jpeg.jpg)
+
 Image Source: ???
 
 ## Get Feedback Early and Often
