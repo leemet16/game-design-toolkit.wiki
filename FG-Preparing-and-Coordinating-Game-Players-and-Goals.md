@@ -19,3 +19,5 @@ Banville, Lee. “Research Shows Games Have Significant Impact on Student Perfor
 Cortez, M. B. (2016, September 26). 3 Ways Video Games Can Help Students Thrive. Retrieved March 30, 2018, from https://edtechmagazine.com/k12/article/2016/09/3-ways-video-games-can-help-students-thrive
 
 Dondlinger, M. J. (2007). Educational video game design: A review of the literature. Journal of applied educational technology, 4(1), 21-31.
+
+Squire, K. D. (2008). Video games and education: Designing learning systems for an interactive age. Educational Technology, 48(2), 17.
