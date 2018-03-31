@@ -1,6 +1,6 @@
 The Game Design Toolkit itself is hosted at [GitHub](https://github.com). We **highly** recommend students and facilitators [“Fork This!”](Fork-This!) toolkit.  
 ### Why GitHub?
-GitHub provides a free, social collaboration space that enables teams to build and learn together. When we discuss constructionism, 21st century skills, and multi-literacy, GitHub can and should be a key resource. Take a look at these papers and articles for further background and motivation for using GitHub:
+GitHub provides a free, social collaboration space that enables teams to build and learn together. When we discuss [Constructionism](https://github.com/leemet16/game-design-toolkit/wiki/FG-Background-and-Theory#constructionism), 21st century skills, and [Digital Literacy](https://github.com/leemet16/game-design-toolkit/wiki/Facilitator-Guide-(FG)#digital-literacy), GitHub can and should be a key resource. Take a look at these papers and articles for further background and motivation for using GitHub:
 * [GitHub for the rest of us](https://www.infoworld.com/article/2886828/collaboration-software/github-for-the-rest-of-us.html)
 * [Why you should use GitHub: Lessons for the classroom and newsroom](http://www.storybench.org/use-github-lessons-classroom-newsroom/)
 * [The Emergence of GitHub as a Collaborative Platform for Education](http://alexeyza.com/pdf/cscw15.pdf)
