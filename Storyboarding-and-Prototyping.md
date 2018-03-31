@@ -1,7 +1,7 @@
 After you have settled on an idea for the game, follow these steps to bring your game design to life:
 
 
-1. Create [storyboards](https://github.com/leemet16/game-design-toolkit/wiki/Storyboarding-and-Prototyping#storyboarding) of your game world, the main [characters](https://github.com/leemet16/game-design-toolkit/wiki/Character-Design), and the action. Note: Some games, like [Tetris](https://tetris.com/play-tetris), have little to no story. If your style of game doesn't need a story, be willing to move forward without a story.
+1. Create [storyboards](https://github.com/leemet16/game-design-toolkit/wiki/Storyboarding-and-Prototyping#storyboarding) of your game world, the main [characters](https://github.com/leemet16/game-design-toolkit/wiki/Character-Design), and the action. Note: Some games, like [Tetris](https://tetris.com/play-tetris), have little to no story. If your style of game doesn't need a [story](https://github.com/leemet16/game-design-toolkit/wiki/Creating-Your-Story), be willing to move forward without a story.
 2. List the details of your game and take into consideration everything about the game's [setting](https://github.com/leemet16/game-design-toolkit/wiki/Setting).
 3. Put these concepts all together into a [Game Design Canvas](https://github.com/leemet16/game-design-toolkit/wiki/Game-Design-Canvas).
 4. Use your [Game Design Canvas](https://github.com/leemet16/game-design-toolkit/wiki/Game-Design-Canvas) (along with supporting materials such as your storyboard) to create your prototype.
