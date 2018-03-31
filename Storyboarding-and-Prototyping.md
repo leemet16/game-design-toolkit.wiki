@@ -1,14 +1,10 @@
 After you have settled on an idea for the game, follow these steps to bring your game design to life:
 
 
-1. Create [storyboards](https://github.com/leemet16/game-design-toolkit/wiki/Storyboarding-and-Prototyping#storyboarding) of your game world, the main [characters](https://github.com/leemet16/game-design-toolkit/wiki/Character-Design), and the action (if your game has a story).
->>**I included a note here and below indicating that it is not absolutely necessary for the game to have a story - H**<<
-
-1. List the details of your game and take into consideration everything about the game's [setting](https://github.com/leemet16/game-design-toolkit/wiki/Setting).
-
-1. Put these concepts all together into a [Game Design Canvas](https://github.com/leemet16/game-design-toolkit/wiki/Game-Design-Canvas).
-
-1. Use your [Game Design Canvas](https://github.com/leemet16/game-design-toolkit/wiki/Game-Design-Canvas) (along with supporting materials such as your storyboard) to create your prototype.
+1. Create [storyboards](https://github.com/leemet16/game-design-toolkit/wiki/Storyboarding-and-Prototyping#storyboarding) of your game world, the main [characters](https://github.com/leemet16/game-design-toolkit/wiki/Character-Design), and the action. Note: Some games, like [Tetris](https://tetris.com/play-tetris), have little to no story. If your style of game doesn't need a story, be willing to move forward without a story.
+2. List the details of your game and take into consideration everything about the game's [setting](https://github.com/leemet16/game-design-toolkit/wiki/Setting).
+3. Put these concepts all together into a [Game Design Canvas](https://github.com/leemet16/game-design-toolkit/wiki/Game-Design-Canvas).
+4. Use your [Game Design Canvas](https://github.com/leemet16/game-design-toolkit/wiki/Game-Design-Canvas) (along with supporting materials such as your storyboard) to create your prototype.
 
 ## Storyboarding
 
@@ -32,10 +28,6 @@ A prototype is basically just a starting example of what your game will eventual
 Keep in mind that with early [iterations](Play-Centric-Design#iterative), you'll want to keep your prototypes as simple as possible. Paper, markers, and simple available physical game elements allow you to figure out your game. As you loop through your [iterations](Play-Centric-Design#iterative), you'll start to introduce digital prototypes.
 
 ![Lessons](https://github.com/leemet16/game-design-toolkit/blob/master/lessons%20in%20prototyping.png)
-
-
-
-
 
 Image Source: Amar Singh https://medium.theuxblog.com/lessons-in-prototyping-from-game-design-8752df8daa8b
 
