@@ -1,6 +1,8 @@
 Creating a story for a game is much different from creating a story for a book, movie, TV show, etc. You may have a great idea for a story but whether or not it translates to a great story in your game will depend on how well you integrate it into this medium. 
 
-A common mistake that many people make is creating a game with a fully developed story already in mind. This may work for other mediums, but it does not work as well for video games. Beginning with a general sense of your story’s genre (e.g. fantasy) and purpose as well as players’ goals is probably fine but do not define too many details. You’ll find this potentially limiting and frustrating if you can’t create your story exactly as you imagined it. The best approach is to create your story as you use and become familiar with your [game development tool](https://github.com/leemet16/game-design-toolkit/wiki/Development-Tools). This will ensure that you create a story that effectively works within the capabilities and limitations of the tool you are using. 
+A common mistake that many people make is creating a game with a fully developed story already in mind. This may work for other mediums, but it does not work as well for video games. Beginning with a general sense of your story’s genre (e.g. fantasy) and purpose as well as players’ goals is probably fine but do not define too many details. You’ll find this potentially limiting and frustrating if you can’t create your story exactly as you imagined it. 
+
+The best approach is to create your story as you use and become familiar with your [game development tool](https://github.com/leemet16/game-design-toolkit/wiki/Development-Tools). This will ensure that you create a story that effectively works within the capabilities and limitations of the tool you are using. 
 
 In order to gain a better understanding of how to create a story for your video game, watch the following videos:
 
