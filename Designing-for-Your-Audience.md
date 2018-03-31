@@ -6,7 +6,7 @@ The first step to designing for your audience is understanding who they are and 
 
 ## ![Activity](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity-small.png)Describe Your Audience!
 
-First, determine [who will be the audience for your game](https://github.com/leemet16/game-design-toolkit/wiki/Understanding-Your-Audience).
+First, [determine who will be the audience for your game](https://github.com/leemet16/game-design-toolkit/wiki/Understanding-Your-Audience).
 
 Then, in your [Game Development Journal](Game-Development-Journal) write out a detailed description that includes age, skill level, and what types of video games they play (or what types of video games you think they play or would play based on their age and skill level). Remember to refer to this description often throughout the game development process so that your game is both engaging and appropriate for your audience.
 
