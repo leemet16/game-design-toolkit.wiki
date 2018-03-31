@@ -1,4 +1,6 @@
-In order to develop your game, you will need [assets](http://conceptdevelopmentbendavis.blogspot.ca/2009/02/what-are-game-assets.html) (e.g. images, sounds, etc.). This page lists a number of free resources where you can find assets, as well as free tools you can use to manipulate or develop your own assets. When downloading assets, always consider [copyright issues](Copyright-Issues).
+In order to develop your game, you will need [assets](http://conceptdevelopmentbendavis.blogspot.ca/2009/02/what-are-game-assets.html) (e.g. images, sounds, etc.). This page lists a number of free resources where you can find assets, as well as free tools you can use to manipulate or develop your own assets.  
+
+Of course, you could also just go to Google and search for images and sounds. But if you do, you need to be especially aware of whether you can legally reuse the content - remember to [respect the rights of others](Copyright-Issues).
 
 In addition to the resources below, [this website](https://e-learning.zeef.com/tracy.parish) offers a number of additional free resources. 
 
@@ -6,7 +8,7 @@ In addition to the resources below, [this website](https://e-learning.zeef.com/t
 You can find many free and reusable images at [OpenGameArt](https://opengameart.org/). In addition, there are photos that you can reuse from [Unsplash](https://unsplash.com).
 
 # Sounds
-You can access free and reusable sounds at [freesound](https://freesound.org/). Of course, you could also just go to Google and search for images and sounds. But if you do, you need to be especially aware of whether you can legally reuse the content - remember to [respect the rights of others](Copyright-Issues).
+You can access free and reusable sounds at [freesound](https://freesound.org/). 
 
 # Tools
 Check out the following free tools that allow you to create and edit your own asset:
