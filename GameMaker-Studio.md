@@ -1,7 +1,7 @@
 # Overview
 [GameMaker Studio](https://yoyogames.com) is an interesting [game development tool](Development-Tools). If you are not yet into writing code, you can use their drag and drop interface to create a game without having to write any code. However, if you already have experience with coding or want to start coding, you can use the GameMaker Language (GML) to create your game.
 
-This flexibility makes it a great tool to both start with and grow your skills. The trial version of GameMaker Studio is a **free** download. Once you have an **educational license**, any game that you build can be deployed on Mobile (iOS and Android), Windows, Mac, Ubuntu, or the Web. If you have greater ambitions and want to publish your game to game consoles such as PlayStation, Xbox, and Switch, GameMaker studio would be a great product to choose.
+This flexibility makes it a great tool to both start with and grow your skills. The trial version of GameMaker Studio is a **free** download. Once you have an **educational license**, any game that you build can be deployed on Mobile (iOS and Android), Windows, Mac, Ubuntu, or the Web. If you have greater ambitions and want to publish your game to game consoles such as PlayStation, Xbox, or Switch, GameMaker studio would be a great product to choose.
 
 # Getting Started
 Start with the [YoYo Games YouTube channel](https://www.youtube.com/channel/UCOvndqCF3iN2SksQDwR95wg) where you'll find tutorials (drag and drop as well as coding), examples games, and even examples of add on toolkits.
