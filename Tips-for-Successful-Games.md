@@ -1,6 +1,6 @@
 Successful games are fun and engaging, but what does it mean to be fun and engaging?
 
-Think about what to list as the "fun factors" in your [Gameplay Design Canvas](https://github.com/leemet16/game-design-toolkit/wiki/Game-Design-Canvas) while bearing the following in mind: **<----they haven't been introduced to the game design canvas yet. DR**
+Think about what to list as the "fun factors" in your [Game Development Journal](https://github.com/leemet16/game-design-toolkit/wiki/Game-Development-Journal) while bearing the following in mind: 
 
 1. Encourage players to keep going by rewarding both small and big accomplishments.
 2. Make it **social**: Give players the opportunity to share their accomplishments as this adds significance to their achievements.
