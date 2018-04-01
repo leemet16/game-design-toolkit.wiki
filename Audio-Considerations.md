@@ -20,7 +20,7 @@ Sound can also be used to provide "feedback" to the player. This can include sou
 * for successful or unsuccessful actions; and
 * to indicate that the player is not able to perform a specific action.
 
-How do you get started with sound? You have two main options: purchase or download [free sound](https://github.com/leemet16/game-design-toolkit/wiki/Free-Resources:-Images-and-Sounds#sounds) or record sound yourself. There are a number of websites where you can purchase sound or download sound for free. You can find them in the resources section on this wiki site. 
+How do you get started with sound? You have two main options: purchase or download [free sound](https://github.com/leemet16/game-design-toolkit/wiki/Free-Resources#sounds) or record sound yourself. There are a number of websites where you can purchase sound or download sound for free. You can find them in the resources section on this wiki site. 
 
 Watch the video below to learn how to get started in recording your own sounds.
 
