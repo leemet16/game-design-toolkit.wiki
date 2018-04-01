@@ -20,4 +20,6 @@ Create your prototype using the [Game Design Canvas](Game-Design-Canvas) you dev
 You've completed Plan & Prototype! Proceed to [Playtest](https://github.com/leemet16/game-design-toolkit/wiki/Playtest)!
 
 ### References
+Fullerton, T. (2014). Game design workshop: a playcentric approach to creating innovative games. CRC press.
+
 Mullich, D. (2014, June 18). LAFS Game Design 6 - Conceptualization. Retrieved March 27, 2018, from https://www.slideshare.net/dmullich/lafs-game-design-6-conceptualization
