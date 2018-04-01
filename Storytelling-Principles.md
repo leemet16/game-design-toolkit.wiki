@@ -13,7 +13,6 @@ Once you have finished reading through the above pages you will have a better id
 
 ## ![Activity](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity-small.png)Create a Story!
 
-**<----What do they do if they don't have a story? DR** <br>
 In order to start creating your own story, write the answers to the following questions in your [Game Development Journal](https://github.com/leemet16/game-design-toolkit/wiki/Game-Development-Journal) (remember to keep your answers brief as too much detail may limit you):
 * What is your story?
 * Where will the story take place?
@@ -21,6 +20,7 @@ In order to start creating your own story, write the answers to the following qu
 * Is there a background story that players must know in order to understand your story? What is it?
 * Do you want your story to have narration and/or dialogue?
 * Do you want your story to have a linear or emergent storyline?
+* **Or**, if a story is not a good fit for your game, record some thoughts explaining your rationale.
 
 These questions are designed to help you start thinking about elements of your story and storytelling process. Keep in mind that your answers may change as you actually start designing your game. 
 
