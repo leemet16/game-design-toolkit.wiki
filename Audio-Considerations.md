@@ -4,7 +4,7 @@
 " target="_blank"><img src="http://img.youtube.com/vi/-PLMiA18tBc/0.jpg" 
 alt="Video Image" width="340" height="280" border="10" /></a>
 
-Audio is important. As is discussed in the above video, if you need to choose between quality visuals and quality audio, go with the quality audio. Audio takes the visual environment and makes it real and immersive for the player. The art of creating the audio environment is called sound design. Next time you play a video game or watch a movie, turn the audio off. Think about your level of immersion while watching. Can you actually tell what is going on?
+Audio is important. As is discussed in the above video, if you need to choose between quality visuals and quality audio, go with the quality audio. Audio takes the visual environment and makes it real and immersive for the player. The art of creating the audio environment is called [sound design](https://en.wikipedia.org/wiki/Sound_design). Next time you play a video game or watch a movie, turn the audio off. Think about your level of immersion while watching. Can you actually tell what is going on?
 
 Audio can be used in a number of ways to help immerse the player. This can include:
 * background music;
