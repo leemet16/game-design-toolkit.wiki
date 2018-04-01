@@ -3,7 +3,7 @@ Creating a game is fun but there are many challenges - team collaboration being 
 * What is being worked on? 
 * What is finished?
 
-## ![Activity](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity-small.png)Fork the Toolkit!
+## ![Activity](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity-small.png)Fork the Toolkit! **<---This activity is good on this page but doesn't flow well with the intro text. Should we move this above the activity below? DR**
 
 [Fork this Game Design Toolkit](https://help.github.com/articles/fork-a-repo/) and make it your own! Once forked you will be able to easily do the following:
 * Keep track of requests and issues
