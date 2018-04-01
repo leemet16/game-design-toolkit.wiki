@@ -49,6 +49,8 @@ For your [educational game](https://github.com/leemet16/game-design-toolkit/wiki
 You've completed Getting Started! Proceed to [Ideas](https://github.com/leemet16/game-design-toolkit/wiki/Ideas)!
 
 ### References
+Bernard, Z. (2018, April 01). The founder of one of San Francisco's hottest startups reveals how diversity is the key to building a multi-million dollar company. Retrieved April 01, 2018, from http://www.businessinsider.com/weebly-reveals-how-diversity-is-key-to-its-success-2018-3
+
 Fullerton, T., Fron, J., Pearce, C., & Morie, J. (2008). Getting girls into the game: Towards a ‘virtuous cycle’. Beyond Barbie and Mortal Kombat: New perspectives on gender and gaming, 161-176.
 
 Kafai, Y. B., & Peppler, K. A. (2011). Youth, technology, and DIY: Developing participatory competencies in creative media production. Review of research in education, 35(1), 89-119.
