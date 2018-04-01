@@ -13,7 +13,7 @@ Once you have finished reading through the above pages you will have a better id
 
 ## ![Activity](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity-small.png)Create a Story!
 
-**<----What do they do if they don't have a story? DR**
+**<----What do they do if they don't have a story? DR** <br>
 In order to start creating your own story, write the answers to the following questions in your [Game Development Journal](https://github.com/leemet16/game-design-toolkit/wiki/Game-Development-Journal) (remember to keep your answers brief as too much detail may limit you):
 * What is your story?
 * Where will the story take place?
