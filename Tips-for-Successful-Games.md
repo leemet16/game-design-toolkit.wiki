@@ -18,3 +18,9 @@ For more examples and tips about good game design, check out the [Good Game Desi
 In your [Game Development Journal](https://github.com/leemet16/game-design-toolkit/wiki/Game-Development-Journal), write an entry about the characteristics of your favourite games.
 
 ### References
+Ferrara, J. (2012, May 17). 10 tips for building a better game. Retrieved April 01, 2018, from https://www.creativebloq.com/inspiration/10-tips-building-better-game-5126304
+
+Garrett, M. (2015, September 11). 5 Traits of Successful Video Games. Retrieved April 01, 2018, from https://laptop.ninja/5-traits-of-successful-video-games/
+
+Kalif, W. (2016). Seven Creative Tips for Amateur Video Game Makers. Retrieved April 01, 2018, from http://www.stormthecastle.com/mainpages/videogametutorial/creative-tips-for-video-game-design.htm
+
