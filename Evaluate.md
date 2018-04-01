@@ -21,4 +21,6 @@ Revisit and update (or create a new, clean version) of your [Game Design Canvas]
 
 
 ### References
+Fullerton, T. (2014). Game design workshop: a playcentric approach to creating innovative games. CRC press.
+
 Mullich, D. (2014, June 18). LAFS Game Design 6 - Conceptualization. Retrieved March 27, 2018, from https://www.slideshare.net/dmullich/lafs-game-design-6-conceptualization
