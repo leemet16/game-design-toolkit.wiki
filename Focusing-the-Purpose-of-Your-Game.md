@@ -8,7 +8,7 @@ You can use action mapping to help identify these things. Read the blog [linked 
 
 Image Source: [Cathy Moore](http://blog.cathy-moore.com/online-learning-conference-anti-handout/)
 
-Action mapping helps us to do a number of things. It helps us to:
+Action mapping, developed by Cathy Moore, helps us to do a number of things. It helps us to:
 1. identify what the goal of your game is;
 2. identify what the player needs to do in order to achieve that goal;
 4. design your game's activities around these actions; and
