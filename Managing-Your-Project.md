@@ -10,7 +10,7 @@ One tool that can help you coordinate and manage work is a  Kanban board. A Kanb
 
 ## ![Activity](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity-small.png)Fork the Toolkit! 
 
-[Fork this Game Design Toolkit](https://help.github.com/articles/fork-a-repo/) and make it your own! Once forked you will be able to easily do the following: **<---This activity is good on this page but doesn't flow well with the intro text. Should we move this above the activity below? DR**
+[Fork this Game Design Toolkit](https://help.github.com/articles/fork-a-repo/) and make it your own! Once forked you will be able to easily do the following: 
 * Keep track of requests and issues
 * Add, drop, or edit pages in this wiki
 * Store code, images, sounds, etc. 
