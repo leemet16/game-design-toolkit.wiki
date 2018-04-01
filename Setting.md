@@ -12,7 +12,7 @@ What settings would make sense for this character? Would space be the right sett
 
 Image Source: [ac3raven](https://opengameart.org/content/solar-system)
 
-Are the characters and setting on the same page? Probably not (unless your game is going to be about space cats and their adventures travelling the universe). If the character and setting are not in synch, it may leave game-players feeling a bit confused and less engaged with your game.
+Are the characters and setting on the same page? Probably not (unless your game is going to be about space cats and their adventures traveling the universe). If the character and setting are not in sync, it may leave game-players feeling a bit confused and less engaged with your game.
 
 Ask yourself the following questions as you are trying to define the setting for your game:
 * Does this game take place in a fictional universe or the real world?
