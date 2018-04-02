@@ -10,7 +10,7 @@ One of the main goals of this toolkit is to promote and support digital literacy
 
 
 ## Background and Theory
-The toolkit is influenced by the learning and learning environment ideas of [Piaget](https://en.wikipedia.org/wiki/Jean_Piaget) (Piaget, 1936), [Vygotsky](https://en.wikipedia.org/wiki/Lev_Vygotsky) (Vygotsky, 1978), and [Papert](https://en.wikipedia.org/wiki/Seymour_Papert) (Papert, 1998). Building on their ideas, the toolkit also leverages more recent ideas about design and team collaboration including [Lean](https://en.wikipedia.org/wiki/Lean_software_development) and [Agile](https://en.wikipedia.org/wiki/Agile_software_development) Software Development, [Play-Centric Design](https://github.com/leemet16/game-design-toolkit/wiki/Play-Centric-Design), [Scalable Game Design](https://github.com/leemet16/game-design-toolkit/wiki/Scalable-Game-Design), and the Mechanics, Dynamics, and Aesthetics ([MDA](https://github.com/leemet16/game-design-toolkit/wiki/The-MDA-Framework)) framework.
+The toolkit is influenced by the learning and learning environment ideas of [Piaget](https://en.wikipedia.org/wiki/Jean_Piaget) (Piaget, 1936), [Vygotsky](https://en.wikipedia.org/wiki/Lev_Vygotsky) (Vygotsky, 1978), and [Papert](https://en.wikipedia.org/wiki/Seymour_Papert) (Papert, 1988). Building on their ideas, the toolkit also leverages more recent ideas about design and team collaboration including [Lean](https://en.wikipedia.org/wiki/Lean_software_development) and [Agile](https://en.wikipedia.org/wiki/Agile_software_development) Software Development, [Play-Centric Design](https://github.com/leemet16/game-design-toolkit/wiki/Play-Centric-Design), [Scalable Game Design](https://github.com/leemet16/game-design-toolkit/wiki/Scalable-Game-Design), and the Mechanics, Dynamics, and Aesthetics ([MDA](https://github.com/leemet16/game-design-toolkit/wiki/The-MDA-Framework)) framework.
 
 Click [here](FG-Background-and-Theory) for more information regarding these ideas and how they relate to this toolkit. 
 
@@ -35,10 +35,18 @@ The toolkit itself embeds and highlights the many resources available to help yo
 ### References
 Cagiltay, N. E. (2007). Teaching software engineering by means of computer‐game development: Challenges and opportunities. British Journal of Educational Technology, 38(3), 405-415.
 
+Caperton, I. H. (2010). Toward a theory of game-media literacy: Playing and building as reading and writing. International Journal of Gaming and Computer-Mediated Simulations, 2(1).
+
 Carnegie Mellon University. (2016). What are best practices for designing group projects? Retrieved March 30, 2018, from https://www.cmu.edu/teaching/designteach/teach/instructionalstrategies/groupprojects/design.html
+
+Dormans, J. (2012). Engineering emergence: applied theory for game design. Universiteit van Amsterdam [Host].
 
 Leutenegger, S., & Edgington, J. (2007, March). A games first approach to teaching introductory programming. In ACM SIGCSE Bulletin (Vol. 39, No. 1, pp. 115-118). ACM.
 
+Papert, S. (1988). A critique of technocentrism in thinking about the school of the future. In Children in the Information Age (pp. 3-18).
+
+Piaget, J. (1936). Origins of intelligence in the child. London: Routledge & Kegan Paul.
+
 Thomas, M. K., Ge, X., & Greene, B. A. (2011). Fostering 21st century skill development by engaging students in authentic game design projects in a high school computer programming class. Journal of Educational Computing Research, 44(4), 391-408.
 
-Vygotsky, L. S. (1978). Mind in society: The development of higher mental process.
+Vygotsky, L.S. (1978). Mind in society: The development of higher psychological process. Cambridge, MS: Harvard University Press.
