@@ -25,7 +25,7 @@ Review your summary notes and analyze the comments. Some will be very useful whi
 ### Tips
 * Make it as easy as possible for the player to provide feedback to you. You can also consider [developing a channel within the game to get feedback](https://www.helpshift.com/blog/in-game-feedback/).
 
-* The ideal tester doesn't know you at all. 
+* The ideal tester doesn't know you at all to ensure the most objective feedback.
 
 * The earlier you start playtesting, the better.
 
@@ -34,7 +34,7 @@ Playtesting is a critical step that all game developers must incorporate in thei
 
 ## ![Activity](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity-small.png)Playtest!
 
-Start your playtesting cycle and get feedback (you choose the method by which you get that feedback) from at least 5 players (at least 3 need to be from your targetted audience).
+Start your playtesting cycle and get feedback (you choose the method by which you get that feedback) from at least 5 players (at least 3 need to be from your targeted audience).
 
 ### References
 Fullerton, T. (2006). Play-centric games education. Computer, 39(6), 36-42.
