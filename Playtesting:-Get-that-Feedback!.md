@@ -1,4 +1,17 @@
-In order to ensure your game achieves its **goal**, it will be necessary to obtain _feedback_ from other students (classmates) and intended game-players at various stages in the game development process. This feedback can help you modify or tweak your game at various stages to ensure that the game remains effective and engaging.
+Playtesting is the single most important activity in the design process. Playtesting is something
+that the designer performs throughout the entire design process to gain an insight into whether or not the game is achieving your player experience goals.  
+
+In order to ensure your game achieves its **goal**, it will be necessary to obtain _feedback_, in addition from yourself, is from other students (classmates) and intended game-players at various stages in the game development process. This feedback can help you modify or tweak your game at various stages to ensure that the game remains effective and engaging.
+
+Playtesting is something that the designer performs throughout the entire design process to gain an insight into whether or not the game is achieving your player experience goals. 
+
+The key components of playtesting include:
+- selection 
+- recruiting
+- preparation
+- controls
+- analysis
+
 
 Here's some background on the value and process of playtesting: Watch this video
 [Playtesting](https://www.youtube.com/watch?v=on7endO4lPY)
