@@ -56,6 +56,8 @@ Kafai, Y. B., Peppler, K. A., Lemke, J., & Warschauer, M. (2011). Youth, technol
 
 Leutenegger, S., & Edgington, J. (2007, March). A games first approach to teaching introductory programming. In ACM SIGCSE Bulletin (Vol. 39, No. 1, pp. 115-118). ACM.
 
+Margolis, J., & Fisher, A. (2003). Geek mythology. Bulletin of Science, Technology & Society, 23(1), 17-20.
+
 Papert, S. (1988). A critique of technocentrism in thinking about the school of the future. In Children in the Information Age (pp. 3-18).
 
 Piaget, J. (1936). Origins of intelligence in the child. London: Routledge & Kegan Paul.
