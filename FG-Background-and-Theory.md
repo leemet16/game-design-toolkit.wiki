@@ -8,7 +8,7 @@ The ideas of [Piaget](https://en.wikipedia.org/wiki/Jean_Piaget) and [Vygotsky](
 [Vygotsky](https://en.wikipedia.org/wiki/Lev_Vygotsky) stated that higher forms of mental activity occurred during these interactions and encouraged “...a variety of internal developmental processes that are able to operate only when the child is interacting with people in his environment and in cooperation with his peers.” (Shayer, 2003, p.471). The video game building toolkit creates opportunities for collaborative work so that students can experience these benefits of social learning.
 
 # Constructionism
-Building on the works of [Piaget](https://en.wikipedia.org/wiki/Jean_Piaget) and [Vygotsky](https://en.wikipedia.org/wiki/Lev_Vygotsky), this toolkit also embraces [Papert's](https://en.wikipedia.org/wiki/Seymour_Papert) theory of [constructionism](https://en.wikipedia.org/wiki/Constructionism_(learning_theory)). [Papert](https://en.wikipedia.org/wiki/Seymour_Papert) believed that “Knowledge is not transmitted, it is constructed” (Papert, 1998, p.13). He defines [constructionism](https://en.wikipedia.org/wiki/Constructionism_(learning_theory)) in relation to [constructivism](https://en.wikipedia.org/wiki/Constructivism_(philosophy_of_education)) by stating that "[Constructivism](https://en.wikipedia.org/wiki/Constructivism_(philosophy_of_education)) is the idea that knowledge is something you build in your head. [Constructionism](https://en.wikipedia.org/wiki/Constructionism_(learning_theory)) reminds us that the best way to do that is to build something tangible—something outside your head—that is also personally meaningful” (Papert, 1998, p.14).
+Building on the works of [Piaget](https://en.wikipedia.org/wiki/Jean_Piaget) and [Vygotsky](https://en.wikipedia.org/wiki/Lev_Vygotsky), this toolkit also embraces [Papert's](https://en.wikipedia.org/wiki/Seymour_Papert) theory of [constructionism](https://en.wikipedia.org/wiki/Constructionism_(learning_theory)). [Papert](https://en.wikipedia.org/wiki/Seymour_Papert) believed that “Knowledge is not transmitted, it is constructed” (Papert, 1988, p.13). He defines [constructionism](https://en.wikipedia.org/wiki/Constructionism_(learning_theory)) in relation to [constructivism](https://en.wikipedia.org/wiki/Constructivism_(philosophy_of_education)) by stating that "[Constructivism](https://en.wikipedia.org/wiki/Constructivism_(philosophy_of_education)) is the idea that knowledge is something you build in your head. [Constructionism](https://en.wikipedia.org/wiki/Constructionism_(learning_theory)) reminds us that the best way to do that is to build something tangible—something outside your head—that is also personally meaningful” (Papert, 1988, p.14).
 
 Having students create and contribute towards something of value (a video game and wiki) allows them to engage in constructionist learning. The constructionist process also helps them engage in social learning as the game development process requires that students interact with one other and receive feedback. The intention is that students collaboratively engage in constructionist learning in order to build upon their existing knowledge. Since the toolkit will be published as a publicly accessible wiki, the general public will also have an opportunity to collaborate and contribute, which further supports [constructionism](https://en.wikipedia.org/wiki/Constructionism_(learning_theory)).
 
@@ -28,8 +28,12 @@ Fullerton, T. (2006). Play-centric games education. Computer, 39(6), 36-42.
 
 Fullerton, T. (2014). Game design workshop: a playcentric approach to creating innovative games. CRC press.
 
+Kim, B. (2015). Game mechanics, dynamics, and aesthetics. Library Technology Reports, 51(2), 17.
+
 Papert, S. (1988). A critique of technocentrism in thinking about the school of the future. In Children in the Information Age (pp. 3-18).
 
-Repenning, A., & Ioannidou, A. (2008, March). Broadening participation through scalable game design. In ACM SIGCSE Bulletin (Vol. 40, No. 1, pp. 305-309). ACM.
+Repenning, A., & Ioannidou, A. (2008). Broadening participation through scalable game design. In ACM SIGCSE Bulletin (Vol. 40, No. 1, pp. 305-309). ACM.
+
+Shabani, K. (2016). Applications of vygotsky's sociocultural approach for teachers' professional development. Cogent Education, 3(1)10.1080/2331186X.2016.1252177
 
 Shayer, M. (2003). Not just Piaget; not just Vygotsky, and certainly not Vygotsky as alternative to Piaget. Learning and instruction, 13(5), 465-485.
