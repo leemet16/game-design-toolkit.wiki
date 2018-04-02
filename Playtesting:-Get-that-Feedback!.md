@@ -9,7 +9,7 @@ Here's some background on the value and process of playtesting: Watch this video
 
 ![Feedback](https://github.com/leemet16/game-design-toolkit/blob/master/images//game-survey.jpeg.jpg)
 
-Image Source: Dom - http://www.hellblade.com/usability-focus-testing-and-playtesting/
+Image Source: [Dom](http://www.hellblade.com/usability-focus-testing-and-playtesting/)
 
 The key steps of playtesting according to Fullerton (2014) include:
 1. **Recruit your testers:**
