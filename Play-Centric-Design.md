@@ -15,7 +15,7 @@ Fig. 1. Fullerton, T. (2014). Model for iterative game design: playtest, evaluat
 From game design workshop: a playcentric approach to creating innovative games. CRC press.
 
 # Digging Deeper
-David Mullich from the Los Angeles Film School has posted a great series of presentations that cover the [game design process](https://www.slideshare.net/dmullich/sgi-3-design). Some additional presentations are included here: 
+[David Mullich](https://www.slideshare.net/dmullich) from the Los Angeles Film School has posted a great series of presentations that cover the [game design process](https://www.slideshare.net/dmullich/sgi-3-design). Some additional presentations are included here: 
 * [Game Mechanics](https://www.slideshare.net/dmullich/lafs-game-mechanics-the-core-mechanic-82787167)
 * [Narrative Elements](https://www.slideshare.net/dmullich/lafs-game-mechanics-narrative-elements-84405950)
 * [Social Mechanics](https://www.slideshare.net/dmullich/lafs-game-mechanics-social-mechanics-83619203)
