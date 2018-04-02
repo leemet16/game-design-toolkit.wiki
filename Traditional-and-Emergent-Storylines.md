@@ -1,6 +1,6 @@
-Movie storylines have a set beginning, middle, and end, and are referred to as linear or **traditional storylines** (https://www.mcvuk.com/development/designing-game-narrative-how-to-create-a-great-story). When people watch a movie, they are passive viewers, and no action of their own will impact how the story unfolds. 
+Movie storylines have a set beginning, middle, and end, and are referred to as linear or **traditional storylines** (Terence, 2013). When people watch a movie, they are passive viewers, and no action of their own will impact how the story unfolds. 
 
-Games, on the other hand, allow players to step into the experience and make decisions that, depending on the mechanics of the game, could possibly impact how the story unfolds. Storylines that unfold based on player decisions are referred to as emergent storylines. Decisions that can affect the storyline include **actions** (e.g. choosing to take one path over another) and [**narrative choices**](https://github.com/leemet16/game-design-toolkit/wiki/Narration-and-Dialogue) (e.g. choosing to say something nice to a character as opposed to something mean). 
+Games, on the other hand, allow players to step into the experience and make decisions that, depending on the mechanics of the game, could possibly impact how the story unfolds. Storylines that unfold based on player decisions are referred to as emergent storylines (Lee, 2011). Decisions that can affect the storyline include **actions** (e.g. choosing to take one path over another) and [**narrative choices**](https://github.com/leemet16/game-design-toolkit/wiki/Narration-and-Dialogue) (e.g. choosing to say something nice to a character as opposed to something mean). 
 
 ![](https://github.com/leemet16/game-design-toolkit/blob/master/images/dialogue-tree.jpg)
 Image Source: [Wikiwand](http://www.wikiwand.com/en/Dialog_tree)
@@ -27,3 +27,8 @@ alt="Video Image" width="340" height="280" border="10" /></a>
 <a href="https://www.youtube.com/watch?v=7iklM_djBeY
 " target="_blank"><img src="http://img.youtube.com/vi/7iklM_djBeY/0.jpg" 
 alt="Video Image" width="340" height="280" border="10" /></a>
+
+### References 
+Lee, J. (2011). Interpretation of emergent game storytelling structure through MDA framework. Archives of Design Research, 24(4), 395-405.
+
+Terence, L (2013). Designing game narrative: How to create a great story. MCV. Retrieved from https://www.mcvuk.com/development/designing-game-narrative-how-to-create-a-great-story.
