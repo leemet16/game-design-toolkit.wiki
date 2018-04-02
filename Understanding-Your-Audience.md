@@ -24,10 +24,10 @@ Keep your audience’s skill level in mind as you design your game to ensure it 
 # Interests and Motivations
 In order to better understand what your audience enjoys when it comes to video games, take some time to figure out what kinds of games they usually play. Doing this will give you a better sense of the challenges and stories they enjoy. It will also help you understand what motivates them to play, which will help you determine what sorts of elements you should consider putting into your game.
 
-Even if if you don’t know what types of video games your audience plays or they don’t play video games at all ([non-gamers](https://github.com/leemet16/game-design-toolkit/wiki/Understanding-Your-Audience#skill-level)), you can still incorporate “motivating” elements into your game. People are motivated to play video games for a variety of reasons but some of the more common reasons are as follows:
+Even if if you don’t know what types of video games your audience plays or they don’t play video games at all ([non-gamers](https://github.com/leemet16/game-design-toolkit/wiki/Understanding-Your-Audience#skill-level)), you can still incorporate “motivating” elements into your game. According to Sherry (2013), people are motivated to play video games for a variety of reasons but some of the more common reasons are as follows:
 * **Social reasons**: People want to interact with and make friends with other characters or players.
 * **Emotional reasons**: People want to have fun and experience the satisfaction of achieving [rewards](https://github.com/leemet16/game-design-toolkit/wiki/Rewards) (eg. a high score).
-* **Intellectual reasons**: People want to feel challenged and have opportunities to be creative, compete, discover, and experience different identities (Sherry, 2013).
+* **Intellectual reasons**: People want to feel challenged and have opportunities to be creative, compete, discover, and experience different identities.
 
 When you’re developing your game, ask yourself which of these elements should be incorporated into your game. Will you include **social elements** like [role playing](https://en.wikipedia.org/wiki/Role-playing_video_game)? What sort of **[rewards](https://github.com/leemet16/game-design-toolkit/wiki/Rewards)** will players receive for progressing through your game? Will players be **competing** with other characters or players? Incorporating some of these elements into your game can make your game much more interesting and engaging for your audience.
 
