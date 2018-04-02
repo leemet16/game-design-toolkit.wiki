@@ -11,11 +11,11 @@ When we create a game, we keep both perspectives in mind and, most importantly, 
 
 # Emotional Responses  
 People like a variety of games for a variety of different reasons. In general, games will generate one or more emotional responses. Emotional responses for a game could be related to the following elements:
-* fantasy;
-* challenge;
-* fellowship;
-* discovery; and
-* expression.
+* Fantasy
+* Challenge
+* Fellowship
+* Discovery
+* Expression
 
 ## ![Activity](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity-small.png)Consider Emotions!
 As you design your game, consider the game-player perspective and the emotional responses you are trying to create. In your [Game Development Journal](https://github.com/leemet16/game-design-toolkit/wiki/Game-Development-Journal), answer the following questions:
