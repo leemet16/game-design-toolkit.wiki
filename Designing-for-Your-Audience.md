@@ -13,7 +13,7 @@ First, [determine who will be the audience for your game](https://github.com/lee
 Then, in your [Game Development Journal](Game-Development-Journal) write out a detailed description that includes **age**, **skill level**, and **what types of video games they play** (or what types of video games you think they play or would play based on their age and skill level). Remember to refer to this description often throughout the game development process so that your game is both engaging and appropriate for your audience.
 
 # Creating User Friendly Design
-Once you actually begin developing your game, make sure you keep user friendliness at the forefront of your design. The instructions and goals of your game should be clear so that players understand exactly how to play the game. This will also give them a sense of purpose and motivation to complete it (reference). 
+Once you actually begin developing your game, make sure you keep user friendliness at the forefront of your design. The instructions and goals of your game should be clear so that players understand exactly how to play the game. This will give them a sense of purpose and motivation to complete it. 
 
 The actual game play and layout of the game should be fairly straightforward and intuitive to prevent any confusion on the part of players. This will be especially helpful for players who are not experienced gamers. Make sure to check out the [visual and audio considerations](https://github.com/leemet16/game-design-toolkit/wiki/Visual-and-audio-considerations) page to learn more about how you can make your game more user friendly.
 
