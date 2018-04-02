@@ -8,12 +8,12 @@ The toolkit provides many tools that can be used in designing and building an [e
 ### Digital Literacy
 One of the main goals of this toolkit is to promote and support digital literacy, game literacy, and 21st century skills (Griffin & Care, 2014, p.18). Game literacy refers to the multidimensional combination of practices including but not limited to reading, writing, interactive design, programming, engineering, multitasking, [system design](https://en.wikipedia.org/wiki/Systems_design), storytelling, role playing, and exercising judgement (Dormans, 2012, p.2). The toolkit will embrace the idea that teaching game design, programming, wiki-based teamwork, [web 2.0](https://en.wikipedia.org/wiki/Web_2.0) communication, and project management skills are of utmost importance in creating transferable and contemporary learning skills as well as game-media digital literacy amongst students (Caperton, 2010, p.10).
 
-**** add more literacy content.
+**** add more literacy content. Harmeet
 
 ### Diversity and Inclusiveness
 Researchers have associated the term “geek mythology” with programming culture since it often comes across like an “exclusive ‘clubhouse’ that is not accessible to girls and minorities” (Kafai, Peppler, Lemke, & Warschauer, 2011, p. 94). Stereotypes such as gaming being a “boy’s thing” dissuade many girls from entering this field. Consequently, girls tend to show less interest in game development and have less experience and skill (Denner, Werner, Bean, & Campe, 2005). People of different ethnicities also feel dissuaded because they typically only hear of and see Caucasian and Asian developers (Kafai & Burke, 2015). Teaching students how to create games could help dissolve these barriers and generate interest in populations who typically do not have experience or interest in this field. 
 
-***paraphrase list from virtuous cycle**
+***paraphrase list from virtuous cycle** Lee
 
 As discussed in [forming your team](https://github.com/leemet16/game-design-toolkit/wiki/Getting-Started#forming-your-team), there are many different roles and skills needed to create a game. In addition, the supporting videos highlight a range of backgrounds and views on diversity. 
 
