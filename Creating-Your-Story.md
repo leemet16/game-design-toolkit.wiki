@@ -19,6 +19,10 @@ alt="Video Image" width="340" height="280" border="10" /></a>
 alt="Video Image" width="340" height="280" border="10" /></a> 
 
 ### References
+Extra Credits. (2013, February 7). _How To Start Your Game Narrative - Design Mechanics First - Extra Credits_ [video file]. Retrieved from https://www.youtube.com/watch?v=22HoViH4vOU&t=2s
+
+Extra Credits. (2012, January 25). _Bad Writing - Why Most Games Tell Bad Stories - Extra Credits_ [video file]. Retrieved from https://www.youtube.com/watch?v=KG1ziCvLkJ0
+
 Rouse, R. (2004). Game Design: Theory and Practice (2nd Edition). Texas: Wordware Publishing, Inc.
 
 Terence, L (2013). Designing game narrative: How to create a great story. MCV. Retrieved from https://www.mcvuk.com/development/designing-game-narrative-how-to-create-a-great-story.
