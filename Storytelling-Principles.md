@@ -9,18 +9,20 @@ If you are, however, considering incorporating storytelling elements into your g
 * [Will there be narration and/or dialogue?](https://github.com/leemet16/game-design-toolkit/wiki/Narration-and-Dialogue)
 * [How will I incorporate the story into my game?](https://github.com/leemet16/game-design-toolkit/wiki/Traditional-and-Emergent-Storylines)
 
-Once you have finished reading through the above pages you will have a better idea of what decisions you have to make when creating a story for your video game. If you have decided that you want to create a story for your game, complete the following activity (**you do not need to complete this activity if you do not want your game to have a story**):
+Once you have finished reading through the above pages you will have a better idea of what decisions you have to make when creating a story for your video game. 
 
 ## ![Activity](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity-small.png)Create a Story!
 
-In order to start creating your own story, write the answers to the following questions in your [Game Development Journal](https://github.com/leemet16/game-design-toolkit/wiki/Game-Development-Journal) (remember to keep your answers brief as too much detail may limit you):
-* What is your story?
+Write the answers to the following questions in your [Game Development Journal](https://github.com/leemet16/game-design-toolkit/wiki/Game-Development-Journal) (remember to keep your answers brief as too much detail may limit you):
+* What is your story? If your game is not story-driven, explain your rationale.
+
+If your game is story-driven, answer these additional questions:
 * Where will the story take place?
 * Who are the characters?
 * Is there a background story that players must know in order to understand your story? What is it?
 * Do you want your story to have narration and/or dialogue?
 * Do you want your story to have a linear or emergent storyline?
-* **Or**, if a story is not a good fit for your game, record some thoughts explaining your rationale.
+
 
 These questions are designed to help you start thinking about elements of your story and storytelling process. Keep in mind that your answers may change as you actually start designing your game (Rouse, 2004).
 
