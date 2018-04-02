@@ -1,21 +1,7 @@
 Playtesting is the single most **important** activity in the design process. Playtesting is a phase
-that the designer experiences the entire design process to gather information into whether or not the game is achieving its goals.  
+that the designer experiences during the entire design process to gather information into whether or not the game is achieving its goals. Playtesting starts with your initial prototype and continues every single subsequent version of your game.
 
-Playtesting involves getting this  _feedback_, from yourself, your team, and from other students (classmates) and intended game-players at various stages in the game development process. This input can help you modify or tweak your game at various stages to ensure that the game remains effective and engaging.
-
-The key components of playtesting include:
-- recruiting your testers:
-At the very beginning of the process, you and your team may be the only testers. As the game develops, you can enlist your classmates or larger community. It is important however that your intended audience (elementary school students) be part of your testing group to ensure the goals of the game are reached when your game-players use it.
-- conducting your playtesting session:
-Now that you have a group of testers ready to give feedback on your game, it's time to start the playtesting session. 
--> introduce the testers briefly to what will happen during the session (you can have testers playtest in a group or individually)
--> have an initial discussion to get the conversation started and find out what other games they play and like that may be similar to yours
--> have them "play" the game for bewteen 15 and 20 minutes; remind them that they are to give any and all types of feedback on the game (there are no wrong answers);  encourage them to think out loud so you can take note of their comments; if they forget to continue "thinking" out loud then gently remind them
--> prepare to have one-on-one discussions with each tester to get more details on their experience; try not to answer their comments immediately or lead the conversation in a certain direction and focus more on taking notes. 
-- taking notes:
-Make sure that you take notes on everything that is mentioned by your testers. You will not be able to remember all the comments. Divide the notes into sections, for example, observations you made while they were playing, feedback they raised while playing and input received when you asked them questions after the game
-- analysis
-
+Playtesting involves getting this  _feedback_, from yourself, your team, and from other students (classmates) and intended game-players to help you modify or tweak your game to ensure that the game remains effective and engaging.
 
 Here's some background on the value and process of playtesting: Watch this video
 [Playtesting](https://www.youtube.com/watch?v=on7endO4lPY)
@@ -25,23 +11,30 @@ Here's some background on the value and process of playtesting: Watch this video
 
 Image Source: ???
 
-## Get Feedback Early and Often
+The key steps of playtesting include:
+1. **Recruit your testers:**
+At the very beginning of the process, you and your team may be the only testers. As the game develops, you can enlist your classmates or larger community. It is important however that your intended audience (elementary school students) be part of your testing group to ensure the goals of the game are reached when your game-players use it.
+1. **Conduct your playtesting session:**
+Now that you have a group of testers ready to give feedback on your game, it's time to start the playtesting session. Introduce the testers briefly to what will happen during the session (you can have testers playtest in a group or individually). Have an initial discussion to get the conversation started and find out what other games they play and like that may be similar to yours. Guide them to "play" the game for between 15 and 20 minutes; remind them that they are to give any and all types of feedback (you choose how they will provide this feedback) on the game (there are no wrong answers);  If you are using direct feedback, then encourage them to think out loud so you can take note of their comments and if they forget to continue "thinking" out loud then gently remind them. Try to get as much input as you can from the tester to get more details on their experience. Consider also using surveys or rating systems. Try not to answer their comments immediately or lead the conversation in a certain direction and focus more on taking notes. If you are using questionnaires then read:[Questionnaires](https://www.schellgames.com/blog/insights/the-definitive-guide-to-playtest-questions) .If you are unsure of how to formulate the questions for users, read this [article](https://blog.instabug.com/2017/05/what-to-ask-mobile-app-beta-testers/). 
 
-Explore multiple ways to obtain feedback from playtesting:
-* [Questionnaires](https://www.schellgames.com/blog/insights/the-definitive-guide-to-playtest-questions) 
-* Surveys
-* Rating systems
-* Direct feedback (have a conversation with your players)
+3. **Organize and summarize**:
+If you are using direct feedback (i.e. conversation with your testers), make sure that you take notes on everything that is mentioned by your testers. You will not be able to remember all the comments without writing them down. Divide the notes into sections, for example, observations you made while they were playing, feedback they raised while playing and input received when you asked them questions after the game. If you are using questionnaires or surveys, be sure to group them in appropriate sections to create your summary. Look at your summary notes and see if there are obvious groupings to the feedback that you received (types of comments, areas of your game, etc.).
+4. **Analyze:**
+Review your summary notes and analyze the comments. Some will be very useful while others may be trivial. Apply the valid feedback and modify your prototype (or any version of the game) and get ready for another playtesting session. 
 
-If you are unsure of how to formulate the questions for users, read this [article](https://blog.instabug.com/2017/05/what-to-ask-mobile-app-beta-testers/). 
+### Tips
+* Make it as easy as possible for the player to provide feedback to you. You can also consider [developing a channel within the game to get feedback](https://www.helpshift.com/blog/in-game-feedback/).
 
-Make it as easy as possible for the player to provide feedback to you. You can also consider [developing a channel within the game to get feedback](https://www.helpshift.com/blog/in-game-feedback/).
+* The ideal tester doesn't know you at all. 
 
+* The earlier you start playtesting, the better.
+
+### Real World
 Playtesting is a critical step that all game developers must incorporate in their efforts. Even professional game development companies such as [Microsoft](https://www.microsoft.com/en-us/playtest), [Ubisoft](https://playtest-secure.ubi.com/index.php), [EA](https://www.ea.com/playtesting), [Activision](https://www.activision.com/company/playtest), and others use playtesting.
 
 ## ![Activity](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity-small.png)Playtest!
 
-Start your playtesting cycle and get feedback (you choose the method by which you get that feedback) from at least 5 players within your targetted audience.
+Start your playtesting cycle and get feedback (you choose the method by which you get that feedback) from at least 5 players (at least 3 need to be from your targetted audience).
 
 ### References
 Fullerton, T. (2006). Play-centric games education. Computer, 39(6), 36-42.
