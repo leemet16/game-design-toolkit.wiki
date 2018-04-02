@@ -7,7 +7,7 @@ Image Source: [Wikiwand](http://www.wikiwand.com/en/Dialog_tree)
 
 In emergent storylines, these choices impact how the player progresses through the game and can potentially lead to very different **paths** and **endings**. For example, choosing to go east instead of west may lead you to a more difficult level with more reward points.
 
-Whether you choose to use a linear or emergent storyline will have a large impact on how you go about creating your story. If you decide to use an emergent storyline, you will need to account for all the different **paths** a player could take. This can be quite time consuming if there are a lot of player choices. 
+Whether you choose to use a linear or emergent storyline will have a large impact on how you go about creating your story. If you decide to use an emergent storyline, you will need to account for all the different **paths** a player could take (tools like [MindMeister](https://www.mindmeister.com) can help you map out your story). This can be quite time consuming if there are a lot of player choices. 
 
 Ask yourself the following questions if you are considering using an emergent storyline:
 * Does the [game development tool](https://github.com/leemet16/game-design-toolkit/wiki/Development-Tools) I’m using allow me to create an emergent storyline? In other words, does the tool allow me incorporate player choice in a way that affects the overall story?
