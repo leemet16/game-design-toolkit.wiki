@@ -9,7 +9,7 @@ The **user** (aka your **game-player**), is the key to all of these efforts. You
 This Game Design Toolkit contains many pages to guide you through the design and development of your game. Throughout the guide there are [activities](https://github.com/leemet16/game-design-toolkit/wiki/Activities) that you should complete.
 
 ## Support
-Game development is a social experience. [Communities](Succeeding-with-Communities) can help you understand feedback, overcome challenges, and become aware of alternate game creation approaches (regarding story, development, mechanics, etc.).
+Game development is a social experience (Burke & Kafai, 2014, p.702). [Communities](Succeeding-with-Communities) can help you understand feedback, overcome challenges, and become aware of alternate game creation approaches (regarding story, development, mechanics, etc.).
 
 ### ![Activity](https://github.com/leemet16/game-design-toolkit/blob/master/images/activity-small.png)Get Support! Give Support!
 
@@ -50,6 +50,8 @@ You've completed Getting Started! Proceed to [Ideas](https://github.com/leemet16
 
 ### References
 Bernard, Z. (2018, April 01). The founder of one of San Francisco's hottest startups reveals how diversity is the key to building a multi-million dollar company. Retrieved April 01, 2018, from http://www.businessinsider.com/weebly-reveals-how-diversity-is-key-to-its-success-2018-3
+
+Burke, Q., & Kafai, Y. B. (2014). Decade of game making for learning: From tools to communities. Handbook of digital games, 689-709.
 
 Fullerton, T., Fron, J., Pearce, C., & Morie, J. (2008). Getting girls into the game: Towards a ‘virtuous cycle’. Beyond Barbie and Mortal Kombat: New perspectives on gender and gaming, 161-176.
 
