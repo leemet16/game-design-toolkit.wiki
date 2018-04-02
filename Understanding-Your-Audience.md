@@ -26,10 +26,10 @@ In order to better understand what your audience enjoys when it comes to video g
 
 Even if if you don’t know what types of video games your audience plays or they don’t play video games at all ([non-gamers](https://github.com/leemet16/game-design-toolkit/wiki/Understanding-Your-Audience#skill-level)), you can still incorporate “motivating” elements into your game. People are motivated to play video games for a variety of reasons but some of the more common reasons are as follows:
 * **Social reasons**: People want to interact with and make friends with other characters or players.
-* **Emotional reasons**: People want to have fun and experience the satisfaction of achieving rewards (eg. a high score).
+* **Emotional reasons**: People want to have fun and experience the satisfaction of achieving [rewards](https://github.com/leemet16/game-design-toolkit/wiki/Rewards) (eg. a high score).
 * **Intellectual reasons**: People want to feel challenged and have opportunities to be creative, compete, discover, and experience different identities (Sherry, 2013).
 
-When you’re developing your game, ask yourself which of these elements should be incorporated into your game. Will you include **social elements** like [role playing](https://en.wikipedia.org/wiki/Role-playing_video_game)? What sort of **rewards** will players receive for progressing through your game? Will players be **competing** with other characters or players? Incorporating some of these elements into your game can make your game much more interesting and engaging for your audience.
+When you’re developing your game, ask yourself which of these elements should be incorporated into your game. Will you include **social elements** like [role playing](https://en.wikipedia.org/wiki/Role-playing_video_game)? What sort of **[rewards](https://github.com/leemet16/game-design-toolkit/wiki/Rewards)** will players receive for progressing through your game? Will players be **competing** with other characters or players? Incorporating some of these elements into your game can make your game much more interesting and engaging for your audience.
 
 ### References
 Dunniway, T. (2015). Designing Games for an Audience. Linked In. Retrieved from https://www.linkedin.com/pulse/designing-games-audience-troy-dunniway
