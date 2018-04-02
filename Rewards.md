@@ -15,6 +15,6 @@ You can use different combinations of rewards in your game, but you'll have to s
 alt="Video Image" width="340" height="280" border="10" /></a>
 
 ### References
-Extra Credits. (2013, March 28). _Intrinsic vs Extrinsic - Designing Good Rewards in Games - Extra Credits _[video file]. Retrieved from http://www.youtube.com/watch?feature=player_embedded&v=h86g-XgUCA8
+Extra Credits. (2013, March 28). _Intrinsic vs Extrinsic - Designing Good Rewards in Games - Extra Credits_ [video file]. Retrieved from http://www.youtube.com/watch?feature=player_embedded&v=h86g-XgUCA8
 
 Schell, J. (2008) The Art of Game Design: A Book of Lenses. Massachusetts: Elsevier Inc.
