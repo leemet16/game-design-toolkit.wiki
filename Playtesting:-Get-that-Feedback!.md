@@ -1,15 +1,19 @@
-Playtesting is the single most important activity in the design process. Playtesting is something
-that the designer performs throughout the entire design process to gain an insight into whether or not the game is achieving your player experience goals.  
+Playtesting is the single most **important** activity in the design process. Playtesting is a phase
+that the designer experiences the entire design process to gather information into whether or not the game is achieving its goals.  
 
-In order to ensure your game achieves its **goal**, it will be necessary to obtain _feedback_, in addition from yourself, is from other students (classmates) and intended game-players at various stages in the game development process. This feedback can help you modify or tweak your game at various stages to ensure that the game remains effective and engaging.
-
-Playtesting is something that the designer performs throughout the entire design process to gain an insight into whether or not the game is achieving your player experience goals. 
+Playtesting involves getting this  _feedback_, from yourself, your team, and from other students (classmates) and intended game-players at various stages in the game development process. This input can help you modify or tweak your game at various stages to ensure that the game remains effective and engaging.
 
 The key components of playtesting include:
-- selection 
-- recruiting
-- preparation
-- controls
+- recruiting your testers:
+At the very beginning of the process, you and your team may be the only testers. As the game develops, you can enlist your classmates or larger community. It is important however that your intended audience (elementary school students) be part of your testing group to ensure the goals of the game are reached when your game-players use it.
+- conducting your playtesting session:
+Now that you have a group of testers ready to give feedback on your game, it's time to start the playtesting session. 
+-> introduce the testers briefly to what will happen during the session (you can have testers playtest in a group or individually)
+-> have an initial discussion to get the conversation started and find out what other games they play and like that may be similar to yours
+-> have them "play" the game for bewteen 15 and 20 minutes; remind them that they are to give any and all types of feedback on the game (there are no wrong answers);  encourage them to think out loud so you can take note of their comments; if they forget to continue "thinking" out loud then gently remind them
+-> prepare to have one-on-one discussions with each tester to get more details on their experience; try not to answer their comments immediately or lead the conversation in a certain direction and focus more on taking notes. 
+- taking notes:
+Make sure that you take notes on everything that is mentioned by your testers. You will not be able to remember all the comments. Divide the notes into sections, for example, observations you made while they were playing, feedback they raised while playing and input received when you asked them questions after the game
 - analysis
 
 
