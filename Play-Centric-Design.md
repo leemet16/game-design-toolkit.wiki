@@ -2,7 +2,7 @@
 Image Source: [David Mullich](https://www.slideshare.net/dmullich/lafs-game-design-6-conceptualization)
 
 -----
-This guide encourages you to follow the Play-Centric process, which focuses on the game-player and is iterative, incremental, and [agile](https://youtu.be/rf8Gi2RLKWQ). 
+This guide encourages you to follow the Play-Centric design process, developed by Fullerton (2006), which focuses on the game-player and is iterative, incremental, and [agile](https://youtu.be/rf8Gi2RLKWQ). 
 
 The **game-player** is the key. You are building a game for them and you'll want to focus on and involve them throughout the game creation effort. In order to succeed, your efforts should proceed in an iterative fashion - take small steps, validate, and adjust as necessary. Along the way, you can adjust your goals for player experience, create and use [prototypes](https://github.com/leemet16/game-design-toolkit/wiki/Storyboarding-and-Prototyping), and conduct playtesting sessions. 
 
