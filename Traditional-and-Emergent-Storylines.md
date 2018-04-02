@@ -29,6 +29,12 @@ alt="Video Image" width="340" height="280" border="10" /></a>
 alt="Video Image" width="340" height="280" border="10" /></a>
 
 ### References 
+Extra Credits. (2014, July 23). _Choices vs Consequences - What Player Decisions Mean in Games - Extra Credits_ [video file]. Retrieved from https://www.youtube.com/watch?v=7iklM_djBeY
+
+Games as Literature. (2015, June 15). _Games as Lit. 101 - Emergent Narrative_ [video file]. Retrieved from https://www.youtube.com/watch?v=_tvvgRvxbWI
+
 Lee, J. (2011). Interpretation of emergent game storytelling structure through MDA framework. Archives of Design Research, 24(4), 395-405.
 
 Terence, L (2013). Designing game narrative: How to create a great story. MCV. Retrieved from https://www.mcvuk.com/development/designing-game-narrative-how-to-create-a-great-story.
+
+
