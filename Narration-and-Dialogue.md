@@ -15,3 +15,8 @@ alt="Video Image" width="340" height="280" border="10" /></a>
 <a href="https://www.youtube.com/watch?v=5j1PXhkXJ2A
 " target="_blank"><img src="http://img.youtube.com/vi/5j1PXhkXJ2A/0.jpg" 
 alt="Video Image" width="340" height="280" border="10" /></a>
+
+### References
+Extra Credits. (2013, March 14). _More Than Exposition - Building Worlds without Info Dumps - Extra Credits_ [video file]. Retrieved from https://www.youtube.com/watch?v=TEERJ1a2rsU&t=1s
+
+Extra Credits. (2013, March 21). _Word Choice - How to Handle Exposition in Games - Extra Credits_ [video file]. Retrieved from https://www.youtube.com/watch?v=5j1PXhkXJ2A
