@@ -1,4 +1,4 @@
-In order to create a successful game, you must design for your audience! Designing for your audience is an important part of the Play-Centric approach because it ensures your audience’s interests and needs are met. This will reduce the amount of feedback loops you will have to go through.
+In order to create a successful game, you must design for your audience! Designing for your audience is an important part of the Play-Centric approach because it ensures your audience’s interests and needs are met. This will reduce the amount of feedback and revision loops you will have to go through.
 
 # Understanding Your Audience
 The first step to designing for your audience is understanding **who they are** and **what their interests are**. Before you even begin creating your game, ask yourself the following questions about your audience:
