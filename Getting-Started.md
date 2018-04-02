@@ -55,6 +55,4 @@ Fullerton, T., Fron, J., Pearce, C., & Morie, J. (2008). Getting girls into the 
 
 Kafai, Y. B., & Peppler, K. A. (2011). Youth, technology, and DIY: Developing participatory competencies in creative media production. Review of research in education, 35(1), 89-119.
 
-Margolis, J., & Fisher, A. (2003). Geek mythology. Bulletin of Science, Technology & Society, 23(1), 17-20.
-
 Mullich, D. (2014, June 18). LAFS Game Design 6 - Conceptualization. Retrieved March 27, 2018, from https://www.slideshare.net/dmullich/lafs-game-design-6-conceptualization
