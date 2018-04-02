@@ -31,8 +31,7 @@ Explore multiple ways to obtain feedback from playtesting:
 
 If you are unsure of how to formulate the questions for users, read this [article](https://blog.instabug.com/2017/05/what-to-ask-mobile-app-beta-testers/). 
 
-Make it as easy as possible for the player to provide feedback to you. You can also consider developing a channel within the game to get feedback.
-https://www.helpshift.com/blog/in-game-feedback/  >>**which text should link to this site? -H**<<
+Make it as easy as possible for the player to provide feedback to you. You can also consider [developing a channel within the game to get feedback](https://www.helpshift.com/blog/in-game-feedback/).
 
 Playtesting is a critical step that all game developers must incorporate in their efforts. Even professional game development companies such as [Microsoft](https://www.microsoft.com/en-us/playtest), [Ubisoft](https://playtest-secure.ubi.com/index.php), [EA](https://www.ea.com/playtesting), [Activision](https://www.activision.com/company/playtest), and others use playtesting.
 
