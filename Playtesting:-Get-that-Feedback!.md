@@ -1,5 +1,5 @@
 Playtesting is the single most **important** activity in the design process. Playtesting is a phase
-that drives the entire design process to gather information into whether or not the game is achieving its goals. Playtesting starts with your initial prototype and continues every single subsequent version of your game.
+that drives the entire design process to gather information into whether the game is achieving its goals. Playtesting starts with your initial prototype and continues every single subsequent version of your game.
 
 Playtesting involves getting this  _feedback_, from yourself, your team, and from other students (classmates) and intended game-players to help you modify or tweak your game to ensure that the game remains effective and engaging.
 
