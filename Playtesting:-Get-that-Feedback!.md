@@ -11,7 +11,7 @@ Here's some background on the value and process of playtesting: Watch this video
 
 Image Source: http://www.hellblade.com/usability-focus-testing-and-playtesting/
 
-The key steps of playtesting include:
+The key steps of playtesting according to Fullerton (2014) include:
 1. **Recruit your testers:**
 At the very beginning of the process, you and your team may be the only testers. As the game develops, you can enlist your classmates or larger community. It is important however that your intended audience (elementary school students) be part of your testing group to ensure the goals of the game are reached when your game-players use it.
 1. **Conduct your playtesting session:**
