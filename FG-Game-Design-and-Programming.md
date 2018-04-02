@@ -18,7 +18,7 @@ The MIT offers a number of excellent resources.
 * [Design and Development of Games for Learning](https://www.edx.org/course/design-development-games-learning-mitx-11-127x-0)
 
 ## Microsoft
-We talked about the many roles within the [development team](Getting-Started#form-your-team) and made it clear that there is more to game design and implementation than just coding. Having said that, coding is still important! Microsoft offers a course to help you improve how you develop code: 
+We talked about the many roles within the [development team](https://github.com/leemet16/game-design-toolkit/wiki/Getting-Started#forming-your-team) and made it clear that there is more to game design and implementation than just coding. Having said that, coding is still important! Microsoft offers a course to help you improve how you develop code: 
 [Writing Professional Code](https://www.edx.org/course/writing-professional-code-microsoft-dev275x-1).
 
 They've also partnered with the University of Michigan to offer
