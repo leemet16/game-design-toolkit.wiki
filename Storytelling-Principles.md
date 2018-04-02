@@ -1,6 +1,6 @@
 Should your game have a [story](https://github.com/leemet16/game-design-toolkit/wiki/Creating-Your-Story)? Does it need a story?
 
-Unlike movies, TV shows, and novels, games do not always require a story in order to appeal to audiences and be successful. [Tetris](https://tetris.com/play-tetris) is a good example of a game that succeeds without a story. Ultimately, the most crucial aspect of a game is its **gameplay** and the **level of interactivity** players experience (Lee). 
+Unlike movies, TV shows, and novels, games do not always require a story in order to appeal to audiences and be successful. [Tetris](https://tetris.com/play-tetris) is a good example of a game that succeeds without a story. Ultimately, the most crucial aspect of a game is its **gameplay** and the **level of interactivity** players experience (Lee, 2013). 
 
 If you are, however, considering incorporating storytelling elements into your game, ask yourself the following questions:
 * [What is the story?](https://github.com/leemet16/game-design-toolkit/wiki/Creating-Your-Story)
@@ -22,9 +22,13 @@ In order to start creating your own story, write the answers to the following qu
 * Do you want your story to have a linear or emergent storyline?
 * **Or**, if a story is not a good fit for your game, record some thoughts explaining your rationale.
 
-These questions are designed to help you start thinking about elements of your story and storytelling process. Keep in mind that your answers may change as you actually start designing your game. 
+These questions are designed to help you start thinking about elements of your story and storytelling process. Keep in mind that your answers may change as you actually start designing your game (Rouse, 2004).
 
 You can use some of these answers to complete the [Game Design Canvas](https://github.com/leemet16/game-design-toolkit/wiki/Ideas#generate-game-ideas) and to help you during the [storyboarding](https://github.com/leemet16/game-design-toolkit/wiki/Storyboarding-and-Prototyping#storyboarding) process.
 
 ## References
 Mullich, D. (2014, June 09). LAFS Game Design 1 - Dramatic Elements. Retrieved March 29, 2018, from https://www.slideshare.net/dmullich/gd1-session-4
+
+Rouse, R. (2004). Game Design: Theory and Practice (2nd Edition). Texas: Wordware Publishing, Inc.
+
+Terence, L (2013). Designing game narrative: How to create a great story. MCV. Retrieved from https://www.mcvuk.com/development/designing-game-narrative-how-to-create-a-great-story.
