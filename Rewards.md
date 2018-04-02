@@ -1,23 +1,12 @@
-(writing out content right now...)
+As game-players are advancing through your game and completing different tasks, make sure to reward them. Well crafted and well implemented rewards will keep players interested in your game and will motivate them to keep coming back for more.
 
-Rewards keep players playing. 
-
-There are several different types of player rewards you can include in your game (will condense and simplify this list):
-* Praise
-* Points
-* Prolonged play
-* A gateway
-* Spectacle
-* Expression
-* Powers
-* Resources
-* Completion (Schell, 2008)
-
-Here are some examples of how rewards can be used in video games (maybe condense into previous list):
-* Receiving an extra life for beating a level
-* Receiving 10 points for completing a puzzle
-* Unlocking an extra character after beating an entire world
-* (include more)
+You can reward game-players in various different ways. Here are some of the more common rewards used in video games:
+* **Praise**: Tell them “Good job!” through on screen text or special sound effects or animations.
+* **Points**: Give them points. Consider giving higher points for taking on particularly difficult challenges.  
+* **Powers**: Give them boost in power (extra speed, special weapons, etc.).
+* **Resources**: Give them extra resources (food, money, etc.).
+	
+You can use different combinations of rewards in your game, but you'll have to spend some time figuring out how to place these rewards within your game and when and how players should actually receive them. Watch the following video to learn more about creating rewards for your game:
 
 **Intrinsic vs Extrinsic - Designing Good Rewards in Games - Extra Credits** ~5:47
 
