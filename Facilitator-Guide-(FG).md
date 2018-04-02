@@ -42,6 +42,8 @@ Caperton, I. H. (2010). Toward a theory of game-media literacy: Playing and buil
 
 Carnegie Mellon University. (2016). What are best practices for designing group projects? Retrieved March 30, 2018, from https://www.cmu.edu/teaching/designteach/teach/instructionalstrategies/groupprojects/design.html
 
+Denner, J., Werner, L., & Ortiz, E. (2012). Computer games created by middle school girls: Can they be used to measure understanding of computer science concepts? Computers & Education, 58(1), 240-249. doi: 10.1016/j.compedu.2011.08.006
+
 Dormans, J. (2012). Engineering emergence: applied theory for game design. Universiteit van Amsterdam [Host].
 
 Griffin, P., & Care, E. (Eds.). (2014). Assessment and teaching of 21st century skills: Methods and approach. Springer.
