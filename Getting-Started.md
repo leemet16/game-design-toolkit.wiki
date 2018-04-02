@@ -2,7 +2,7 @@
 Image Source: [David Mullich](https://www.slideshare.net/dmullich/lafs-game-design-6-conceptualization)
 
 --------
-In building your game, we encourage you to follow the [Play-Centric Design process](https://github.com/leemet16/game-design-toolkit/wiki/Play-Centric-Design), which focuses on the game-player, is iterative, incremental, and [agile](https://youtu.be/rf8Gi2RLKWQ). We also encourage you to keep a [Game Development Journal](https://github.com/leemet16/game-design-toolkit/wiki/Game-Development-Journal) as you go through this process.
+In building your game, we encourage you to follow the [Play-Centric Design process](https://github.com/leemet16/game-design-toolkit/wiki/Play-Centric-Design), which focuses on the game-player, is [iterative](https://github.com/leemet16/game-design-toolkit/wiki/Play-Centric-Design#iterative), incremental, and [agile](https://youtu.be/rf8Gi2RLKWQ). We also encourage you to keep a [Game Development Journal](https://github.com/leemet16/game-design-toolkit/wiki/Game-Development-Journal) as you go through this process.
 
 The **user** (aka your **game-player**), is the key to all of these efforts. You are building a game for them and you'll want to focus on them and involve them throughout the game creation effort. To succeed, your efforts should proceed in an [iterative](https://github.com/leemet16/game-design-toolkit/wiki/Play-Centric-Design#iterative) effort: take small steps, validate, and adjust as necessary. Along the way, you can adjust your goals for player experience, create and use [prototypes](Storyboarding,-prototyping,-mockups), and conduct playtesting sessions. 
 
