@@ -8,6 +8,9 @@ The toolkit provides many tools that can be used in designing and building an [e
 ### Digital Literacy
 One of the main goals of this toolkit is to promote and support digital literacy, game literacy, and 21st century skills (Griffin & Care, 2014, p.18). Game literacy refers to the multidimensional combination of practices including but not limited to reading, writing, interactive design, programming, engineering, multitasking, [system design](https://en.wikipedia.org/wiki/Systems_design), storytelling, role playing, and exercising judgement (Dormans, 2012, p.2). The toolkit will embrace the idea that teaching game design, programming, wiki-based teamwork, [web 2.0](https://en.wikipedia.org/wiki/Web_2.0) communication, and project management skills are of utmost importance in creating transferable and contemporary learning skills as well as game-media digital literacy amongst students (Caperton, 2010, p.10).
 
+### Diversity and Inclusiveness
+Researchers have associated the term “geek mythology” with programming culture since it often comes across like an “exclusive ‘clubhouse’ that is not accessible to girls and minorities” (Kafai, Peppler, Lemke, & Warschauer, 2011, p. 94). Stereotypes such as gaming being a “boy’s thing” dissuade many girls from entering this field. Consequently, girls tend to show less interest in game development and have less experience and skill (Denner, Werner, Bean, & Campe, 2005). People of different ethnicities also feel dissuaded because they typically only hear of and see Caucasian and Asian developers (Kafai & Burke, 2015). Teaching students how to create games will help dissolve these barriers and generate interest in populations who typically do not have experience or interest in this field. 
+
 
 ## Background and Theory
 The toolkit is influenced by the learning and learning environment ideas of [Piaget](https://en.wikipedia.org/wiki/Jean_Piaget) (Piaget, 1936), [Vygotsky](https://en.wikipedia.org/wiki/Lev_Vygotsky) (Vygotsky, 1978), and [Papert](https://en.wikipedia.org/wiki/Seymour_Papert) (Papert, 1988). Building on their ideas, the toolkit also leverages more recent ideas about design and team collaboration including [Lean](https://en.wikipedia.org/wiki/Lean_software_development) and [Agile](https://en.wikipedia.org/wiki/Agile_software_development) Software Development, [Play-Centric Design](https://github.com/leemet16/game-design-toolkit/wiki/Play-Centric-Design), [Scalable Game Design](https://github.com/leemet16/game-design-toolkit/wiki/FG-Scalable-Game-Design), and the Mechanics, Dynamics, and Aesthetics ([MDA](https://github.com/leemet16/game-design-toolkit/wiki/The-MDA-Framework)) framework.
@@ -42,6 +45,10 @@ Carnegie Mellon University. (2016). What are best practices for designing group 
 Dormans, J. (2012). Engineering emergence: applied theory for game design. Universiteit van Amsterdam [Host].
 
 Griffin, P., & Care, E. (Eds.). (2014). Assessment and teaching of 21st century skills: Methods and approach. Springer.
+
+Kafai, Y. B., & Burke, Q. (2015). Constructionist gaming: Understanding the benefits of making games for learning. Educational Psychologist, 50(4), 313–334. doi: http://doi.org/10.1080/00461520.2015.1124022
+
+Kafai, Y. B., Peppler, K. A., Lemke, J., & Warschauer, M. (2011). Youth, technology, and DIY: Developing participatory competencies in creative media production. Review of Research in Education, 35(1), 89-119. doi: 10.3102/0091732X10383211
 
 Leutenegger, S., & Edgington, J. (2007, March). A games first approach to teaching introductory programming. In ACM SIGCSE Bulletin (Vol. 39, No. 1, pp. 115-118). ACM.
 
