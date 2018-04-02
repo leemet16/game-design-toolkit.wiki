@@ -1,4 +1,4 @@
-The [video games](https://github.com/leemet16/game-design-toolkit/wiki/Educational-Games) created by following this toolkit should support education of students in grades 1 to 8. 
+The [educational video games](https://github.com/leemet16/game-design-toolkit/wiki/Educational-Games) created by following this toolkit should support education of students in grades 1 to 8. 
 
 As you prepare to introduce this experience to your class, ensure that you have already identified the teacher and class that will serve as your game playing audience. In these discussions, identify core areas from their curriculum that would be supported by a game-based learning experience. 
 
