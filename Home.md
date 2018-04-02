@@ -8,7 +8,7 @@ The Game Design Toolkit provides guidance and links to many resources to help [y
 If you are a teacher, we encourage you to visit the [Facilitator Guide](https://github.com/leemet16/game-design-toolkit/wiki/Facilitator-Guide-(FG)) and to learn about using this guide with your high-school level class. 
 
 ### Get Involved
-If you have any suggestions for this toolkit or notice any problems, please create an [Issue](https://github.com/leemet16/game-design-toolkit/issues).
+The original contributors to this toolkit will continue to make updates to this wiki based on [Issues](https://github.com/leemet16/game-design-toolkit/issues) created. However, if you'd like to contribute to the main version of this toolkit, join GitHub and request to join the project as a Contributor. From there you can edit, add, or remove content. If you'd like to just provide input, please create a new [Issue](https://github.com/leemet16/game-design-toolkit/issues). Alternatively, you can always [fork](https://github.com/leemet16/game-design-toolkit/wiki/Fork-This!) this project and make it your own.
 
 ### Get Started
 To get started, click on the...you guessed it!...[Getting Started](Getting-Started) link on the ![Navigation](https://github.com/leemet16/game-design-toolkit/blob/master/images/navigation.png)sidebar on the right of your screen. You can always come back to this page by clicking the [Home](https://github.com/leemet16/game-design-toolkit/wiki) link.
