@@ -8,7 +8,11 @@ The toolkit provides many tools that can be used in designing and building an [e
 ### Digital Literacy
 One of the main goals of this toolkit is to promote and support digital literacy, game literacy, and 21st century skills (Griffin & Care, 2014, p.18). Game literacy refers to the multidimensional combination of practices including but not limited to reading, writing, interactive design, programming, engineering, multitasking, [system design](https://en.wikipedia.org/wiki/Systems_design), storytelling, role playing, and exercising judgement (Dormans, 2012, p.2). The toolkit will embrace the idea that teaching game design, programming, wiki-based teamwork, [web 2.0](https://en.wikipedia.org/wiki/Web_2.0) communication, and project management skills are of utmost importance in creating transferable and contemporary learning skills as well as game-media digital literacy amongst students (Caperton, 2010, p.10).
 
-**** add more literacy content. Harmeet
+By creating games, students will learn how to program and understand the language and grammatical rules of different [development tools](https://github.com/leemet16/game-design-toolkit/wiki/Development-Tools) (Hsu & Wang, 2010, p. 406). They will learn basic programming tenets such as how to organize and comment their code and how to keep the proponents of usability concepts in the forefront while completing their code. Learning how to test, debug, remix, experiment, and revise their work will also improve their problem solving and decision-making skills (Kafai & Burke, 2015).
+
+Game development will teach students design concepts and improve their artistic, language arts, and teamwork skills. It will encourage creativity and self-expression and teach students how to make designs that are both appealing to the senses and straightforward. Students will learn how to create multi-modal systems by connecting elements such as audio and visuals (Kafai & Burke, 2015). Developing textual content for their games will also improve their grammar, punctuation, and spelling. Furthermore, creating games will encourage collaboration and build teamwork skills as students must work together during the testing phase. Students will provide each other feedback, which will engage them in social learning and the co-creation of knowledge.
+
+**** edit? add? more literacy content. Harmeet
 
 ### Diversity and Inclusiveness
 Researchers have associated the term “geek mythology” with programming culture since it often comes across like an “exclusive ‘clubhouse’ that is not accessible to girls and minorities” (Kafai, Peppler, Lemke, & Warschauer, 2011, p. 94). Stereotypes such as gaming being a “boy’s thing” dissuade many girls from entering this field. Consequently, girls tend to show less interest in game development and have less experience and skill (Denner, Werner, Bean, & Campe, 2005). People of different ethnicities also feel dissuaded because they typically only hear of and see Caucasian and Asian developers (Kafai & Burke, 2015). Teaching students how to create games could help dissolve these barriers and generate interest in populations who typically do not have experience or interest in this field. 
@@ -55,6 +59,8 @@ Dormans, J. (2012). Engineering emergence: applied theory for game design. Unive
 Fullerton, T., Fron, J., Pearce, C., & Morie, J. (2008). Getting girls into the game: Towards a ‘virtuous cycle’. Beyond Barbie and Mortal Kombat: New perspectives on gender and gaming, 161-176.
 
 Griffin, P., & Care, E. (Eds.). (2014). Assessment and teaching of 21st century skills: Methods and approach. Springer.
+
+Hsu, H., & Wang, S. (2010). Using gaming literacies to cultivate new literacies. Simulation & Gaming, 41(3), 400-417. doi: 10.1177/1046878109355361
 
 Kafai, Y. B., & Burke, Q. (2015). Constructionist gaming: Understanding the benefits of making games for learning. Educational Psychologist, 50(4), 313–334. doi: http://doi.org/10.1080/00461520.2015.1124022
 
