@@ -26,7 +26,7 @@ If your game is story-driven, answer these additional questions:
 
 These questions are designed to help you start thinking about elements of your story and storytelling process. Keep in mind that your answers may change as you actually start designing your game (Rouse, 2004).
 
-You can use some of these answers to complete the [Game Design Canvas](https://github.com/leemet16/game-design-toolkit/wiki/Ideas#generate-game-ideas) and to help you during the [storyboarding](https://github.com/leemet16/game-design-toolkit/wiki/Storyboarding-and-Prototyping#storyboarding) process.
+You can use some of these answers to complete the [Game Design Canvas](https://github.com/leemet16/game-design-toolkit/wiki/Game-Design-Canvas) and to help you during the [storyboarding](https://github.com/leemet16/game-design-toolkit/wiki/Storyboarding-and-Prototyping#storyboarding) process.
 
 ## References
 Mullich, D. (2014, June 09). LAFS Game Design 1 - Dramatic Elements. Retrieved March 29, 2018, from https://www.slideshare.net/dmullich/gd1-session-4
