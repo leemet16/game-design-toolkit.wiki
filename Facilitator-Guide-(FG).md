@@ -12,6 +12,8 @@ By creating games, students will learn how to program and understand the languag
 
 Game development will teach students design concepts and improve their artistic, language arts, and teamwork skills. It will encourage creativity and self-expression and teach students how to make designs that are both appealing to the senses and straightforward. Students will learn how to create multi-modal systems by connecting elements such as audio and visuals (Kafai & Burke, 2015). Developing textual content for their games will also improve their grammar, punctuation, and spelling. Furthermore, creating games will encourage collaboration and build teamwork skills as students must work together during the testing phase. Students will provide each other feedback, which will engage them in social learning and the co-creation of knowledge.
 
+And, by building an [educational game], the students are making a social impact.
+
 **** edit? add? more literacy content. Harmeet
 
 ### Diversity and Inclusiveness
