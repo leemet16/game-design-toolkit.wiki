@@ -6,7 +6,7 @@ This toolkit provides the guidance and scaffolding needed for high-school studen
 The toolkit provides many tools that can be used in designing and building an [educational video game](https://github.com/leemet16/game-design-toolkit/wiki/Educational-Games). A nice analogy to consider is the toolkit that a mechanic uses for repairing a car. There are many tools within their toolkit. However, there isn't one that is called the "repair car" tool. Instead, the mechanic considers the situation, evaluates the problem, and then picks the tool or tools that will help them fix the car. They have a process for solving problems, and along the way will pick the tools that help them diagnose and resolve problems encountered. We encourage you to consider the Game Design Toolkit in a similar fashion. Your game developers (students) will need to use many of the resources provided. The resources selected will depend on their goals and progress made to date. 
 
 ### Digital Literacy
-One of the main goals of this toolkit is to promote and support digital literacy, game literacy, and 21st century skills. Game literacy refers to the multidimensional combination of practices including but not limited to reading, writing, interactive design, programming, engineering, multitasking, [system design](https://en.wikipedia.org/wiki/Systems_design), storytelling, role playing, and exercising judgement (Dormans, 2012, p.2). The toolkit will embrace the idea that teaching game design, programming, wiki-based teamwork, [web 2.0](https://en.wikipedia.org/wiki/Web_2.0) communication, and project management skills are of utmost importance in creating transferable and contemporary learning skills as well as game-media digital literacy amongst students (Caperton, 2010, p.10).
+One of the main goals of this toolkit is to promote and support digital literacy, game literacy, and 21st century skills(Griffin & Care, 2014, p.18). Game literacy refers to the multidimensional combination of practices including but not limited to reading, writing, interactive design, programming, engineering, multitasking, [system design](https://en.wikipedia.org/wiki/Systems_design), storytelling, role playing, and exercising judgement (Dormans, 2012, p.2). The toolkit will embrace the idea that teaching game design, programming, wiki-based teamwork, [web 2.0](https://en.wikipedia.org/wiki/Web_2.0) communication, and project management skills are of utmost importance in creating transferable and contemporary learning skills as well as game-media digital literacy amongst students (Caperton, 2010, p.10).
 
 
 ## Background and Theory
@@ -40,6 +40,8 @@ Caperton, I. H. (2010). Toward a theory of game-media literacy: Playing and buil
 Carnegie Mellon University. (2016). What are best practices for designing group projects? Retrieved March 30, 2018, from https://www.cmu.edu/teaching/designteach/teach/instructionalstrategies/groupprojects/design.html
 
 Dormans, J. (2012). Engineering emergence: applied theory for game design. Universiteit van Amsterdam [Host].
+
+Griffin, P., & Care, E. (Eds.). (2014). Assessment and teaching of 21st century skills: Methods and approach. Springer.
 
 Leutenegger, S., & Edgington, J. (2007, March). A games first approach to teaching introductory programming. In ACM SIGCSE Bulletin (Vol. 39, No. 1, pp. 115-118). ACM.
 
