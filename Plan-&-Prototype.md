@@ -2,7 +2,7 @@
 Image Source: [David Mullich](https://www.slideshare.net/dmullich/lafs-game-design-6-conceptualization)
 
 ----
-After figuring out your initial ideas, the next step is to start planning and prototyping. In Play-Centric Design, the game-player will continue to be the focus of these upcoming efforts. You've had many ideas about mechanics, dynamics, aesthetics, story, and even the type of game genre; but, you'll need to answer the most important question: Do your game-players like your game ideas? In order to answer that question, you're going to need to take your abstract ideas and make them into something that your game-players can interact with. You'll need to plan (and plan, and plan) as you prioritize your learning goals, the associated prototypes, and how this will all feed into the actual development of your game.
+After figuring out your initial ideas, the next step is to start planning and prototyping. In Play-Centric Design, the game-player will continue to be the focus of these upcoming efforts (Fullerton, 2014). You've had many ideas about mechanics, dynamics, aesthetics, story, and even the type of game genre; but, you'll need to answer the most important question: Do your game-players like your game ideas? In order to answer that question, you're going to need to take your abstract ideas and make them into something that your game-players can interact with. You'll need to plan (and plan, and plan) as you prioritize your learning goals, the associated prototypes, and how this will all feed into the actual development of your game.
 
 Visit the pages below and complete their associated activities. Then, come back to this page and complete the activity below to complete the "Plan & Prototype" section of this guide.
 
