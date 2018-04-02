@@ -1,6 +1,6 @@
 Should your game have a [story](https://github.com/leemet16/game-design-toolkit/wiki/Creating-Your-Story)? Does it need a story?
 
-Unlike movies, TV shows, and novels, games do not always require a story in order to appeal to audiences and be successful. [Tetris](https://tetris.com/play-tetris) is a good example of a game that succeeds without a story. Ultimately, the most crucial aspect of a game is its **gameplay** and the **level of interactivity** players experience (Lee, 2013). 
+Unlike movies, TV shows, and novels, games do not always require a story in order to appeal to audiences and be successful. [Tetris](https://tetris.com/play-tetris) is a good example of a game that succeeds without a story. Ultimately, the most crucial aspect of a game is its **gameplay** and the **level of interactivity** players experience (Terence, 2013). 
 
 If you are, however, considering incorporating storytelling elements into your game, ask yourself the following questions:
 * [What is the story?](https://github.com/leemet16/game-design-toolkit/wiki/Creating-Your-Story)
